@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-15T20:18:22.665819+00:00",
+ "built_at": "2026-11-29T22:09:17.030835+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
    "value": 70,
@@ -42,8 +42,8 @@
  },
  "counts": {
   "systems": 1236,
-  "pfas_results": 15207,
-  "chem_results": 14771,
+  "pfas_results": 15530,
+  "chem_results": 14796,
   "violations": 2960
  },
  "counties": {
@@ -399,6 +399,7 @@
   "ANTIGO": 10,
   "ATHENS": 1,
   "BANCROFT": 1,
+  "BIRNAMWOOD": 1,
   "BOWLER": 1,
   "BRADLEY TN": 1,
   "CAMERON TN": 1,
@@ -422,7 +423,7 @@
   "MARSHFIELD": 8,
   "MEDFORD": 4,
   "MERRILL": 2,
-  "MINOCQUA": 2,
+  "MINOCQUA": 3,
   "MONICO": 1,
   "MOSINEE": 2,
   "NEKOOSA": 1,
@@ -431,6 +432,7 @@
   "RHINELANDER": 9,
   "RIB FALLS TN": 1,
   "RIB LAKE": 1,
+  "RIB MOUNTAIN": 1,
   "RICHFIELD": 1,
   "RINGLE": 1,
   "ROTHSCHILD": 1,
@@ -441,13 +443,14 @@
   "STARKS": 1,
   "STETSONVILLE": 1,
   "STETTIN": 1,
-  "STEVENS POINT": 17,
+  "STEVENS POINT": 18,
   "STRATFORD": 1,
   "SUGAR CAMP": 2,
   "THREE LAKES": 2,
   "TOMAHAWK": 2,
   "TRIPOLI": 2,
   "UNITY": 1,
+  "VESPER": 1,
   "WAUSAU": 20,
   "WEIN": 1,
   "WISCONSIN RAPIDS": 13,
