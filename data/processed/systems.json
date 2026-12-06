@@ -20989,51 +20989,51 @@
   "pfas": {
    "sampled": true,
    "first_sample_date": "2023-01-17",
-   "latest_sample_date": "2026-08-25",
-   "n_results": 505,
-   "n_detections": 111,
+   "latest_sample_date": "2026-11-19",
+   "n_results": 543,
+   "n_detections": 120,
    "latest": {
     "PFOA": {
-     "value": 6.9,
+     "value": 3.5,
      "units": "NG/L",
-     "date": "2026-08-25",
+     "date": "2026-11-19",
      "qualifier": "No problem"
     },
     "PFOS": {
-     "value": 1.6,
+     "value": 0.91,
      "units": "NG/L",
-     "date": "2026-08-25",
-     "qualifier": "No problem"
+     "date": "2026-11-19",
+     "qualifier": "Between LOD and LOQ"
     },
     "EPA PFAS HAZARD INDEX": {
-     "value": 0.05,
+     "value": null,
      "units": null,
-     "date": "2026-08-25",
-     "qualifier": "No problem"
+     "date": "2026-11-19",
+     "qualifier": "Non-detect"
     },
     "PFHXS": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-08-25",
+     "date": "2026-11-19",
      "qualifier": "Non-detect"
     },
     "PFNA": {
-     "value": 0.57,
+     "value": null,
      "units": "NG/L",
-     "date": "2026-08-25",
-     "qualifier": "Between LOD and LOQ"
+     "date": "2026-11-19",
+     "qualifier": "Non-detect"
     },
     "HFPO-DA": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-08-25",
+     "date": "2026-11-19",
      "qualifier": "Non-detect"
     },
     "PFBS": {
-     "value": 1.1,
+     "value": null,
      "units": "NG/L",
-     "date": "2026-08-25",
-     "qualifier": "Between LOD and LOQ"
+     "date": "2026-11-19",
+     "qualifier": "Non-detect"
     }
    },
    "historic_max": {
@@ -21068,7 +21068,7 @@
      "date": "2026-08-24"
     }
    },
-   "latest_combined_pfoa_pfos": 8.5,
+   "latest_combined_pfoa_pfos": 4.41,
    "other_detections": [
     {
      "analyte": "NETFOSAA",
@@ -21097,18 +21097,18 @@
    ],
    "trend": {
     "PFOA": {
-     "direction": "rising",
-     "latest_value": 8.4,
-     "latest_date": "2026-08-25",
-     "prior_value": 7.0,
-     "prior_date": "2026-05-12"
+     "direction": "falling",
+     "latest_value": 4.9,
+     "latest_date": "2026-11-19",
+     "prior_value": 8.4,
+     "prior_date": "2026-08-25"
     },
     "PFOS": {
-     "direction": "rising",
-     "latest_value": 1.9,
-     "latest_date": "2026-08-25",
-     "prior_value": 0.85,
-     "prior_date": "2026-05-12"
+     "direction": "falling",
+     "latest_value": 1.2,
+     "latest_date": "2026-11-19",
+     "prior_value": 1.9,
+     "prior_date": "2026-08-25"
     }
    }
   },
@@ -22413,7 +22413,7 @@
      "analyte": "PFHPA",
      "max_value": 2.1,
      "units": "NG/L",
-     "date": "2023-05-22"
+     "date": "2025-04-29"
     }
    ],
    "trend": {
@@ -26314,26 +26314,26 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 0.43,
+     "value": 0.6,
      "units": "MG/L",
-     "date": "2025-12-09",
+     "date": "2026-12-01",
      "qualifier": "No problem",
      "sample_source": "Entry Point"
     },
-    "n_results": 6,
-    "n_detections": 6,
+    "n_results": 7,
+    "n_detections": 7,
     "first_sample_date": "2020-08-27",
     "historic_max": {
-     "value": 0.45,
+     "value": 0.6,
      "units": "MG/L",
-     "date": "2020-08-27"
+     "date": "2026-12-01"
     },
     "trend": {
      "direction": "steady",
-     "latest_value": 0.43,
-     "latest_date": "2025-12-09",
-     "prior_value": 0.32,
-     "prior_date": "2024-11-20"
+     "latest_value": 0.6,
+     "latest_date": "2026-12-01",
+     "prior_value": 0.43,
+     "prior_date": "2025-12-09"
     }
    }
   },
@@ -27148,44 +27148,50 @@
   "pfas": {
    "sampled": true,
    "first_sample_date": "2023-09-29",
-   "latest_sample_date": "2024-06-27",
-   "n_results": 36,
-   "n_detections": 13,
+   "latest_sample_date": "2026-11-18",
+   "n_results": 55,
+   "n_detections": 18,
    "latest": {
     "PFOA": {
-     "value": 4.7,
+     "value": 5.1,
      "units": "NG/L",
-     "date": "2024-06-27",
+     "date": "2026-11-18",
      "qualifier": "No problem"
     },
     "PFOS": {
-     "value": 2.1,
+     "value": 1.6,
      "units": "NG/L",
-     "date": "2024-06-27",
+     "date": "2026-11-18",
      "qualifier": "No problem"
     },
+    "EPA PFAS HAZARD INDEX": {
+     "value": null,
+     "units": null,
+     "date": "2026-11-18",
+     "qualifier": "Non-detect"
+    },
     "PFHXS": {
-     "value": 0.65,
+     "value": null,
      "units": "NG/L",
-     "date": "2024-06-27",
-     "qualifier": "Between LOD and LOQ"
+     "date": "2026-11-18",
+     "qualifier": "Non-detect"
     },
     "PFNA": {
      "value": null,
      "units": "NG/L",
-     "date": "2024-06-27",
+     "date": "2026-11-18",
      "qualifier": "Non-detect"
     },
     "HFPO-DA": {
      "value": null,
      "units": "NG/L",
-     "date": "2024-06-27",
+     "date": "2026-11-18",
      "qualifier": "Non-detect"
     },
     "PFBS": {
-     "value": 1.1,
+     "value": 1.0,
      "units": "NG/L",
-     "date": "2024-06-27",
+     "date": "2026-11-18",
      "qualifier": "Between LOD and LOQ"
     }
    },
@@ -27211,7 +27217,7 @@
      "date": "2023-09-29"
     }
    },
-   "latest_combined_pfoa_pfos": 6.8,
+   "latest_combined_pfoa_pfos": 6.7,
    "other_detections": [
     {
      "analyte": "PFHXA",
@@ -27221,9 +27227,9 @@
     },
     {
      "analyte": "PFHPA",
-     "max_value": 1.0,
+     "max_value": 1.1,
      "units": "NG/L",
-     "date": "2023-09-29"
+     "date": "2026-11-18"
     },
     {
      "analyte": "PFDOA",
@@ -27235,17 +27241,17 @@
    "trend": {
     "PFOA": {
      "direction": "steady",
-     "latest_value": 4.7,
-     "latest_date": "2024-06-27",
-     "prior_value": 5.6,
-     "prior_date": "2023-09-29"
+     "latest_value": 5.1,
+     "latest_date": "2026-11-18",
+     "prior_value": 4.7,
+     "prior_date": "2024-06-27"
     },
     "PFOS": {
-     "direction": "steady",
-     "latest_value": 2.1,
-     "latest_date": "2024-06-27",
-     "prior_value": 2.0,
-     "prior_date": "2023-09-29"
+     "direction": "falling",
+     "latest_value": 1.6,
+     "latest_date": "2026-11-18",
+     "prior_value": 2.1,
+     "prior_date": "2024-06-27"
     }
    }
   },
@@ -30101,14 +30107,14 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 6.93,
+     "value": 6.2,
      "units": "MG/L",
-     "date": "2026-09-23",
+     "date": "2026-12-02",
      "qualifier": "No problem",
      "sample_source": "Entry Point"
     },
-    "n_results": 28,
-    "n_detections": 28,
+    "n_results": 29,
+    "n_detections": 29,
     "first_sample_date": "2020-02-12",
     "historic_max": {
      "value": 7.86,
@@ -30117,10 +30123,10 @@
     },
     "trend": {
      "direction": "steady",
-     "latest_value": 6.93,
-     "latest_date": "2026-09-23",
-     "prior_value": 6.69,
-     "prior_date": "2026-06-29"
+     "latest_value": 6.2,
+     "latest_date": "2026-12-02",
+     "prior_value": 6.93,
+     "prior_date": "2026-09-23"
     }
    },
    "arsenic": {
@@ -38090,18 +38096,104 @@
  },
  {
   "pwsid": "WI7372678",
-  "pws_id_dnr": null,
+  "pws_id_dnr": "73726785",
   "name": "NTC EPDP BUILDING",
   "county": "Marathon",
   "type_code": "NTNCWS",
-  "type": null,
+  "type": "Non-transient, non-community",
   "population": 30,
   "city_served": "WAUSAU",
   "owner_type_code": "M",
   "primary_source_code": "GW",
   "active": true,
   "pfas": {
-   "sampled": false
+   "sampled": true,
+   "first_sample_date": "2026-11-18",
+   "latest_sample_date": "2026-11-18",
+   "n_results": 19,
+   "n_detections": 6,
+   "latest": {
+    "PFOA": {
+     "value": 2.8,
+     "units": "NG/L",
+     "date": "2026-11-18",
+     "qualifier": "No problem"
+    },
+    "PFOS": {
+     "value": 0.91,
+     "units": "NG/L",
+     "date": "2026-11-18",
+     "qualifier": "Between LOD and LOQ"
+    },
+    "EPA PFAS HAZARD INDEX": {
+     "value": 0.06,
+     "units": null,
+     "date": "2026-11-18",
+     "qualifier": "No problem"
+    },
+    "PFHXS": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-18",
+     "qualifier": "Non-detect"
+    },
+    "PFNA": {
+     "value": 0.67,
+     "units": "NG/L",
+     "date": "2026-11-18",
+     "qualifier": "Between LOD and LOQ"
+    },
+    "HFPO-DA": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-18",
+     "qualifier": "Non-detect"
+    },
+    "PFBS": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-18",
+     "qualifier": "Non-detect"
+    }
+   },
+   "historic_max": {
+    "PFOA": {
+     "value": 2.8,
+     "units": "NG/L",
+     "date": "2026-11-18"
+    },
+    "PFOS": {
+     "value": 0.91,
+     "units": "NG/L",
+     "date": "2026-11-18"
+    },
+    "EPA PFAS HAZARD INDEX": {
+     "value": 0.06,
+     "units": null,
+     "date": "2026-11-18"
+    },
+    "PFNA": {
+     "value": 0.67,
+     "units": "NG/L",
+     "date": "2026-11-18"
+    }
+   },
+   "latest_combined_pfoa_pfos": 3.71,
+   "other_detections": [
+    {
+     "analyte": "PFHXA",
+     "max_value": 14.0,
+     "units": "NG/L",
+     "date": "2026-11-18"
+    },
+    {
+     "analyte": "PFHPA",
+     "max_value": 4.4,
+     "units": "NG/L",
+     "date": "2026-11-18"
+    }
+   ],
+   "trend": {}
   },
   "violations": {
    "total": 0,
@@ -39453,14 +39545,14 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 0.88,
+     "value": 0.89,
      "units": "MG/L",
-     "date": "2025-10-08",
+     "date": "2026-11-30",
      "qualifier": "No problem",
      "sample_source": "Entry Point"
     },
-    "n_results": 6,
-    "n_detections": 6,
+    "n_results": 7,
+    "n_detections": 7,
     "first_sample_date": "2020-08-11",
     "historic_max": {
      "value": 1.03,
@@ -39469,10 +39561,10 @@
     },
     "trend": {
      "direction": "steady",
-     "latest_value": 0.88,
-     "latest_date": "2025-10-08",
-     "prior_value": 0.96,
-     "prior_date": "2024-07-24"
+     "latest_value": 0.89,
+     "latest_date": "2026-11-30",
+     "prior_value": 0.88,
+     "prior_date": "2025-10-08"
     }
    }
   },
@@ -41405,14 +41497,14 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 3.11,
+     "value": 4.29,
      "units": "MG/L",
-     "date": "2025-12-15",
+     "date": "2026-11-30",
      "qualifier": "No problem",
      "sample_source": "Entry Point"
     },
-    "n_results": 4,
-    "n_detections": 4,
+    "n_results": 5,
+    "n_detections": 5,
     "first_sample_date": "2021-03-29",
     "historic_max": {
      "value": 4.34,
@@ -41420,11 +41512,11 @@
      "date": "2023-03-29"
     },
     "trend": {
-     "direction": "steady",
-     "latest_value": 3.11,
-     "latest_date": "2025-12-15",
-     "prior_value": 3.44,
-     "prior_date": "2024-06-26"
+     "direction": "rising",
+     "latest_value": 4.29,
+     "latest_date": "2026-11-30",
+     "prior_value": 3.11,
+     "prior_date": "2025-12-15"
     }
    },
    "arsenic": {
@@ -44857,7 +44949,7 @@
      "analyte": "PFHPA",
      "max_value": 2.6,
      "units": "NG/L",
-     "date": "2023-06-06"
+     "date": "2023-11-28"
     }
    ],
    "trend": {
@@ -65416,45 +65508,51 @@
   "pfas": {
    "sampled": true,
    "first_sample_date": "2022-04-13",
-   "latest_sample_date": "2023-05-09",
-   "n_results": 108,
-   "n_detections": 2,
+   "latest_sample_date": "2026-11-17",
+   "n_results": 146,
+   "n_detections": 3,
    "latest": {
     "PFOA": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-09",
+     "date": "2026-11-17",
      "qualifier": "Non-detect"
     },
     "PFOS": {
-     "value": 0.92,
+     "value": 0.82,
      "units": "NG/L",
-     "date": "2023-05-09",
+     "date": "2026-11-17",
      "qualifier": "Between LOD and LOQ"
+    },
+    "EPA PFAS HAZARD INDEX": {
+     "value": null,
+     "units": null,
+     "date": "2026-11-17",
+     "qualifier": "Non-detect"
     },
     "PFHXS": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-09",
+     "date": "2026-11-17",
      "qualifier": "Non-detect"
     },
     "PFNA": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-09",
+     "date": "2026-11-17",
      "qualifier": "Non-detect"
     },
     "HFPO-DA": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-09",
+     "date": "2026-11-17",
      "qualifier": "Non-detect"
     },
     "PFBS": {
-     "value": 0.43,
+     "value": null,
      "units": "NG/L",
-     "date": "2023-05-09",
-     "qualifier": "Between LOD and LOQ"
+     "date": "2026-11-17",
+     "qualifier": "Non-detect"
     }
    },
    "historic_max": {
@@ -65469,22 +65567,22 @@
      "date": "2023-05-09"
     }
    },
-   "latest_combined_pfoa_pfos": 0.92,
+   "latest_combined_pfoa_pfos": 0.82,
    "other_detections": [],
    "trend": {
     "PFOA": {
      "direction": "steady",
      "latest_value": null,
-     "latest_date": "2023-05-09",
+     "latest_date": "2026-11-17",
      "prior_value": null,
-     "prior_date": "2022-04-13"
+     "prior_date": "2023-05-09"
     },
     "PFOS": {
-     "direction": "rising",
-     "latest_value": 0.92,
-     "latest_date": "2023-05-09",
-     "prior_value": null,
-     "prior_date": "2022-04-13"
+     "direction": "steady",
+     "latest_value": 0.82,
+     "latest_date": "2026-11-17",
+     "prior_value": 0.92,
+     "prior_date": "2023-05-09"
     }
    }
   },
@@ -70307,18 +70405,70 @@
  },
  {
   "pwsid": "WI7501307",
-  "pws_id_dnr": null,
+  "pws_id_dnr": "75013070",
   "name": "CENTRAL SANDS COMMUNITY HIGH SCHOOL",
   "county": "Portage",
   "type_code": "NTNCWS",
-  "type": null,
+  "type": "Non-transient, non-community",
   "population": 50,
   "city_served": "AMHERST",
   "owner_type_code": "P",
   "primary_source_code": "GW",
   "active": true,
   "pfas": {
-   "sampled": false
+   "sampled": true,
+   "first_sample_date": "2026-11-20",
+   "latest_sample_date": "2026-11-20",
+   "n_results": 19,
+   "n_detections": 0,
+   "latest": {
+    "PFOA": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-20",
+     "qualifier": "Non-detect"
+    },
+    "PFOS": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-20",
+     "qualifier": "Non-detect"
+    },
+    "EPA PFAS HAZARD INDEX": {
+     "value": null,
+     "units": null,
+     "date": "2026-11-20",
+     "qualifier": "Non-detect"
+    },
+    "PFHXS": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-20",
+     "qualifier": "Non-detect"
+    },
+    "PFNA": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-20",
+     "qualifier": "Non-detect"
+    },
+    "HFPO-DA": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-20",
+     "qualifier": "Non-detect"
+    },
+    "PFBS": {
+     "value": null,
+     "units": "NG/L",
+     "date": "2026-11-20",
+     "qualifier": "Non-detect"
+    }
+   },
+   "historic_max": {},
+   "latest_combined_pfoa_pfos": 0,
+   "other_detections": [],
+   "trend": {}
   },
   "violations": {
    "total": 0,
@@ -75986,50 +76136,50 @@
   "pfas": {
    "sampled": true,
    "first_sample_date": "2023-05-16",
-   "latest_sample_date": "2026-11-18",
-   "n_results": 92,
+   "latest_sample_date": "2026-11-23",
+   "n_results": 111,
    "n_detections": 0,
    "latest": {
     "PFOA": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "qualifier": "Non-detect"
     },
     "PFOS": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "qualifier": "Non-detect"
     },
     "EPA PFAS HAZARD INDEX": {
      "value": null,
      "units": null,
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "qualifier": "Non-detect"
     },
     "PFHXS": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "qualifier": "Non-detect"
     },
     "PFNA": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "qualifier": "Non-detect"
     },
     "HFPO-DA": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "qualifier": "Non-detect"
     },
     "PFBS": {
      "value": null,
      "units": "NG/L",
-     "date": "2026-11-18",
+     "date": "2026-11-23",
      "qualifier": "Non-detect"
     }
    },
@@ -76040,14 +76190,14 @@
     "PFOA": {
      "direction": "steady",
      "latest_value": null,
-     "latest_date": "2026-11-18",
+     "latest_date": "2026-11-23",
      "prior_value": null,
      "prior_date": "2023-05-16"
     },
     "PFOS": {
      "direction": "steady",
      "latest_value": null,
-     "latest_date": "2026-11-18",
+     "latest_date": "2026-11-23",
      "prior_value": null,
      "prior_date": "2023-05-16"
     }
@@ -77141,51 +77291,78 @@
   "pfas": {
    "sampled": true,
    "first_sample_date": "2023-05-23",
-   "latest_sample_date": "2023-05-23",
-   "n_results": 18,
-   "n_detections": 0,
+   "latest_sample_date": "2026-11-18",
+   "n_results": 37,
+   "n_detections": 1,
    "latest": {
     "PFOA": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-23",
+     "date": "2026-11-18",
      "qualifier": "Non-detect"
     },
     "PFOS": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-23",
+     "date": "2026-11-18",
+     "qualifier": "Non-detect"
+    },
+    "EPA PFAS HAZARD INDEX": {
+     "value": null,
+     "units": null,
+     "date": "2026-11-18",
      "qualifier": "Non-detect"
     },
     "PFHXS": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-23",
+     "date": "2026-11-18",
      "qualifier": "Non-detect"
     },
     "PFNA": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-23",
+     "date": "2026-11-18",
      "qualifier": "Non-detect"
     },
     "HFPO-DA": {
      "value": null,
      "units": "NG/L",
-     "date": "2023-05-23",
+     "date": "2026-11-18",
      "qualifier": "Non-detect"
     },
     "PFBS": {
-     "value": null,
+     "value": 1.8,
      "units": "NG/L",
-     "date": "2023-05-23",
-     "qualifier": "Non-detect"
+     "date": "2026-11-18",
+     "qualifier": "Between LOD and LOQ"
     }
    },
-   "historic_max": {},
+   "historic_max": {
+    "PFBS": {
+     "value": 1.8,
+     "units": "NG/L",
+     "date": "2026-11-18"
+    }
+   },
    "latest_combined_pfoa_pfos": 0,
    "other_detections": [],
-   "trend": {}
+   "trend": {
+    "PFOA": {
+     "direction": "steady",
+     "latest_value": null,
+     "latest_date": "2026-11-18",
+     "prior_value": null,
+     "prior_date": "2023-05-23"
+    },
+    "PFOS": {
+     "direction": "steady",
+     "latest_value": null,
+     "latest_date": "2026-11-18",
+     "prior_value": null,
+     "prior_date": "2023-05-23"
+    }
+   }
   },
   "violations": {
    "total": 32,

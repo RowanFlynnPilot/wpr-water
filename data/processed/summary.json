@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T22:09:17.030835+00:00",
+ "built_at": "2026-12-06T22:22:50.325979+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
    "value": 70,
@@ -42,8 +42,8 @@
  },
  "counts": {
   "systems": 1236,
-  "pfas_results": 15530,
-  "chem_results": 14796,
+  "pfas_results": 15701,
+  "chem_results": 14800,
   "violations": 2960
  },
  "counties": {
@@ -93,11 +93,11 @@
   },
   "Marathon": {
    "systems": 195,
-   "sampled_for_pfas": 46,
-   "with_pfas_detections": 38,
+   "sampled_for_pfas": 47,
+   "with_pfas_detections": 39,
    "with_unresolved_violations": 33,
    "population_served": 103537,
-   "population_pfas_sampled": 95434,
+   "population_pfas_sampled": 95464,
    "private_wells": {
     "nitrate": {
      "samples": 4506,
@@ -137,11 +137,11 @@
   },
   "Portage": {
    "systems": 149,
-   "sampled_for_pfas": 21,
+   "sampled_for_pfas": 22,
    "with_pfas_detections": 11,
    "with_unresolved_violations": 13,
    "population_served": 50398,
-   "population_pfas_sampled": 46686,
+   "population_pfas_sampled": 46736,
    "private_wells": {
     "nitrate": {
      "samples": 19309,
@@ -160,7 +160,7 @@
   "Shawano": {
    "systems": 118,
    "sampled_for_pfas": 18,
-   "with_pfas_detections": 7,
+   "with_pfas_detections": 8,
    "with_unresolved_violations": 21,
    "population_served": 24340,
    "population_pfas_sampled": 20689,
