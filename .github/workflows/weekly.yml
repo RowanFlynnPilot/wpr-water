@@ -34,13 +34,16 @@ jobs:
             echo "stale=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          built=$(python -c "import json; print(json.load(open('data/processed/summary.json'))['built_at'][:10])")
-          today=$(date -u +%F)
-          if [ "$built" = "$today" ]; then
-            echo "Data already refreshed today ($built) — nothing to do."
+          # Compare elapsed hours, not calendar dates: GitHub delays scheduled
+          # runs by hours, so the last Sunday attempt often lands after
+          # midnight UTC. A date check then re-pulled four-hour-old data and
+          # opened a false failure issue (Nov 30 and Dec 7, 2026).
+          age=$(python -c "import json,datetime as d; b=d.datetime.fromisoformat(json.load(open('data/processed/summary.json'))['built_at']); print(int((d.datetime.now(d.timezone.utc)-b).total_seconds()//3600))")
+          if [ "$age" -lt 20 ]; then
+            echo "Data built ${age}h ago — nothing to do."
             echo "stale=false" >> "$GITHUB_OUTPUT"
           else
-            echo "Data last built $built, today is $today — refreshing."
+            echo "Data built ${age}h ago — refreshing."
             echo "stale=true" >> "$GITHUB_OUTPUT"
           fi
 

@@ -85,7 +85,7 @@ export default function App() {
         <img
           className="badge-img"
           src={badgeUrl}
-          alt="Wausau Pilot & Review typewriter badge"
+          alt=""
           width="84"
           height="84"
         />
@@ -234,9 +234,10 @@ export default function App() {
           <p>Data last built {fmtDate(summary.built_at.slice(0, 10))}.</p>
           <p className="tagline">
             <a href="https://wausaupilotandreview.com" target="_blank" rel="noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
-              Wausau Pilot &amp; Review — More News. Less Fluff. All Local.
+              Where Locals Look First For News
             </a>
           </p>
+          <p>Wausau Pilot &amp; Review · 715-301-5539</p>
         </footer>
       )}
     </div>

@@ -52,6 +52,14 @@ export default function FindingsView({ systems, summary, onOpenSystem, onShowTre
   const f = useMemo(() => {
     const sampled = systems.filter((s) => s.pfas?.sampled)
 
+    // Newest results: systems sampled in the 120 days before this build.
+    const cutoff = new Date(Date.parse(summary.built_at) - 120 * 86400e3)
+      .toISOString()
+      .slice(0, 10)
+    const recent = sampled
+      .filter((s) => s.pfas.latest_sample_date >= cutoff)
+      .sort((a, b) => (a.pfas.latest_sample_date < b.pfas.latest_sample_date ? 1 : -1))
+
     const overMcl = sampled
       .map((s) => ({ s, w: worstPfas(s) }))
       .filter(({ w }) => w && w.value > FEDERAL_MCL)
@@ -92,6 +100,7 @@ export default function FindingsView({ systems, summary, onOpenSystem, onShowTre
       .sort((a, b) => (b.population ?? 0) - (a.population ?? 0))
 
     return {
+      recent,
       hazardOver,
       leadCopper,
       rising,
@@ -103,7 +112,7 @@ export default function FindingsView({ systems, summary, onOpenSystem, onShowTre
       untestedPop: untested.reduce((n, s) => n + (s.population ?? 0), 0),
       sampledCount: sampled.length,
     }
-  }, [systems])
+  }, [systems, summary.built_at])
 
   return (
     <div>
@@ -139,6 +148,68 @@ export default function FindingsView({ systems, summary, onOpenSystem, onShowTre
           and a system above the line here may not be in violation.
         </p>
       </div>
+
+      {f.recent.length > 0 && (
+        <div className="panel">
+          <h3>Newest results</h3>
+          <p className="subhead">
+            The {f.recent.length} systems with PFAS samples recorded in the last four months,
+            newest first. This list changes as DNR posts new results, so it is the place to
+            check what has moved since your last visit.
+          </p>
+          <p className="scroll-hint" aria-hidden="true">
+            swipe sideways to see the full table →
+          </p>
+          <div className="table-scroll">
+            <table className="board">
+              <thead>
+                <tr>
+                  <th>Sampled</th>
+                  <th>System</th>
+                  <th>County</th>
+                  <th className="num">PFOA</th>
+                  <th className="num">PFOS</th>
+                  <th>Direction</th>
+                </tr>
+              </thead>
+              <tbody>
+                {f.recent.slice(0, 15).map((s) => {
+                  const w = worstPfas(s)
+                  const cell = (a) => {
+                    const e = s.pfas.latest?.[a]
+                    if (!e) return '—'
+                    const over = e.value != null && e.value > FEDERAL_MCL
+                    return (
+                      <span style={over ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>
+                        {fmtTrendValue(e.value)}
+                      </span>
+                    )
+                  }
+                  return (
+                    <tr key={s.pwsid}>
+                      <td>{fmtDate(s.pfas.latest_sample_date)}</td>
+                      <td>
+                        <SystemLink s={s} onOpenSystem={onOpenSystem} />
+                        <div className="result-meta">{typeLabel(s)}</div>
+                      </td>
+                      <td>{s.county}</td>
+                      <td className="num mono">{cell('PFOA')}</td>
+                      <td className="num mono">{cell('PFOS')}</td>
+                      <td>
+                        <Direction trend={s.pfas?.trend?.[w ? w.analyte : 'PFOA']} />
+                      </td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="note">
+            Values in ng/L; red marks a result above the 4.0 ng/L federal limit. A system&rsquo;s
+            newest sample date can cover only some of its entry points.
+          </p>
+        </div>
+      )}
 
       <div className="panel">
         <h3>Latest PFAS sample above the federal limit</h3>
