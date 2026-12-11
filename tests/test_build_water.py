@@ -8,7 +8,19 @@ silently: non-detect handling, and the trend-direction rule including the
 as a decline.
 """
 
-from transforms.build_water import parse_result, trend_direction
+from transforms.build_water import latest_round_row, parse_result, trend_direction
+
+
+def test_latest_is_the_highest_result_in_the_latest_round():
+    # Wausau, Nov 2026: the last-dated row is not the round's high.
+    rows = [row("2026-08-24", 8.4, 400), row("2026-11-18", 4.9, 500), row("2026-11-19", 3.5, 400)]
+    assert latest_round_row(rows)["value"] == 4.9
+
+
+def test_latest_round_all_non_detect_returns_the_last_row():
+    rows = [row("2026-04-08", 400.0, 2), row("2026-11-04", None, 2)]
+    got = latest_round_row(rows)
+    assert got["value"] is None and got["date"] == "2026-11-04"
 
 
 def row(date, value, ep=1):

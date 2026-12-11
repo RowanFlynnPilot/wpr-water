@@ -140,6 +140,24 @@ If it ever fails all three: re-run the job (`gh run rerun <id> --failed`)
 
 ## Session log
 
+- **2026-12-10** — Three-month check-in (Claude Code). Pipeline: 6 of 16
+  refresh runs failed; Nov 22 was a real miss (all three attempts blocked
+  by DNR), Nov 30 and Dec 7 were false alarms from a date-based freshness
+  guard firing after midnight UTC — now compares elapsed hours (<20h =
+  fresh). Correctness bug fixed: a system's "latest" PFAS value was the
+  last-dated row, an arbitrary entry point; Wausau showed 3.5 (EP400,
+  Nov 19) while EP500 read 4.9 the day before, dropping it from the
+  above-limit list. Now the highest result in the latest sampling round;
+  12 tests. Findings view gained "Newest results" (sampled in the last
+  120 days). Footer aligned to wpr-brand invariants (tagline, phone,
+  decorative badge alt). EPA pages checked (updated Oct 8): both May 2026
+  rules still only proposed; labels unchanged.
+  **For the newsroom:** 3M Greystone's entry point 2 went from PFOS 400
+  (Apr) to non-detect in Aug and Nov compliance samples. Wausau PFOA
+  falling 8.4 → 4.9 (Aug → Nov). Tomahawk PFOA rising 21 → 26. EPA's
+  serious-violator flag now sits on Dollar General Store #25974.
+  Rib Mountain's elevated entry point still shows no re-sample.
+
 - **2026-09-05** — Robustness pass (Claude Code). First automated tests:
   `tests/test_build_water.py` (10 cases) pins non-detect handling, the
   join key, and every branch of the trend rule — noise floors, round

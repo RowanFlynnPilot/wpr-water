@@ -20994,15 +20994,15 @@
    "n_detections": 120,
    "latest": {
     "PFOA": {
-     "value": 3.5,
+     "value": 4.9,
      "units": "NG/L",
-     "date": "2026-11-19",
+     "date": "2026-11-18",
      "qualifier": "No problem"
     },
     "PFOS": {
-     "value": 0.91,
+     "value": 1.2,
      "units": "NG/L",
-     "date": "2026-11-19",
+     "date": "2026-11-18",
      "qualifier": "Between LOD and LOQ"
     },
     "EPA PFAS HAZARD INDEX": {
@@ -21030,10 +21030,10 @@
      "qualifier": "Non-detect"
     },
     "PFBS": {
-     "value": null,
+     "value": 0.77,
      "units": "NG/L",
-     "date": "2026-11-19",
-     "qualifier": "Non-detect"
+     "date": "2026-11-18",
+     "qualifier": "Between LOD and LOQ"
     }
    },
    "historic_max": {
@@ -21068,7 +21068,7 @@
      "date": "2026-08-24"
     }
    },
-   "latest_combined_pfoa_pfos": 4.41,
+   "latest_combined_pfoa_pfos": 6.1,
    "other_detections": [
     {
      "analyte": "NETFOSAA",
@@ -21530,7 +21530,7 @@
   "editorial": {
    "headline": "Two wells offline in 2022; permanent GAC installed 2025",
    "remediation_status": "treating",
-   "narrative": "Weston took Wells 3 and 4 offline in 2022 after PFAS exceeded state health advisory levels. Temporary GAC let Well 4 resume pumping later that year. A permanent GAC system was installed in 2025 \u2014 Well 4 began pumping through it in October, with about half the ~$1.8M cost covered by principal forgiveness under the state's Safe Drinking Water Loan Program. Well 3 is expected back in service in 2026.\n",
+   "narrative": "Weston took Wells 3 and 4 offline in 2022 after PFAS exceeded state health advisory levels. Temporary GAC let Well 4 resume pumping later that year. A permanent GAC system was installed in 2025 \u00e2\u20ac\u201d Well 4 began pumping through it in October, with about half the ~$1.8M cost covered by principal forgiveness under the state's Safe Drinking Water Loan Program. Well 3 is expected back in service in 2026.\n",
    "treatment": "Granular activated carbon",
    "verified_by": null
   }
@@ -22307,7 +22307,7 @@
    "headline": "PFAS above 2022 federal health advisories; pumping adjustments",
    "remediation_status": "managing",
    "narrative": "Mosinee wells tested above EPA's 2022 interim health advisory levels. The city adjusted pumping between wells rather than installing treatment. Verify current approach before launch.\n",
-   "treatment": "Operational management \u2014 verify",
+   "treatment": "Operational management \u00e2\u20ac\u201d verify",
    "verified_by": null
   }
  },
@@ -22561,7 +22561,7 @@
    "headline": "Well shut down in 2022; new treatment facility",
    "remediation_status": "treating",
    "narrative": "Rothschild shut down a municipal well after PFAS was detected in 2022 and moved forward with a new treatment facility expected complete by the end of 2025.\n",
-   "treatment": "Under construction / recently completed \u2014 verify current status",
+   "treatment": "Under construction / recently completed \u00e2\u20ac\u201d verify current status",
    "verified_by": null
   }
  },

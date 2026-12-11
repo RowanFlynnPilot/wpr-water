@@ -122,6 +122,26 @@ ROUND_DAYS = 7
 RISE_RATIO, FALL_RATIO, MIN_ABS_CHANGE = 1.2, 0.8, 0.5
 
 
+def latest_round_row(rows: list[dict]) -> dict:
+    """The highest result in the most recent sampling round.
+
+    Systems sample their entry points on consecutive days, so "the last row
+    by date" is an arbitrary entry point. Wausau, Nov 2026: EP500 read 4.9
+    on the 18th and EP400 read 3.5 on the 19th; reporting 3.5 as "latest"
+    understated the system and dropped it from the above-limit list.
+    """
+    from datetime import date as _date
+    last_date = max(r["date"] for r in rows)
+    in_round = [
+        r for r in rows
+        if (_date.fromisoformat(last_date) - _date.fromisoformat(r["date"])).days <= ROUND_DAYS
+    ]
+    detected = [r for r in in_round if r["value"] is not None]
+    if detected:
+        return max(detected, key=lambda r: r["value"])
+    return max(in_round, key=lambda r: r["date"])
+
+
 def trend_direction(rows: list[dict]) -> dict | None:
     from datetime import date as _date
     if not rows:
@@ -196,7 +216,7 @@ def summarize_pfas(results: list[dict]) -> dict:
         rows = sorted(by_analyte.get(analyte, []), key=lambda r: r["date"])
         if not rows:
             continue
-        last = rows[-1]
+        last = latest_round_row(rows)
         latest[analyte] = {
             "value": last["value"], "units": last["units"],
             "date": last["date"], "qualifier": last["qualifier"],
