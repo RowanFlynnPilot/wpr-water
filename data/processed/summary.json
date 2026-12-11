@@ -1,5 +1,6 @@
 {
- "built_at": "2026-12-11T05:41:52.464642+00:00",
+ "built_at": "2026-12-11T13:50:17.381544+00:00",
+ "pulled_at": "2026-12-06T22:22:50.325979+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
    "value": 70,
@@ -316,8 +317,8 @@
    "status": "OPEN",
    "notes": null,
    "botw_url": "https://apps.dnr.wi.gov/rrbotw/botw-activity-detail?dsn=577387",
-   "wtm_x": 585214.0,
-   "wtm_y": 507077.0
+   "lon": -89.17208,
+   "lat": 45.03415
   },
   {
    "name": "3M - WAUSAU GREYSTONE QUARRY",
@@ -328,8 +329,8 @@
    "status": "OPEN",
    "notes": null,
    "botw_url": "https://apps.dnr.wi.gov/rrbotw/botw-activity-detail?dsn=596321",
-   "wtm_x": 548165.5,
-   "wtm_y": 504402.41
+   "lon": -89.64256,
+   "lat": 45.01251
   },
   {
    "name": "Mid-State Landfill (SF NPL)",
@@ -340,8 +341,8 @@
    "status": "OPEN",
    "notes": "PFOA and PFOS, less than 40 ppt",
    "botw_url": "https://apps.dnr.wi.gov/rrbotw/botw-activity-detail?dsn=210252",
-   "wtm_x": 516818.22,
-   "wtm_y": 486097.05
+   "lon": -90.04026,
+   "lat": 44.84828
   },
   {
    "name": "Wausau Business Incubator",
@@ -352,8 +353,8 @@
    "status": "OPEN",
    "notes": "Soil from Ph2, so proceeded with GW.  May be off-site source",
    "botw_url": "https://apps.dnr.wi.gov/rrbotw/botw-activity-detail?dsn=587081",
-   "wtm_x": 548695.18,
-   "wtm_y": 497093.64
+   "lon": -89.63626,
+   "lat": 44.9467
   },
   {
    "name": "Rhinelander Landfill",
@@ -364,8 +365,8 @@
    "status": "OPEN",
    "notes": null,
    "botw_url": "https://apps.dnr.wi.gov/rrbotw/botw-activity-detail?dsn=200967",
-   "wtm_x": 567659.61,
-   "wtm_y": 572606.62
+   "lon": -89.38861,
+   "lat": 45.62537
   },
   {
    "name": "Rhinelander Municipal Well 7",
@@ -376,8 +377,8 @@
    "status": "OPEN",
    "notes": null,
    "botw_url": "https://apps.dnr.wi.gov/rrbotw/botw-activity-detail?dsn=584094",
-   "wtm_x": 560026.6900000001,
-   "wtm_y": 572796.98
+   "lon": -89.48651,
+   "lat": 45.62757
   },
   {
    "name": "Town of Stella",
@@ -388,8 +389,8 @@
    "status": "OPEN",
    "notes": null,
    "botw_url": "https://apps.dnr.wi.gov/rrbotw/botw-activity-detail?dsn=591257",
-   "wtm_x": 580601.33,
-   "wtm_y": 576890.47
+   "lon": -89.22207,
+   "lat": 45.66292
   }
  ],
  "cleanup_sites_by_city": {

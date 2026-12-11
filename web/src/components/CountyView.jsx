@@ -1,13 +1,38 @@
 import { useMemo, useState } from 'react'
 import { fmtDate, fmtNum, titleCase, typeLabel } from '../format.js'
+import CountyMap, { MEASURES } from './CountyMap.jsx'
 
 const RANKED_PREVIEW = 25
+const FEDERAL_MCL = 4.0
 
 export default function CountyView({ systems, summary, onOpenSystem }) {
-  const [county, setCounty] = useState(null) // null = all six
+  const [county, setCounty] = useState(null) // null = every county
   const [showAll, setShowAll] = useState(false)
+  const [measure, setMeasure] = useState('over')
 
   const counties = Object.keys(summary.counties)
+
+  // One number per county for the map's active measure.
+  const mapValues = useMemo(() => {
+    const out = {}
+    for (const c of counties) {
+      const d = summary.counties[c]
+      if (measure === 'over') {
+        out[c] = systems.filter(
+          (s) =>
+            s.county === c &&
+            Math.max(s.pfas?.latest?.PFOA?.value ?? 0, s.pfas?.latest?.PFOS?.value ?? 0) > FEDERAL_MCL
+        ).length
+      } else if (measure === 'untested') {
+        out[c] = d.systems ? (1 - d.sampled_for_pfas / d.systems) * 100 : null
+      } else if (measure === 'unresolved') {
+        out[c] = d.with_unresolved_violations
+      } else {
+        out[c] = d.private_wells?.nitrate?.exceedance_pct ?? null
+      }
+    }
+    return out
+  }, [systems, summary, measure]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const ranked = useMemo(() => {
     return systems
@@ -28,10 +53,30 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
       <div className="panel">
         <h2>County board</h2>
         <p className="subhead">
-          Click a county to filter. &ldquo;Sampled&rdquo; counts systems with at least one PFAS
-          test on record — most small systems have never been required to test.
+          Choose what to compare, then select a county on the map or a card below to filter the
+          board. &ldquo;Sampled&rdquo; counts systems with at least one PFAS test on record — most
+          small systems have never been required to test.
         </p>
-        <div className="county-grid">
+        <div className="tabs" role="group" aria-label="Map measure">
+          {Object.entries(MEASURES).map(([key, m]) => (
+            <button
+              key={key}
+              className={measure === key ? 'active' : ''}
+              aria-pressed={measure === key}
+              onClick={() => setMeasure(key)}
+            >
+              {m.label}
+            </button>
+          ))}
+        </div>
+        <CountyMap
+          measure={measure}
+          values={mapValues}
+          sites={(summary.pfas_sites || []).filter((s) => s.lon != null)}
+          selected={county}
+          onSelect={setCounty}
+        />
+        <div className="county-grid" style={{ marginTop: 16 }}>
           {counties.map((c) => {
             const d = summary.counties[c]
             return (

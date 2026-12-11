@@ -1,0 +1,127 @@
+{
+ "checked_at": "2026-12-06T22:22:50.325979+00:00",
+ "digests": [
+  {
+   "from": "2026-11-29T22:09:17.030835+00:00",
+   "to": "2026-12-06T22:22:50.325979+00:00",
+   "events": [
+    {
+     "pwsid": "WI7370102",
+     "name": "WAUSAU WATERWORKS",
+     "county": "Marathon",
+     "population": 39994,
+     "kind": "new_pfas_result",
+     "analyte": "PFOA",
+     "value": 4.9,
+     "date": "2026-11-18",
+     "prior_value": 8.4,
+     "prior_date": "2026-08-24",
+     "crossed": null,
+     "text": "Wausau Waterworks (Marathon County): PFOA 8.4 ng/L to 4.9 ng/L, sampled Nov 18, 2026."
+    },
+    {
+     "pwsid": "WI7372590",
+     "name": "NTC AG CENTER",
+     "county": "Marathon",
+     "population": 225,
+     "kind": "new_pfas_result",
+     "analyte": "PFOA",
+     "value": 5.1,
+     "date": "2026-11-18",
+     "prior_value": 4.7,
+     "prior_date": "2024-06-27",
+     "crossed": null,
+     "text": "Ntc Ag Center (Marathon County): PFOA 4.7 ng/L to 5.1 ng/L, sampled Nov 18, 2026."
+    },
+    {
+     "pwsid": "WI7372678",
+     "name": "NTC EPDP BUILDING",
+     "county": "Marathon",
+     "population": 30,
+     "kind": "new_pfas_result",
+     "analyte": "PFOA",
+     "value": 2.8,
+     "date": "2026-11-18",
+     "prior_value": null,
+     "prior_date": null,
+     "crossed": null,
+     "text": "Ntc Epdp Building (Marathon County): PFOA 2.8 ng/L, sampled Nov 18, 2026."
+    },
+    {
+     "pwsid": "WI7372590",
+     "name": "NTC AG CENTER",
+     "county": "Marathon",
+     "population": 225,
+     "kind": "new_pfas_result",
+     "analyte": "PFOS",
+     "value": 1.6,
+     "date": "2026-11-18",
+     "prior_value": 2.1,
+     "prior_date": "2024-06-27",
+     "crossed": null,
+     "text": "Ntc Ag Center (Marathon County): PFOS 2.1 ng/L to 1.6 ng/L, sampled Nov 18, 2026."
+    },
+    {
+     "pwsid": "WI7370102",
+     "name": "WAUSAU WATERWORKS",
+     "county": "Marathon",
+     "population": 39994,
+     "kind": "new_pfas_result",
+     "analyte": "PFOS",
+     "value": 1.2,
+     "date": "2026-11-18",
+     "prior_value": 1.9,
+     "prior_date": "2026-08-24",
+     "crossed": null,
+     "text": "Wausau Waterworks (Marathon County): PFOS 1.9 ng/L to 1.2 ng/L, sampled Nov 18, 2026."
+    },
+    {
+     "pwsid": "WI7500094",
+     "name": "AMHERST WATERWORKS",
+     "county": "Portage",
+     "population": 1119,
+     "kind": "new_pfas_result",
+     "analyte": "PFOS",
+     "value": 0.82,
+     "date": "2026-11-17",
+     "prior_value": 0.92,
+     "prior_date": "2023-05-09",
+     "crossed": null,
+     "text": "Amherst Waterworks (Portage County): PFOS 0.92 ng/L to 0.82 ng/L, sampled Nov 17, 2026."
+    },
+    {
+     "pwsid": "WI7372678",
+     "name": "NTC EPDP BUILDING",
+     "county": "Marathon",
+     "population": 30,
+     "kind": "new_pfas_result",
+     "analyte": "PFOS",
+     "value": 0.91,
+     "date": "2026-11-18",
+     "prior_value": null,
+     "prior_date": null,
+     "crossed": null,
+     "text": "Ntc Epdp Building (Marathon County): PFOS 0.91 ng/L, sampled Nov 18, 2026."
+    },
+    {
+     "pwsid": "WI7501307",
+     "name": "CENTRAL SANDS COMMUNITY HIGH SCHOOL",
+     "county": "Portage",
+     "population": 50,
+     "kind": "first_pfas_sample",
+     "date": "2026-11-20",
+     "text": "Central Sands Community High School (Portage County): first PFAS sample on record, Nov 20, 2026."
+    },
+    {
+     "pwsid": "WI7372678",
+     "name": "NTC EPDP BUILDING",
+     "county": "Marathon",
+     "population": 30,
+     "kind": "first_pfas_sample",
+     "date": "2026-11-18",
+     "text": "Ntc Epdp Building (Marathon County): first PFAS sample on record, Nov 18, 2026."
+    }
+   ]
+  }
+ ]
+}

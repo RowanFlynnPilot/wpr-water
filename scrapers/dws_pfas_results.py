@@ -151,6 +151,12 @@ def main() -> None:
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(json.dumps(all_rows, indent=1))
+    # When the data was actually pulled. The transform can be re-run later
+    # on the same raw files, so its own clock is not the data's date.
+    from datetime import datetime, timezone
+    (OUTPUT_PATH.parent / "pulled_at.json").write_text(
+        json.dumps({"pulled_at": datetime.now(timezone.utc).isoformat()})
+    )
     print(f"Wrote {len(all_rows)} PFAS results to {OUTPUT_PATH}")
 
 

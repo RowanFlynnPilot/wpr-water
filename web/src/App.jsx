@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { loadSummary, loadSystems } from './api.js'
+import { loadDigest, loadSummary, loadSystems } from './api.js'
 import SearchView from './components/SearchView.jsx'
 import FindingsView from './components/FindingsView.jsx'
 import TrendView from './components/TrendView.jsx'
@@ -29,6 +29,13 @@ export default function App() {
   const [systemId, setSystemId] = useState(initial.system) // EPA pwsid
   const [summary, setSummary] = useState(null)
   const [systems, setSystems] = useState(null)
+  const [digest, setDigest] = useState(null)
+
+  // The change digest is an extra panel, not core data: if it fails to load
+  // the tool still works, so it is fetched on its own and logged, not thrown.
+  useEffect(() => {
+    loadDigest().then(setDigest).catch((e) => console.warn('digest unavailable:', e.message))
+  }, [])
   const [error, setError] = useState(null)
 
   useEffect(() => {
@@ -100,7 +107,7 @@ export default function App() {
           </p>
           {summary && (
             <p className="fresh">
-              Data as of {fmtDate(summary.built_at.slice(0, 10))} · updates weekly
+              Data as of {fmtDate(summary.pulled_at.slice(0, 10))} · updates weekly
             </p>
           )}
         </div>
@@ -145,6 +152,7 @@ export default function App() {
             <FindingsView
               systems={systems}
               summary={summary}
+              digest={digest}
               onOpenSystem={(id) => goTo('search', id)}
               onShowTrend={(id) => goTo('trends', id)}
             />
@@ -231,7 +239,7 @@ export default function App() {
             </a>{' '}
             (JSON, updated weekly) — free to reuse with credit.
           </p>
-          <p>Data last built {fmtDate(summary.built_at.slice(0, 10))}.</p>
+          <p>Data last pulled {fmtDate(summary.pulled_at.slice(0, 10))}.</p>
           <p className="tagline">
             <a href="https://wausaupilotandreview.com" target="_blank" rel="noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
               Where Locals Look First For News

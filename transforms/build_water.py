@@ -29,6 +29,8 @@ from pathlib import Path
 
 import yaml
 
+from transforms.digest import build_digest, merge_history, render_markdown
+
 RAW = Path("data/raw")
 PROCESSED = Path("data/processed")
 EDITORIAL_PATH = Path("data/editorial.yaml")
@@ -590,6 +592,8 @@ def main() -> None:
 
     summary = {
         "built_at": datetime.now(timezone.utc).isoformat(),
+        # when the scrapers ran — what "data as of" means to a reader
+        "pulled_at": json.loads((RAW / "pulled_at.json").read_text())["pulled_at"],
         "thresholds": THRESHOLDS,
         "chem_references": CHEM_REFERENCES,
         "counts": {
@@ -633,6 +637,24 @@ def main() -> None:
         vanished = set(prev.get("counties", {})) - set(county_rollup)
         if vanished:
             raise RuntimeError(f"counties vanished vs the previous build: {sorted(vanished)}")
+
+    # What changed since the previous build — computed before it is overwritten.
+    prev_systems_path = PROCESSED / "systems.json"
+    digest_path = PROCESSED / "digest.json"
+    if prev_systems_path.exists() and prev_path.exists():
+        prev_summary = json.loads(prev_path.read_text())
+        digest = build_digest(
+            json.loads(prev_systems_path.read_text()), systems,
+            prev_summary.get("pulled_at") or prev_summary["built_at"], summary["pulled_at"],
+        )
+        history = json.loads(digest_path.read_text()) if digest_path.exists() else None
+        history = merge_history(history, digest, summary["pulled_at"])
+        digest_path.write_text(json.dumps(history, indent=1))
+        if history["digests"]:
+            (PROCESSED / "digest.md").write_text(
+                render_markdown(history["digests"][0]), encoding="utf-8"
+            )
+        print(f"digest: {len(digest['events'])} changes since {digest['from'][:10]}")
 
     PROCESSED.mkdir(parents=True, exist_ok=True)
     (PROCESSED / "pfas_results.json").write_text(json.dumps(results))

@@ -140,6 +140,25 @@ If it ever fails all three: re-run the job (`gh run rerun <id> --failed`)
 
 ## Session log
 
+- **2026-12-11** — Weekly digest and county map (Claude Code).
+  `transforms/digest.py` compares each build with the previous one before
+  it is overwritten and writes `data/processed/digest.json` (last 12
+  non-empty digests) and `digest.md` (plain text for a newsletter or
+  reporter). Events: new PFOA/PFOS round with prior and new value,
+  crossing the 4.0 line either way, first PFAS sample, Hazard Index above
+  1.0, Serious Violator added or removed, lead/copper action level, and
+  changes in unresolved health-based violations. Shown as "What changed"
+  atop the findings view. Seeded with Nov 29 → Dec 6 (9 events), rebuilt
+  with current logic so the latest-round fix did not create false events.
+  Caveat: a future change to transform logic can itself produce events.
+  County board gained an SVG map (`CountyMap.jsx`, outlines from Census
+  TIGERweb committed as `web/src/assets/counties.json`): four measures,
+  county value printed on each shape, DNR PFAS sites plotted (red where
+  DNR flags drinking water affected), select a county to filter the board.
+  `pulled_at` (written by the PFAS scraper to `data/raw/pulled_at.json`)
+  now drives "Data as of", the digest dates and the refresh guard;
+  `built_at` only records when the transform ran. 22 tests.
+
 - **2026-12-10** — Three-month check-in (Claude Code). Pipeline: 6 of 16
   refresh runs failed; Nov 22 was a real miss (all three attempts blocked
   by DNR), Nov 30 and Dec 7 were false alarms from a date-based freshness

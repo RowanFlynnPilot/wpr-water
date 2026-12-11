@@ -14,7 +14,7 @@ function localData() {
     name: 'serve-local-data',
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
-        const m = req.url && req.url.match(/^\/wpr-water\/data\/processed\/([\w.-]+\.json)(\?.*)?$/)
+        const m = req.url && req.url.match(/^\/wpr-water\/data\/processed\/([\w.-]+\.(?:json|md))(\?.*)?$/)
         if (!m) return next()
         const file = path.join(dataDir, m[1])
         if (!fs.existsSync(file)) {

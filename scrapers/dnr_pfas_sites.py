@@ -47,7 +47,8 @@ def main() -> None:
             "inSR": "4326",
             "spatialRel": "esriSpatialRelIntersects",
             "outFields": "*",
-            "returnGeometry": "false",
+            "returnGeometry": "true",
+            "outSR": "4326",  # lon/lat for the widget's map
         },
         headers={"User-Agent": USER_AGENT},
         timeout=(30, 120),
@@ -83,8 +84,8 @@ def main() -> None:
             "status": a.get("SITE_STATUS"),
             "notes": a.get("NOTES"),
             "botw_url": url,
-            "wtm_x": a.get("WTM_X"),
-            "wtm_y": a.get("WTM_Y"),
+            "lon": round(feat["geometry"]["x"], 5),
+            "lat": round(feat["geometry"]["y"], 5),
         })
 
     if not kept:

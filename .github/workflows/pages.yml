@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p _site/data/processed
           cp -r web/dist/. _site/
-          cp data/processed/*.json _site/data/processed/
+          cp data/processed/*.json data/processed/*.md _site/data/processed/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

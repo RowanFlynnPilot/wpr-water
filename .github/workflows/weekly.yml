@@ -38,7 +38,7 @@ jobs:
           # runs by hours, so the last Sunday attempt often lands after
           # midnight UTC. A date check then re-pulled four-hour-old data and
           # opened a false failure issue (Nov 30 and Dec 7, 2026).
-          age=$(python -c "import json,datetime as d; b=d.datetime.fromisoformat(json.load(open('data/processed/summary.json'))['built_at']); print(int((d.datetime.now(d.timezone.utc)-b).total_seconds()//3600))")
+          age=$(python -c "import json,datetime as d; b=d.datetime.fromisoformat(json.load(open('data/raw/pulled_at.json'))['pulled_at']); print(int((d.datetime.now(d.timezone.utc)-b).total_seconds()//3600))")
           if [ "$age" -lt 20 ]; then
             echo "Data built ${age}h ago — nothing to do."
             echo "stale=false" >> "$GITHUB_OUTPUT"

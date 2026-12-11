@@ -8,6 +8,7 @@ async function getJson(name) {
 
 export const loadSummary = () => getJson('summary.json')
 export const loadSystems = () => getJson('systems.json')
+export const loadDigest = () => getJson('digest.json')
 
 // The per-sample files are ~3 MB each — loaded once, on demand, when a
 // trend chart first needs them.
