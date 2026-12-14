@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-11T13:50:17.381544+00:00",
- "pulled_at": "2026-12-06T22:22:50.325979+00:00",
+ "built_at": "2026-12-14T09:29:14.807321+00:00",
+ "pulled_at": "2026-12-14T09:25:32.555962+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
    "value": 70,
@@ -43,8 +43,8 @@
  },
  "counts": {
   "systems": 1236,
-  "pfas_results": 15701,
-  "chem_results": 14800,
+  "pfas_results": 16062,
+  "chem_results": 14816,
   "violations": 2960
  },
  "counties": {
@@ -454,7 +454,7 @@
   "VESPER": 1,
   "WAUSAU": 20,
   "WEIN": 1,
-  "WISCONSIN RAPIDS": 13,
+  "WISCONSIN RAPIDS": 12,
   "WITTENBERG VIL": 1,
   "WOODRUFF": 1
  },
