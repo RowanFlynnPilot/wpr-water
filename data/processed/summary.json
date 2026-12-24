@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-14T09:29:14.807321+00:00",
- "pulled_at": "2026-12-14T09:25:32.555962+00:00",
+ "built_at": "2026-12-24T23:06:23.305172+00:00",
+ "pulled_at": "2026-12-24T23:03:31.865359+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
    "value": 70,
@@ -43,8 +43,8 @@
  },
  "counts": {
   "systems": 1236,
-  "pfas_results": 16062,
-  "chem_results": 14816,
+  "pfas_results": 16252,
+  "chem_results": 14891,
   "violations": 2960
  },
  "counties": {
@@ -423,7 +423,7 @@
   "MARATHON CITY": 2,
   "MARSHFIELD": 8,
   "MEDFORD": 4,
-  "MERRILL": 2,
+  "MERRILL": 1,
   "MINOCQUA": 3,
   "MONICO": 1,
   "MOSINEE": 2,

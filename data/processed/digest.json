@@ -1,6 +1,96 @@
 {
- "checked_at": "2026-12-14T09:25:32.555962+00:00",
+ "checked_at": "2026-12-24T23:03:31.865359+00:00",
  "digests": [
+  {
+   "from": "2026-12-14T09:25:32.555962+00:00",
+   "to": "2026-12-24T23:03:31.865359+00:00",
+   "events": [
+    {
+     "pwsid": "WI7350305",
+     "name": "PINE RIVER SCHOOL FOR YOUNG LEARNERS",
+     "county": "Lincoln",
+     "population": 145,
+     "kind": "new_pfas_result",
+     "analyte": "PFOS",
+     "value": 41.0,
+     "date": "2026-12-14",
+     "prior_value": 51.0,
+     "prior_date": "2026-09-14",
+     "crossed": null,
+     "text": "Pine River School For Young Learners (Lincoln County): PFOS 51 ng/L to 41 ng/L, sampled Dec 14, 2026."
+    },
+    {
+     "pwsid": "WI7350305",
+     "name": "PINE RIVER SCHOOL FOR YOUNG LEARNERS",
+     "county": "Lincoln",
+     "population": 145,
+     "kind": "new_pfas_result",
+     "analyte": "PFOA",
+     "value": 30.0,
+     "date": "2026-12-14",
+     "prior_value": 36.0,
+     "prior_date": "2026-09-14",
+     "crossed": null,
+     "text": "Pine River School For Young Learners (Lincoln County): PFOA 36 ng/L to 30 ng/L, sampled Dec 14, 2026."
+    },
+    {
+     "pwsid": "WI7720108",
+     "name": "WIS RAPIDS WATER WORKS & LIGHTING COMM",
+     "county": "Wood",
+     "population": 20000,
+     "kind": "new_pfas_result",
+     "analyte": "PFOS",
+     "value": 1.9,
+     "date": "2026-12-08",
+     "prior_value": 2.1,
+     "prior_date": "2026-09-14",
+     "crossed": null,
+     "text": "Wis Rapids Water Works & Lighting Comm (Wood County): PFOS 2.1 ng/L to 1.9 ng/L, sampled Dec 8, 2026."
+    },
+    {
+     "pwsid": "WI7371700",
+     "name": "KRONENWETTER WATER & SEWER UTILITY",
+     "county": "Marathon",
+     "population": 6931,
+     "kind": "new_pfas_result",
+     "analyte": "PFOS",
+     "value": 1.1,
+     "date": "2026-12-08",
+     "prior_value": 1.1,
+     "prior_date": "2023-06-19",
+     "crossed": null,
+     "text": "Kronenwetter Water & Sewer Utility (Marathon County): PFOS 1.1 ng/L to 1.1 ng/L, sampled Dec 8, 2026."
+    },
+    {
+     "pwsid": "WI7371700",
+     "name": "KRONENWETTER WATER & SEWER UTILITY",
+     "county": "Marathon",
+     "population": 6931,
+     "kind": "new_pfas_result",
+     "analyte": "PFOA",
+     "value": 0.75,
+     "date": "2026-12-08",
+     "prior_value": 0.94,
+     "prior_date": "2023-06-19",
+     "crossed": null,
+     "text": "Kronenwetter Water & Sewer Utility (Marathon County): PFOA 0.94 ng/L to 0.75 ng/L, sampled Dec 8, 2026."
+    },
+    {
+     "pwsid": "WI7720108",
+     "name": "WIS RAPIDS WATER WORKS & LIGHTING COMM",
+     "county": "Wood",
+     "population": 20000,
+     "kind": "new_pfas_result",
+     "analyte": "PFOA",
+     "value": 0.84,
+     "date": "2026-12-08",
+     "prior_value": 0.94,
+     "prior_date": "2026-09-14",
+     "crossed": null,
+     "text": "Wis Rapids Water Works & Lighting Comm (Wood County): PFOA 0.94 ng/L to 0.84 ng/L, sampled Dec 8, 2026."
+    }
+   ]
+  },
   {
    "from": "2026-12-06T22:22:50.325979+00:00",
    "to": "2026-12-14T09:25:32.555962+00:00",
