@@ -1,0 +1,257 @@
+{
+ "WI4590449": {
+  "psc_id": 500,
+  "psc_name": "Birnamwood Municipal Water Utility",
+  "system": "BIRNAMWOOD WATERWORKS"
+ },
+ "WI4590450": {
+  "psc_id": 630,
+  "psc_name": "Bonduel Water and Sewer Utility",
+  "system": "BONDUEL WATERWORKS"
+ },
+ "WI4590451": {
+  "psc_id": 670,
+  "psc_name": "Bowler Water And Sewer Utility",
+  "system": "BOWLER WATERWORKS"
+ },
+ "WI4590454": {
+  "psc_id": 2410,
+  "psc_name": "Gresham Municipal Water And Sewer Utility",
+  "system": "GRESHAM WATERWORKS"
+ },
+ "WI4590455": {
+  "psc_id": 3440,
+  "psc_name": "Mattoon Municipal Water Utility",
+  "system": "MATTOON WATERWORKS"
+ },
+ "WI4590456": {
+  "psc_id": 5365,
+  "psc_name": "City of Shawano Water and Sewer Utility",
+  "system": "SHAWANO WATERWORKS"
+ },
+ "WI4590457": {
+  "psc_id": 5360,
+  "psc_name": "Shawano Lake Sanitary District #1",
+  "system": "SHAWANO LK SAN DIST 1"
+ },
+ "WI4590462": {
+  "psc_id": 5910,
+  "psc_name": "Tigerton Municipal Water and Sewer Utility",
+  "system": "TIGERTON WATERWORKS"
+ },
+ "WI4590465": {
+  "psc_id": 6740,
+  "psc_name": "Wittenberg Municipal Water and Sewer Utility",
+  "system": "WITTENBERG WATERWORKS"
+ },
+ "WI7340086": {
+  "psc_id": 180,
+  "psc_name": "Antigo Utilities",
+  "system": "ANTIGO WATERWORKS"
+ },
+ "WI7340117": {
+  "psc_id": 1770,
+  "psc_name": "Elcho Sanitary District No 1",
+  "system": "ELCHO SANITARY DISTRICT 1"
+ },
+ "WI7340118": {
+  "psc_id": 6505,
+  "psc_name": "Village of White Lake Water Utility",
+  "system": "WHITE LAKE WATERWORKS"
+ },
+ "WI7350123": {
+  "psc_id": 3610,
+  "psc_name": "Merrill Water Utility",
+  "system": "MERRILL WATERWORKS"
+ },
+ "WI7350127": {
+  "psc_id": 5930,
+  "psc_name": "Tomahawk Municipal Water and Sewer Utility",
+  "system": "TOMAHAWK WATERWORKS"
+ },
+ "WI7370102": {
+  "psc_id": 6300,
+  "psc_name": "Wausau Water Utility",
+  "system": "WAUSAU WATERWORKS"
+ },
+ "WI7370107": {
+  "psc_id": 3298,
+  "psc_name": "Maine Water Utility",
+  "system": "MAINE WATER UTILITY"
+ },
+ "WI7370108": {
+  "psc_id": 5620,
+  "psc_name": "Spencer Municipal Water Utility",
+  "system": "SPENCER WATERWORKS"
+ },
+ "WI7370148": {
+  "psc_id": 10,
+  "psc_name": "Abbotsford Municipal Water Utility",
+  "system": "ABBOTSFORD WATERWORKS"
+ },
+ "WI7370149": {
+  "psc_id": 260,
+  "psc_name": "Athens Municipal Water Utility",
+  "system": "ATHENS WATERWORKS"
+ },
+ "WI7370150": {
+  "psc_id": 1750,
+  "psc_name": "Edgar Municipal Water Utility",
+  "system": "EDGAR WATERWORKS"
+ },
+ "WI7370151": {
+  "psc_id": 3350,
+  "psc_name": "Village of Water Marathon and Sewer Utility",
+  "system": "MARATHON CITY WATERWORKS"
+ },
+ "WI7370159": {
+  "psc_id": 3890,
+  "psc_name": "Mosinee Municipal Water And Sewer Utility",
+  "system": "MOSINEE WATERWORKS"
+ },
+ "WI7370161": {
+  "psc_id": 5180,
+  "psc_name": "Rothschild Municipal Water Utility",
+  "system": "ROTHSCHILD WATERWORKS"
+ },
+ "WI7370162": {
+  "psc_id": 5290,
+  "psc_name": "Schofield Municipal Water and Sewer Utility",
+  "system": "SCHOFIELD WATERWORKS"
+ },
+ "WI7370163": {
+  "psc_id": 6420,
+  "psc_name": "Weston Water Utility",
+  "system": "WESTON MUNICIPAL UTILITIES"
+ },
+ "WI7370168": {
+  "psc_id": 5760,
+  "psc_name": "Stratford Municipal Water and Electric Utility",
+  "system": "STRATFORD WATERWORKS"
+ },
+ "WI7370169": {
+  "psc_id": 1250,
+  "psc_name": "City of Colby Municipal Water Utility",
+  "system": "COLBY WATERWORKS"
+ },
+ "WI7370660": {
+  "psc_id": 5045,
+  "psc_name": "Rib Mountain San Dist",
+  "system": "RIB MOUNTAIN WATER UTILITY"
+ },
+ "WI7371256": {
+  "psc_id": 2483,
+  "psc_name": "Village of Hatley Water Utility",
+  "system": "HATLEY WATERWORKS"
+ },
+ "WI7371700": {
+  "psc_id": 2901,
+  "psc_name": "Kronenwetter Water Utility",
+  "system": "KRONENWETTER WATER & SEWER UTILITY"
+ },
+ "WI7440116": {
+  "psc_id": 2985,
+  "psc_name": "Lakeland Sanitary District #1",
+  "system": "LAKELAND SANITARY DIST 1"
+ },
+ "WI7440126": {
+  "psc_id": 5010,
+  "psc_name": "City of Rhinelander Water Utility",
+  "system": "RHINELANDER WATER & WASTEWATER"
+ },
+ "WI7440129": {
+  "psc_id": 5900,
+  "psc_name": "Three Lakes Sanitary District No 1",
+  "system": "THREE LAKES SANITARY DISTRICT"
+ },
+ "WI7500094": {
+  "psc_id": 160,
+  "psc_name": "Village of Amherst Water Utility",
+  "system": "AMHERST WATERWORKS"
+ },
+ "WI7500127": {
+  "psc_id": 2780,
+  "psc_name": "Junction City Water Utility",
+  "system": "JUNCTION CITY WATERWORKS"
+ },
+ "WI7500136": {
+  "psc_id": 6530,
+  "psc_name": "Whiting Municipal Water And Sewer Utility",
+  "system": "WHITING WATERWORKS"
+ },
+ "WI7500141": {
+  "psc_id": 5690,
+  "psc_name": "Stevens Point Municipal Water Utility",
+  "system": "STEVENS POINT WATERWORKS"
+ },
+ "WI7500726": {
+  "psc_id": 4737,
+  "psc_name": "Village of Plover Municipal Water Utility",
+  "system": "PLOVER WATERWORKS"
+ },
+ "WI7720108": {
+  "psc_id": 6700,
+  "psc_name": "Wisconsin Rapids Water Works and Lighting Commission",
+  "system": "WIS RAPIDS WATER WORKS & LIGHTING COMM"
+ },
+ "WI7720112": {
+  "psc_id": 4670,
+  "psc_name": "Pittsville Municipal Water Utility",
+  "system": "PITTSVILLE WATERWORKS"
+ },
+ "WI7720113": {
+  "psc_id": 4770,
+  "psc_name": "Port Edwards Water Utility",
+  "system": "PORT EDWARDS WATER UTILITY"
+ },
+ "WI7720134": {
+  "psc_id": 6110,
+  "psc_name": "Vesper Municipal Water And Sewer Utility",
+  "system": "VESPER WATERWORKS"
+ },
+ "WI7720165": {
+  "psc_id": 3420,
+  "psc_name": "Marshfield Utilities",
+  "system": "MARSHFIELD UTILITIES"
+ },
+ "WI7720169": {
+  "psc_id": 4050,
+  "psc_name": "Nekoosa Municipal Water Utility",
+  "system": "NEKOOSA WATERWORKS"
+ },
+ "WI7720171": {
+  "psc_id": 510,
+  "psc_name": "Biron Municipal Water Utility",
+  "system": "BIRON WATER UTILITY"
+ },
+ "WI7720994": {
+  "psc_id": 3675,
+  "psc_name": "Village of Milladore Water Utility",
+  "system": "MILLADORE WATERWORKS"
+ },
+ "WI8610124": {
+  "psc_id": 2230,
+  "psc_name": "Gilman Water Utility",
+  "system": "GILMAN WATERWORKS"
+ },
+ "WI8610125": {
+  "psc_id": 3520,
+  "psc_name": "Medford Water works",
+  "system": "MEDFORD WATERWORKS"
+ },
+ "WI8610126": {
+  "psc_id": 5030,
+  "psc_name": "Village of Rib Lake Water Utility",
+  "system": "RIB LAKE WATERWORKS"
+ },
+ "WI8610346": {
+  "psc_id": 6385,
+  "psc_name": "Westboro San Dist Wtr system",
+  "system": "WESTBORO SAN DIST 1"
+ },
+ "WI8610550": {
+  "psc_id": 5683,
+  "psc_name": "Stetsonville Water Utility",
+  "system": "STETSONVILLE WATERWORKS"
+ }
+}

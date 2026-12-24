@@ -142,6 +142,8 @@ export default function SearchView({ systems, summary, systemId, onSelect, onSho
             chemReferences={summary.chem_references}
             cleanupSitesByCity={summary.cleanup_sites_by_city}
             onShowTrend={onShowTrend}
+            systems={systems}
+            onSelect={onSelect}
           />
         </>
       )}

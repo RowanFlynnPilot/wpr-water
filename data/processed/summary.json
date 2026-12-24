@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24T23:23:49.936427+00:00",
+ "built_at": "2026-12-24T23:30:55.172457+00:00",
  "pulled_at": "2026-12-24T23:19:00.259166+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
@@ -393,6 +393,11 @@
    "lat": 45.66292
   }
  ],
+ "service_lines_source": {
+  "source_year": 2025,
+  "finalized": "8/20/2026",
+  "url": "https://psc.wi.gov/Documents/water/LSL_Totals.pdf"
+ },
  "cleanup_sites_by_city": {
   "ABBOTSFORD": 1,
   "ALMOND TN": 1,

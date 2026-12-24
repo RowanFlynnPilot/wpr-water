@@ -272,8 +272,31 @@ def summarize_pfas(results: list[dict]) -> dict:
     }
 
 
+# Lead and copper are tap samples: one monitoring round is many homes over
+# several weeks. Entry-point contaminants are sampled within days.
+CHEM_ROUND_GAP_DAYS = {"lead": 45, "copper": 45, "nitrate": ROUND_DAYS, "arsenic": ROUND_DAYS}
+
+
+def latest_round(rows: list[dict], max_gap_days: int) -> list[dict]:
+    """Rows of the most recent sampling round: walk back from the last sample
+    date for as long as consecutive sample dates are within max_gap_days."""
+    from datetime import date as _date
+    dates = sorted({r["date"] for r in rows}, reverse=True)
+    start = dates[0]
+    for d in dates[1:]:
+        if (_date.fromisoformat(start) - _date.fromisoformat(d)).days > max_gap_days:
+            break
+        start = d
+    return [r for r in rows if r["date"] >= start]
+
+
 def summarize_chem(rows: list[dict]) -> dict:
-    """Per-system chem block: latest and historic max per contaminant key."""
+    """Per-system chem block: latest and historic max per contaminant key.
+
+    "Latest" is the highest result in the latest sampling round, never the
+    last-dated row: Wausau's last lead tap sample read 0 while the highest of
+    that round's 30 samples read 15 µg/L.
+    """
     by_key: dict[str, list[dict]] = defaultdict(list)
     for r in rows:
         by_key[r["key"]].append(r)
@@ -283,12 +306,21 @@ def summarize_chem(rows: list[dict]) -> dict:
         krows = sorted(by_key.get(key, []), key=lambda r: r["date"])
         if not krows:
             continue
-        last = krows[-1]
+        rnd = latest_round(krows, CHEM_ROUND_GAP_DAYS[key])
+        rnd_detected = [r for r in rnd if r["value"] is not None]
+        last = max(rnd_detected, key=lambda r: r["value"]) if rnd_detected else rnd[-1]
         entry = {
             "latest": {
                 "value": last["value"], "units": last["units"],
                 "date": last["date"], "qualifier": last["qualifier"],
                 "sample_source": last["source_code"],
+            },
+            # the round "latest" was drawn from, so the card can say
+            # "highest of N samples" instead of implying a single reading
+            "latest_round": {
+                "samples": len(rnd),
+                "detected": len(rnd_detected),
+                "start": rnd[0]["date"], "end": rnd[-1]["date"],
             },
             "n_results": len(krows),
             "n_detections": sum(1 for r in krows if r["value"] is not None),
@@ -411,6 +443,11 @@ def main() -> None:
     raw_private_wells = json.loads((RAW / "uwsp_private_wells.json").read_text())
     raw_brrts = json.loads((RAW / "dnr_brrts_sites.json").read_text())
     raw_pfas_sites = json.loads((RAW / "dnr_pfas_sites.json").read_text())
+    psc = json.loads((RAW / "psc_lead_service_lines.json").read_text())
+    psc_by_id = {u["psc_id"]: u for u in psc["utilities"]}
+    # Hand-reviewed PWSID -> PSC utility id. A mapped utility missing from the
+    # PSC file is a broken mapping or a changed file: fail, don't skip.
+    psc_map = json.loads(Path("data/psc_utility_map.json").read_text())
     sdwis_systems = json.loads((RAW / "sdwis_water_systems.json").read_text())
     raw_violations = json.loads((RAW / "sdwis_violations.json").read_text())
     editorial = yaml.safe_load(EDITORIAL_PATH.read_text()) or {}
@@ -499,6 +536,15 @@ def main() -> None:
         enf = summarize_enforcement(enforcement_by_pwsid.get(pid, []))
         if enf:
             record["violations"]["enforcement"] = enf
+        if pid in psc_map:
+            u = psc_by_id[psc_map[pid]["psc_id"]]
+            # Utility-owned and customer-owned sides are counted separately by
+            # the PSC; one physical line has both, so the two are never summed.
+            record["service_lines"] = {
+                "report_year": u["report_year"],
+                **{side: {part: u[f"{side}_{part}"] for part in ("total", "lead", "unknown", "galvanized")}
+                   for side in ("utility", "customer")},
+            }
         if dnr.get("pws_id_dnr") in editorial:
             record["editorial"] = editorial[dnr["pws_id_dnr"]]
         systems.append(record)
@@ -605,6 +651,9 @@ def main() -> None:
         "counties": dict(sorted(county_rollup.items())),
         "fish_advisories": advisory_list,
         "pfas_sites": pfas_sites,
+        "service_lines_source": {
+            "source_year": psc["source_year"], "finalized": psc["finalized"], "url": psc["url"],
+        },
         # Open DNR cleanup activities (BRRTS layer 101) by city — all activity
         # types, not PFAS-specific; the layer carries no substance field.
         "cleanup_sites_by_city": dict(sorted(

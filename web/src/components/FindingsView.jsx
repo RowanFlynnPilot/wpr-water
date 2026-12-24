@@ -399,7 +399,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
                   <th className="num">Serves</th>
                   <th className="num">Highest index</th>
                   <th>Recorded</th>
-                  <th className="num">Most recent result</th>
+                  <th className="num">Latest round, highest result</th>
                 </tr>
               </thead>
               <tbody>

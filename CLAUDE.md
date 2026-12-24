@@ -57,6 +57,7 @@ python -m transforms.build_water
 | DNR EM_PFAS ArcGIS (layer 1) | Open PFAS-specific sites: contamination source, media, DNR's drinking-water-affected flag, BOTW link (county from its activity no.) | Nightly | GET, envelope query |
 
 | EPA Water System Boundaries (AGOL FeatureServer) | Service-area polygons by PWSID for the address lookup; `Symbology_Field` says utility-sourced vs EPA-modeled (label modeled ones as estimates) | Versioned releases | POST, `PWSID IN (...)` chunks |
+| PSC `LSL_Totals.pdf` | Service lines by material (lead / unknown / galvanized), utility side and customer side, per PSC-regulated utility. Joined by the hand-reviewed `data/psc_utility_map.json`. Never sum the two sides: one line has both | Annual (August) — run `python -m scrapers.psc_lead_service_lines` by hand, not in the weekly cron | GET PDF |
 | Census Bureau geocoder | Address → lon/lat, called from the reader's browser (JSONP). Disclose it; WPR never receives the address | Live | GET JSONP |
 
 Lead/copper DWS results are individual tap samples; compliance is a 90th-

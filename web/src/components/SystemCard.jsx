@@ -20,6 +20,7 @@ import {
   typeLabel,
   unitLabel,
 } from '../format.js'
+import ServiceAreaMap from './ServiceAreaMap.jsx'
 
 function AnalyteCell({ analyte, latest, historicMax }) {
   const entry = latest?.[analyte]
@@ -120,7 +121,17 @@ function ChemCell({ chemKey, entry, reference }) {
         )}
       </div>
       <div className="a-sub">
-        {fmtDate(entry.latest.date)} · {entry.latest.sample_source === 'Distribution System' ? 'tap sample' : 'entry point'}
+        {entry.latest_round?.samples > 1
+          ? `highest of ${entry.latest_round.samples} ${
+              entry.latest.sample_source === 'Distribution System' ? 'tap samples' : 'samples'
+            }, ${
+              entry.latest_round.start.slice(0, 7) === entry.latest_round.end.slice(0, 7)
+                ? fmtMonthYear(entry.latest_round.end)
+                : `${fmtMonthYear(entry.latest_round.start)} – ${fmtMonthYear(entry.latest_round.end)}`
+            }`
+          : `${fmtDate(entry.latest.date)} · ${
+              entry.latest.sample_source === 'Distribution System' ? 'tap sample' : 'entry point'
+            }`}
         <br />
         {entry.historic_max
           ? `max since 2020: ${entry.historic_max.value} ${unitLabel(entry.historic_max.units)}`
@@ -138,7 +149,7 @@ function ChemCell({ chemKey, entry, reference }) {
   )
 }
 
-export default function SystemCard({ system: s, thresholds, chemReferences, cleanupSitesByCity, onShowTrend }) {
+export default function SystemCard({ system: s, thresholds, chemReferences, cleanupSitesByCity, onShowTrend, systems, onSelect }) {
   const cleanupCount = s.city_served ? cleanupSitesByCity?.[s.city_served.toUpperCase()] : null
   const p = s.pfas
   const v = s.violations
@@ -176,6 +187,7 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
             </>
           )}
         </p>
+        {systems && <ServiceAreaMap system={s} systems={systems} onSelect={onSelect} />}
 
         <h3>PFAS test results</h3>
         {!p.sampled ? (
@@ -299,8 +311,8 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
         <div className="panel">
           <h3>Nitrate, arsenic, lead &amp; copper</h3>
           <p className="subhead">
-            Most recent DNR-recorded sample since 2020 for the classic regulated contaminants.
-            Reference values are shown for context, not as compliance findings.
+            The highest result in each contaminant&rsquo;s most recent DNR-recorded sampling round
+            since 2020. Reference values are shown for context, not as compliance findings.
           </p>
           <div className="analyte-grid">
             {Object.entries(s.chem).map(([key, entry]) => (
@@ -314,6 +326,55 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
               action level is not by itself a violation.
             </p>
           )}
+        </div>
+      )}
+
+      {s.service_lines && (
+        <div className="panel">
+          <h3>Lead service lines</h3>
+          <p className="subhead">
+            The pipe from the water main to a building has two owners: the utility&rsquo;s side
+            and the customer&rsquo;s side. This utility reported these counts to the Public
+            Service Commission for {s.service_lines.report_year}.
+          </p>
+          <div className="table-scroll">
+            <table className="board">
+              <thead>
+                <tr>
+                  <th>Side of the line</th>
+                  <th className="num">Lines</th>
+                  <th className="num">Lead</th>
+                  <th className="num">Unknown, may contain lead</th>
+                  <th className="num">Galvanized</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ['Utility-owned', s.service_lines.utility],
+                  ['Customer-owned', s.service_lines.customer],
+                ].map(([label, side]) => (
+                  <tr key={label}>
+                    <td>{label}</td>
+                    <td className="num mono">{fmtNum(side.total)}</td>
+                    <td className="num mono" style={side.lead ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>
+                      {side.lead == null ? 'none reported' : fmtNum(side.lead)}
+                    </td>
+                    <td className="num mono">{side.unknown == null ? 'none reported' : fmtNum(side.unknown)}</td>
+                    <td className="num mono">{side.galvanized == null ? 'none reported' : fmtNum(side.galvanized)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="note">
+            One physical line appears on both rows, so the two sides are not added together.
+            Lead in the pipe does not by itself mean lead in the water; that depends on corrosion
+            control. Counts are the utility&rsquo;s own, from its{' '}
+            <a href="https://psc.wi.gov/Documents/water/LSL_Totals.pdf" target="_blank" rel="noreferrer">
+              annual report to the PSC
+            </a>
+            .
+          </p>
         </div>
       )}
 

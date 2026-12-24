@@ -8,13 +8,36 @@ silently: non-detect handling, and the trend-direction rule including the
 as a decline.
 """
 
-from transforms.build_water import latest_round_row, parse_result, trend_direction
+from transforms.build_water import (
+    latest_round,
+    latest_round_row,
+    parse_result,
+    summarize_chem,
+    trend_direction,
+)
 
 
 def test_latest_is_the_highest_result_in_the_latest_round():
     # Wausau, Nov 2026: the last-dated row is not the round's high.
     rows = [row("2026-08-24", 8.4, 400), row("2026-11-18", 4.9, 500), row("2026-11-19", 3.5, 400)]
     assert latest_round_row(rows)["value"] == 4.9
+
+
+def test_tap_sample_round_spans_weeks_but_not_years():
+    rows = [row("2022-09-10", 40.0), row("2025-08-01", 15.0), row("2025-08-20", 2.0),
+            row("2025-09-15", 0.0)]
+    got = latest_round(rows, 45)
+    assert [r["date"] for r in got] == ["2025-08-01", "2025-08-20", "2025-09-15"]
+
+
+def test_chem_latest_is_the_round_high_with_its_sample_count():
+    def chem(date, value):
+        return {"key": "lead", "date": date, "value": value, "units": "UG/L",
+                "qualifier": "No problem", "source_code": "Distribution System"}
+    block = summarize_chem([chem("2020-07-02", 15.0), chem("2020-07-13", 3.0), chem("2020-07-15", 0.0)])
+    assert block["lead"]["latest"]["value"] == 15.0
+    assert block["lead"]["latest_round"] == {
+        "samples": 3, "detected": 3, "start": "2020-07-02", "end": "2020-07-15"}
 
 
 def test_latest_round_all_non_detect_returns_the_last_row():
