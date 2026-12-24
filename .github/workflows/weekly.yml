@@ -1,15 +1,9 @@
 name: weekly-data-refresh
 on:
   schedule:
-    # Three staggered Sunday attempts, each on a fresh runner.
-    #
-    # Diagnosed 2026-08-30: some GitHub Actions runner IPs cannot reach
-    # apps.dnr.wi.gov at all — TCP connects are silently dropped, so DNR is
-    # filtering part of the Azure pool. The portal is fine from elsewhere, and
-    # a failed run re-run on a new runner succeeds immediately. Retrying
-    # in-process cannot help (same IP), so the retry has to be a new run.
-    # Later attempts no-op when the data is already fresh, so DNR sees one
-    # pull per week in the normal case.
+    # Three Sunday slots. Each run now makes up to six attempts of its own
+    # (see the pull job), so a slot only fails if six fresh runners in a row
+    # are blocked.
     - cron: "0 15 * * 0"
     - cron: "0 18 * * 0"
     - cron: "0 21 * * 0"
@@ -18,6 +12,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
 
 jobs:
   check:
@@ -27,29 +22,76 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: check
-        name: Skip if the data was already refreshed today
+        name: Skip if the data was pulled recently
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "Manual dispatch — refreshing regardless of data age."
             echo "stale=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          # Compare elapsed hours, not calendar dates: GitHub delays scheduled
-          # runs by hours, so the last Sunday attempt often lands after
-          # midnight UTC. A date check then re-pulled four-hour-old data and
-          # opened a false failure issue (Nov 30 and Dec 7, 2026).
+          # Elapsed hours, not calendar dates: GitHub delays scheduled runs by
+          # hours, so a later slot can land after midnight UTC.
           age=$(python -c "import json,datetime as d; b=d.datetime.fromisoformat(json.load(open('data/raw/pulled_at.json'))['pulled_at']); print(int((d.datetime.now(d.timezone.utc)-b).total_seconds()//3600))")
           if [ "$age" -lt 20 ]; then
-            echo "Data built ${age}h ago — nothing to do."
+            echo "Data pulled ${age}h ago — nothing to do."
             echo "stale=false" >> "$GITHUB_OUTPUT"
           else
-            echo "Data built ${age}h ago — refreshing."
+            echo "Data pulled ${age}h ago — refreshing."
             echo "stale=true" >> "$GITHUB_OUTPUT"
           fi
 
-  refresh:
+  # apps.dnr.wi.gov silently drops connections from part of the GitHub
+  # Actions IP pool. A retry only helps on a NEW runner, and every job gets
+  # one. So the DNR portal pull is a chain of up to six jobs, one at a time:
+  # the first whose runner can reach DNR uploads the raw files, and the rest
+  # see that upload and do nothing. A blocked runner gives up in about 90
+  # seconds, so six tries cost roughly ten minutes and DNR still sees one pull.
+  pull:
     needs: check
     if: needs.check.outputs.stale == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        attempt: [1, 2, 3, 4, 5, 6]
+    steps:
+      - id: have
+        name: Has an earlier attempt already pulled?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          names=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '.artifacts[].name')
+          if echo "$names" | grep -qx dnr-raw; then echo "done=true" >> "$GITHUB_OUTPUT"; else echo "done=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.have.outputs.done == 'false'
+      - uses: actions/setup-python@v5
+        if: steps.have.outputs.done == 'false'
+        with:
+          python-version: "3.12"
+      - id: dnr
+        name: Pull from the DNR portal (attempt ${{ matrix.attempt }})
+        if: steps.have.outputs.done == 'false'
+        # A blocked runner is expected, not a failure of the run: the next
+        # attempt takes over. The refresh job fails loud if none succeeded.
+        continue-on-error: true
+        run: |
+          pip install -q -r requirements.txt
+          python -m scrapers.dws_pfas_results
+          python -m scrapers.dws_chem_results
+      - uses: actions/upload-artifact@v4
+        if: steps.have.outputs.done == 'false' && steps.dnr.outcome == 'success'
+        with:
+          name: dnr-raw
+          path: |
+            data/raw/dws_pfas_results.json
+            data/raw/dws_chem_results.json
+            data/raw/pulled_at.json
+          if-no-files-found: error
+
+  refresh:
+    needs: [check, pull]
+    if: always() && needs.check.outputs.stale == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -57,8 +99,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python -m scrapers.dws_pfas_results
-      - run: python -m scrapers.dws_chem_results
+      # Fails the run if all six attempts were blocked.
+      - uses: actions/download-artifact@v4
+        with:
+          name: dnr-raw
+          path: data/raw
       - run: python -m scrapers.dnr_fish_advisories
       - run: python -m scrapers.dnr_pfas_sites
       - run: python -m scrapers.echo_sdwa
@@ -67,6 +112,7 @@ jobs:
       - run: python -m scrapers.sdwis_water_systems
       - run: python -m scrapers.sdwis_violations
       - run: python -m scrapers.sdwis_enforcement
+      - run: python -m scrapers.epa_service_areas
       - run: python -m transforms.build_water
       - name: Commit refreshed data
         run: |
@@ -83,8 +129,7 @@ jobs:
           for n in $(gh issue list --state open --search '"Weekly data refresh failed" in:title' --json number --jq '.[].number'); do
             gh issue close "$n" --comment "Resolved automatically: a later attempt refreshed the data successfully."
           done
-      # Only alert once a Sunday, after the last scheduled attempt has failed.
-      # Earlier failures are expected to self-heal on the next attempt.
+      # One alert a Sunday, after the last slot has failed.
       - name: Open an issue on failure
         if: failure() && (github.event.schedule == '0 21 * * 0' || github.event_name == 'workflow_dispatch')
         env:
@@ -92,6 +137,6 @@ jobs:
         run: |
           gh issue create \
             --title "Weekly data refresh failed $(date -u +%Y-%m-%d)" \
-            --body "All scheduled attempts failed. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+            --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
-          If this is the usual \`apps.dnr.wi.gov\` connect timeout, the runner's IP is being dropped by DNR — re-running the job on a fresh runner normally succeeds. The live widget keeps serving the last good data until then."
+          If the download of dnr-raw failed, all six runners in this run were blocked by apps.dnr.wi.gov. Re-running the workflow normally succeeds. The live widget keeps serving the last good data until then."

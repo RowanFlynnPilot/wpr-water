@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import SystemCard from './SystemCard.jsx'
+import AddressLookup from './AddressLookup.jsx'
 import { titleCase } from '../format.js'
 
 const QUICK_IDS = [
@@ -46,6 +47,8 @@ export default function SearchView({ systems, summary, systemId, onSelect, onSho
     <div>
       <div className="panel">
         <h2>What&rsquo;s in my water?</h2>
+        <AddressLookup systems={systems} onSelect={onSelect} />
+        <h3 style={{ marginTop: 22 }}>Or search by name</h3>
         <p className="subhead">
           Search {summary.counts.systems.toLocaleString()} public water systems by system name or
           the city it serves. Private wells are not in this database.

@@ -56,6 +56,9 @@ python -m transforms.build_water
 | DNR RR Sites ArcGIS (layer 101) | Open BRRTS cleanup activities (no substance field — never present as PFAS-specific) | Nightly | GET, LIKE on county-encoded BRRTS no. |
 | DNR EM_PFAS ArcGIS (layer 1) | Open PFAS-specific sites: contamination source, media, DNR's drinking-water-affected flag, BOTW link (county from its activity no.) | Nightly | GET, envelope query |
 
+| EPA Water System Boundaries (AGOL FeatureServer) | Service-area polygons by PWSID for the address lookup; `Symbology_Field` says utility-sourced vs EPA-modeled (label modeled ones as estimates) | Versioned releases | POST, `PWSID IN (...)` chunks |
+| Census Bureau geocoder | Address → lon/lat, called from the reader's browser (JSONP). Disclose it; WPR never receives the address | Live | GET JSONP |
+
 Lead/copper DWS results are individual tap samples; compliance is a 90th-
 percentile determination — always carry that caveat. UWSP display requires
 CWSE attribution + "test your own well" disclaimer.

@@ -140,6 +140,27 @@ If it ever fails all three: re-run the job (`gh run rerun <id> --failed`)
 
 ## Session log
 
+- **2026-12-24** — Address lookup and refresh reliability (Claude Code).
+  Lookup: `scrapers/epa_service_areas.py` pulls EPA Water System
+  Boundaries for our PWSIDs (70 of 83 active community systems, 99.6% of
+  their served population; 5 utility-sourced, 65 EPA-modeled) →
+  `data/processed/service_areas.json` (110 KB, lazy-loaded). The search
+  view leads with "Find your water system by address": the address goes
+  to the Census Bureau geocoder (JSONP) and nowhere else; point-in-polygon
+  runs in the browser (`web/src/lookup.js`). "Use my location" skips the
+  geocoder. No hit → private-well guidance. Modeled boundaries are
+  labeled as estimates.
+  Refresh: 6 of the last 8 scheduled attempts were blocked by DNR. The
+  DNR portal pull is now a chain of up to six jobs per run, each on a
+  fresh runner; the first that connects uploads the raw files and the
+  rest skip. Three Sunday slots × six tries. No server rented — revisit
+  only if weeks are still missed.
+  Also fixed: system-card trend line overflowed on phones since Sept.
+  **Needs newsroom confirmation:** Wisconsin NR 809 appears to have moved
+  from 70 ng/L combined to 4.0 ng/L each for PFOA/PFOS (Legislature page
+  CR 25-068: approved Feb 26, 2026, effective July 1, 2026). The tool
+  still labels 70. Confirm with DNR, then update THRESHOLDS + CLAUDE.md.
+
 - **2026-12-11** — Weekly digest and county map (Claude Code).
   `transforms/digest.py` compares each build with the previous one before
   it is overwritten and writes `data/processed/digest.json` (last 12

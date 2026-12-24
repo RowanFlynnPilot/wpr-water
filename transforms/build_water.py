@@ -659,6 +659,24 @@ def main() -> None:
     PROCESSED.mkdir(parents=True, exist_ok=True)
     (PROCESSED / "pfas_results.json").write_text(json.dumps(results))
     (PROCESSED / "chem_results.json").write_text(json.dumps(chem_results))
+
+    # Service-area shapes for the address lookup: only systems in this build.
+    # "sourced" = the utility or state supplied the shape; otherwise it is
+    # EPA's modeled estimate and the widget labels it that way.
+    in_build = {s["pwsid"] for s in systems}
+    areas = [
+        {
+            "pwsid": f["properties"]["PWSID"],
+            "sourced": f["properties"]["Symbology_Field"] == "System Sourced",
+            "polygons": (f["geometry"]["coordinates"] if f["geometry"]["type"] == "MultiPolygon"
+                         else [f["geometry"]["coordinates"]]),
+        }
+        for f in json.loads((RAW / "epa_service_areas.json").read_text())["features"]
+        if f["properties"]["PWSID"] in in_build
+    ]
+    if not areas:
+        raise RuntimeError("no service areas matched the systems in this build")
+    (PROCESSED / "service_areas.json").write_text(json.dumps(areas, separators=(",", ":")))
     (PROCESSED / "systems.json").write_text(json.dumps(systems, indent=1))
     (PROCESSED / "summary.json").write_text(json.dumps(summary, indent=1))
     print(f"systems: {len(systems)} | pfas results: {len(results)} | "

@@ -18,6 +18,12 @@ export function loadPfasResults() {
   return resultsPromise
 }
 
+let areasPromise = null
+export function loadServiceAreas() {
+  if (!areasPromise) areasPromise = getJson('service_areas.json')
+  return areasPromise
+}
+
 let chemPromise = null
 export function loadChemResults() {
   if (!chemPromise) chemPromise = getJson('chem_results.json')

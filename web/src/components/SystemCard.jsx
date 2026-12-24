@@ -222,7 +222,7 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
                     const tr = p.trend[a]
                     const d = DIRECTION[tr.direction]
                     return (
-                      <span key={a} style={{ marginRight: 18, whiteSpace: 'nowrap' }}>
+                      <span key={a} style={{ display: 'inline-block', maxWidth: '100%', marginRight: 18 }}>
                         <strong>{a}</strong>{' '}
                         <span style={{ color: d.color, fontWeight: 700 }}>
                           {d.arrow} {d.label}
