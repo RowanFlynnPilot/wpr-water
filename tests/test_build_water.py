@@ -23,6 +23,19 @@ def test_latest_is_the_highest_result_in_the_latest_round():
     assert latest_round_row(rows)["value"] == 4.9
 
 
+def test_a_recorded_zero_is_null_and_flagged_not_a_measurement():
+    base = {"PwsId": "73701023", "ContamDesc": "LEAD", "UnitsText": "UG/L", "LodText": ".5",
+            "LoqText": None, "SampleDate": "2020-07-15T00:00:00", "SampleTypeDesc": "Compliance",
+            "EpaSourceId": None, "SampleSourceCode": "Distribution System", "SampleResultSeqNo": 1}
+    zero = parse_result({**base, "ResultAmt": "0", "ResultQualifierCode": "No problem"})
+    assert zero["value"] is None and zero["reported_zero"] is True
+    assert zero["qualifier"] == "No problem"
+    nd = parse_result({**base, "ResultAmt": "0", "ResultQualifierCode": "Non-detect"})
+    assert nd["value"] is None and "reported_zero" not in nd
+    hit = parse_result({**base, "ResultAmt": "3.2", "ResultQualifierCode": "No problem"})
+    assert hit["value"] == 3.2 and "reported_zero" not in hit
+
+
 def test_tap_sample_round_spans_weeks_but_not_years():
     rows = [row("2022-09-10", 40.0), row("2025-08-01", 15.0), row("2025-08-20", 2.0),
             row("2025-09-15", 0.0)]

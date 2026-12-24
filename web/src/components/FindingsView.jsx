@@ -135,6 +135,18 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       .filter((s) => s.echo && (s.echo.pb_ale || s.echo.cu_ale))
       .sort((a, b) => (b.population ?? 0) - (a.population ?? 0))
 
+    // Utilities reporting lead or unknown-material service lines to the PSC.
+    // Ranked by the larger side's lead count; the two sides are never summed
+    // (one physical line has both).
+    const lines = (side) => (side.lead ?? 0) + (side.unknown ?? 0)
+    const leadLines = systems
+      .filter((s) => s.service_lines && lines(s.service_lines.utility) + lines(s.service_lines.customer) > 0)
+      .sort((a, b) => {
+        const top = (s) => Math.max(s.service_lines.utility.lead ?? 0, s.service_lines.customer.lead ?? 0)
+        const unk = (s) => Math.max(s.service_lines.utility.unknown ?? 0, s.service_lines.customer.unknown ?? 0)
+        return top(b) - top(a) || unk(b) - unk(a)
+      })
+
     const untested = systems
       .filter((s) => s.active && !s.pfas?.sampled && (s.population ?? 0) >= 500)
       .sort((a, b) => (b.population ?? 0) - (a.population ?? 0))
@@ -143,6 +155,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       recent,
       hazardOver,
       leadCopper,
+      leadLines,
       rising,
       falling,
       overMcl,
@@ -527,6 +540,63 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
               </tbody>
             </table>
           </div>
+        </div>
+      )}
+
+      {f.leadLines.length > 0 && (
+        <div className="panel">
+          <h3>Lead pipes still in the ground</h3>
+          <p className="subhead">
+            Service lines each utility reported as lead, or of unknown material that may be lead,
+            in its {summary.service_lines_source.source_year} annual report to the Public Service
+            Commission. Each line has a utility-owned side and a customer-owned side, counted
+            separately; the same pipe can appear in both columns, so they are not added together.
+            A lead line does not by itself mean lead in the water.
+          </p>
+          <p className="scroll-hint" aria-hidden="true">
+            swipe sideways to see the full table →
+          </p>
+          <div className="table-scroll">
+            <table className="board">
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th className="num">Service lines</th>
+                  <th className="num">Lead, utility side</th>
+                  <th className="num">Lead, customer side</th>
+                  <th className="num">Unknown, utility side</th>
+                  <th className="num">Unknown, customer side</th>
+                </tr>
+              </thead>
+              <tbody>
+                {f.leadLines.map((s) => {
+                  const { utility: u, customer: c } = s.service_lines
+                  const cell = (n) => (n ? fmtNum(n) : '—')
+                  return (
+                    <tr key={s.pwsid}>
+                      <td>
+                        <SystemLink s={s} onOpenSystem={onOpenSystem} />
+                        <div className="result-meta">{s.county} County</div>
+                      </td>
+                      <td className="num mono">{fmtNum(u.total)}</td>
+                      <td className="num mono" style={u.lead ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>{cell(u.lead)}</td>
+                      <td className="num mono" style={c.lead ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>{cell(c.lead)}</td>
+                      <td className="num mono">{cell(u.unknown)}</td>
+                      <td className="num mono">{cell(c.unknown)}</td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="note">
+            Source:{' '}
+            <a href={summary.service_lines_source.url} target="_blank" rel="noreferrer">
+              PSC service line totals
+            </a>
+            , finalized {summary.service_lines_source.finalized}. Only PSC-regulated utilities
+            report; a dash means none reported.
+          </p>
         </div>
       )}
 

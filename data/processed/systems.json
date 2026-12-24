@@ -808,7 +808,7 @@
      "end": "2026-07-23"
     },
     "n_results": 7,
-    "n_detections": 5,
+    "n_detections": 2,
     "first_sample_date": "2020-01-21",
     "historic_max": {
      "value": 0.097,
@@ -1238,7 +1238,7 @@
      "end": "2026-07-23"
     },
     "n_results": 8,
-    "n_detections": 5,
+    "n_detections": 3,
     "first_sample_date": "2020-01-21",
     "historic_max": {
      "value": 0.2,
@@ -1584,7 +1584,7 @@
      "end": "2026-04-29"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 4,
     "first_sample_date": "2020-03-31",
     "historic_max": {
      "value": 0.097,
@@ -1658,7 +1658,7 @@
      "end": "2026-06-01"
     },
     "n_results": 8,
-    "n_detections": 8,
+    "n_detections": 5,
     "first_sample_date": "2020-05-13",
     "historic_max": {
      "value": 0.29,
@@ -1732,7 +1732,7 @@
      "end": "2026-06-01"
     },
     "n_results": 8,
-    "n_detections": 8,
+    "n_detections": 7,
     "first_sample_date": "2020-05-13",
     "historic_max": {
      "value": 0.33,
@@ -1793,7 +1793,7 @@
      "end": "2026-06-01"
     },
     "n_results": 8,
-    "n_detections": 8,
+    "n_detections": 5,
     "first_sample_date": "2020-05-13",
     "historic_max": {
      "value": 0.13,
@@ -1880,7 +1880,7 @@
      "end": "2026-06-01"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 6,
     "first_sample_date": "2020-05-13",
     "historic_max": {
      "value": 0.29,
@@ -2150,7 +2150,7 @@
      "end": "2026-06-17"
     },
     "n_results": 12,
-    "n_detections": 12,
+    "n_detections": 9,
     "first_sample_date": "2021-03-25",
     "historic_max": {
      "value": 0.237,
@@ -2412,7 +2412,7 @@
      "end": "2026-04-29"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 6,
     "first_sample_date": "2020-04-29",
     "historic_max": {
      "value": 1.5,
@@ -2870,7 +2870,7 @@
      "end": "2026-06-09"
     },
     "n_results": 6,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2021-06-02",
     "historic_max": {
      "value": 0.097,
@@ -3200,7 +3200,7 @@
      "end": "2026-05-27"
     },
     "n_results": 6,
-    "n_detections": 6,
+    "n_detections": 3,
     "first_sample_date": "2021-05-24",
     "historic_max": {
      "value": 2.1,
@@ -3511,7 +3511,7 @@
      "end": "2026-09-26"
     },
     "n_results": 7,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2020-09-28",
     "historic_max": {
      "value": 0.11,
@@ -3897,7 +3897,7 @@
      "end": "2026-06-17"
     },
     "n_results": 6,
-    "n_detections": 6,
+    "n_detections": 5,
     "first_sample_date": "2020-09-30",
     "historic_max": {
      "value": 0.203,
@@ -3991,7 +3991,7 @@
      "end": "2026-04-29"
     },
     "n_results": 8,
-    "n_detections": 7,
+    "n_detections": 6,
     "first_sample_date": "2020-05-12",
     "historic_max": {
      "value": 0.15,
@@ -4065,7 +4065,7 @@
      "end": "2026-04-29"
     },
     "n_results": 8,
-    "n_detections": 8,
+    "n_detections": 7,
     "first_sample_date": "2020-05-12",
     "historic_max": {
      "value": 0.4,
@@ -4233,7 +4233,7 @@
      "end": "2026-08-25"
     },
     "n_results": 11,
-    "n_detections": 10,
+    "n_detections": 7,
     "first_sample_date": "2020-08-05",
     "historic_max": {
      "value": 15.1,
@@ -4307,7 +4307,7 @@
      "end": "2026-07-23"
     },
     "n_results": 6,
-    "n_detections": 5,
+    "n_detections": 3,
     "first_sample_date": "2020-01-21",
     "historic_max": {
      "value": 0.19,
@@ -4454,7 +4454,7 @@
      "end": "2026-06-02"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 6,
     "first_sample_date": "2020-08-04",
     "historic_max": {
      "value": 0.56,
@@ -4716,7 +4716,7 @@
      "end": "2026-10-06"
     },
     "n_results": 25,
-    "n_detections": 24,
+    "n_detections": 22,
     "first_sample_date": "2021-09-13",
     "historic_max": {
      "value": 12.959,
@@ -5727,20 +5727,21 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 0.0,
+     "value": null,
      "units": "MG/L",
      "date": "2026-10-07",
      "qualifier": "No problem",
-     "sample_source": "Entry Point"
+     "sample_source": "Entry Point",
+     "reported_zero": true
     },
     "latest_round": {
      "samples": 1,
-     "detected": 1,
+     "detected": 0,
      "start": "2026-10-07",
      "end": "2026-10-07"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 1,
     "first_sample_date": "2023-03-29",
     "historic_max": {
      "value": 0.097,
@@ -5748,8 +5749,8 @@
      "date": "2025-11-03"
     },
     "trend": {
-     "direction": "steady",
-     "latest_value": 0.0,
+     "direction": "falling",
+     "latest_value": null,
      "latest_date": "2026-10-07",
      "prior_value": 0.097,
      "prior_date": "2025-11-03"
@@ -6346,7 +6347,7 @@
      "end": "2026-05-12"
     },
     "n_results": 8,
-    "n_detections": 7,
+    "n_detections": 5,
     "first_sample_date": "2020-04-28",
     "historic_max": {
      "value": 0.21,
@@ -6604,7 +6605,7 @@
      "end": "2026-09-02"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 5,
     "first_sample_date": "2020-09-21",
     "historic_max": {
      "value": 0.163,
@@ -6880,7 +6881,7 @@
      "end": "2026-06-08"
     },
     "n_results": 6,
-    "n_detections": 6,
+    "n_detections": 5,
     "first_sample_date": "2021-06-09",
     "historic_max": {
      "value": 0.817,
@@ -7690,7 +7691,7 @@
      "end": "2026-04-29"
     },
     "n_results": 8,
-    "n_detections": 7,
+    "n_detections": 4,
     "first_sample_date": "2020-05-12",
     "historic_max": {
      "value": 0.097,
@@ -8525,7 +8526,7 @@
      "end": "2026-05-13"
     },
     "n_results": 6,
-    "n_detections": 4,
+    "n_detections": 2,
     "first_sample_date": "2020-09-09",
     "historic_max": {
      "value": 0.097,
@@ -9077,13 +9078,8 @@
      "end": "2026-11-18"
     },
     "n_results": 11,
-    "n_detections": 8,
+    "n_detections": 0,
     "first_sample_date": "2020-05-26",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2020-05-26"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -9338,7 +9334,7 @@
      "end": "2026-04-29"
     },
     "n_results": 7,
-    "n_detections": 6,
+    "n_detections": 4,
     "first_sample_date": "2020-04-21",
     "historic_max": {
      "value": 0.249,
@@ -10121,7 +10117,7 @@
      "end": "2026-06-01"
     },
     "n_results": 7,
-    "n_detections": 5,
+    "n_detections": 3,
     "first_sample_date": "2020-04-28",
     "historic_max": {
      "value": 0.14,
@@ -10237,7 +10233,7 @@
      "end": "2026-05-20"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2023-02-08",
     "historic_max": {
      "value": 0.097,
@@ -10610,7 +10606,7 @@
      "end": "2026-11-23"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2023-11-08",
     "historic_max": {
      "value": 0.194,
@@ -10618,10 +10614,10 @@
      "date": "2026-11-23"
     },
     "trend": {
-     "direction": "steady",
+     "direction": "rising",
      "latest_value": 0.194,
      "latest_date": "2026-11-23",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2025-11-05"
     }
    }
@@ -10746,7 +10742,7 @@
      "end": "2026-11-11"
     },
     "n_results": 5,
-    "n_detections": 4,
+    "n_detections": 2,
     "first_sample_date": "2023-10-03",
     "historic_max": {
      "value": 0.41,
@@ -11272,7 +11268,7 @@
      "end": "2026-09-02"
     },
     "n_results": 7,
-    "n_detections": 6,
+    "n_detections": 5,
     "first_sample_date": "2020-09-21",
     "historic_max": {
      "value": 0.188,
@@ -11364,20 +11360,21 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 0.0,
+     "value": null,
      "units": "MG/L",
      "date": "2026-06-01",
      "qualifier": "No problem",
-     "sample_source": "Entry Point"
+     "sample_source": "Entry Point",
+     "reported_zero": true
     },
     "latest_round": {
      "samples": 1,
-     "detected": 1,
+     "detected": 0,
      "start": "2026-06-01",
      "end": "2026-06-01"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 5,
     "first_sample_date": "2020-05-28",
     "historic_max": {
      "value": 0.69,
@@ -11385,8 +11382,8 @@
      "date": "2021-05-18"
     },
     "trend": {
-     "direction": "steady",
-     "latest_value": 0.0,
+     "direction": "falling",
+     "latest_value": null,
      "latest_date": "2026-06-01",
      "prior_value": 0.097,
      "prior_date": "2025-05-19"
@@ -11451,7 +11448,7 @@
      "end": "2026-06-01"
     },
     "n_results": 7,
-    "n_detections": 4,
+    "n_detections": 3,
     "first_sample_date": "2020-04-28",
     "historic_max": {
      "value": 0.097,
@@ -11606,7 +11603,7 @@
      "end": "2026-06-01"
     },
     "n_results": 5,
-    "n_detections": 4,
+    "n_detections": 2,
     "first_sample_date": "2023-06-19",
     "historic_max": {
      "value": 0.097,
@@ -12068,7 +12065,7 @@
      "end": "2026-06-09"
     },
     "n_results": 7,
-    "n_detections": 3,
+    "n_detections": 1,
     "first_sample_date": "2020-05-13",
     "historic_max": {
      "value": 0.097,
@@ -12354,7 +12351,7 @@
      "end": "2026-06-17"
     },
     "n_results": 6,
-    "n_detections": 6,
+    "n_detections": 5,
     "first_sample_date": "2020-04-15",
     "historic_max": {
      "value": 0.12,
@@ -15888,7 +15885,7 @@
      "end": "2026-10-19"
     },
     "n_results": 5,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-04-05",
     "historic_max": {
      "value": 0.003,
@@ -15962,7 +15959,7 @@
      "end": "2025-05-12"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-05-03",
     "historic_max": {
      "value": 0.003,
@@ -15970,10 +15967,10 @@
      "date": "2023-08-28"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-05-12",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-04-22"
     }
    }
@@ -16238,7 +16235,7 @@
      "end": "2025-06-10"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2022-06-20",
     "historic_max": {
      "value": 2.333,
@@ -16246,10 +16243,10 @@
      "date": "2022-06-20"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-06-10",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-06-04"
     }
    }
@@ -16299,7 +16296,7 @@
      "end": "2025-06-10"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2022-06-20",
     "historic_max": {
      "value": 2.35,
@@ -16307,10 +16304,10 @@
      "date": "2022-06-20"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-06-10",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-06-04"
     }
    }
@@ -16652,7 +16649,7 @@
      "end": "2025-06-24"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-06-13",
     "historic_max": {
      "value": 0.151,
@@ -16660,10 +16657,10 @@
      "date": "2023-07-11"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-06-24",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-05-20"
     }
    }
@@ -16943,7 +16940,7 @@
      "end": "2026-08-19"
     },
     "n_results": 6,
-    "n_detections": 4,
+    "n_detections": 3,
     "first_sample_date": "2021-10-20",
     "historic_max": {
      "value": 0.168,
@@ -17576,7 +17573,7 @@
      "end": "2025-07-15"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-09-19",
     "historic_max": {
      "value": 0.026,
@@ -17725,13 +17722,8 @@
      "end": "2026-06-25"
     },
     "n_results": 5,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2022-07-19",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2023-08-14"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -17875,7 +17867,7 @@
      "end": "2025-04-01"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-12-06",
     "historic_max": {
      "value": 0.115,
@@ -18380,7 +18372,7 @@
      "end": "2025-04-07"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2022-07-26",
     "historic_max": {
      "value": 0.276,
@@ -18805,13 +18797,8 @@
      "end": "2025-07-21"
     },
     "n_results": 4,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2022-10-10",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2023-08-21"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -19272,7 +19259,7 @@
      "end": "2025-06-23"
     },
     "n_results": 4,
-    "n_detections": 4,
+    "n_detections": 3,
     "first_sample_date": "2022-08-22",
     "historic_max": {
      "value": 1.438,
@@ -19283,7 +19270,7 @@
      "direction": "rising",
      "latest_value": 1.438,
      "latest_date": "2025-06-23",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-05-15"
     }
    }
@@ -19433,7 +19420,7 @@
      "end": "2026-08-25"
     },
     "n_results": 5,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-11-28",
     "historic_max": {
      "value": 0.079,
@@ -19864,7 +19851,7 @@
      "end": "2026-08-11"
     },
     "n_results": 5,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2022-12-05",
     "historic_max": {
      "value": 0.795,
@@ -20275,7 +20262,7 @@
      "end": "2025-10-20"
     },
     "n_results": 3,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2022-11-14",
     "historic_max": {
      "value": 0.348,
@@ -20283,10 +20270,10 @@
      "date": "2025-10-20"
     },
     "trend": {
-     "direction": "steady",
+     "direction": "rising",
      "latest_value": 0.348,
      "latest_date": "2025-10-20",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-03-13"
     }
    }
@@ -20802,18 +20789,13 @@
      "end": "2025-04-29"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 0,
     "first_sample_date": "2022-05-24",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2023-08-14"
-    },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-04-29",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-05-15"
     }
    }
@@ -21139,7 +21121,7 @@
      "end": "2025-06-10"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2022-06-20",
     "historic_max": {
      "value": 0.132,
@@ -21147,10 +21129,10 @@
      "date": "2023-05-22"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-06-10",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-06-04"
     }
    }
@@ -21200,7 +21182,7 @@
      "end": "2025-05-05"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2022-11-07",
     "historic_max": {
      "value": 0.212,
@@ -21208,10 +21190,10 @@
      "date": "2023-06-19"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-05-05",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-04-22"
     }
    }
@@ -22843,12 +22825,12 @@
     },
     "latest_round": {
      "samples": 30,
-     "detected": 30,
+     "detected": 11,
      "start": "2020-07-02",
      "end": "2020-07-15"
     },
     "n_results": 30,
-    "n_detections": 30,
+    "n_detections": 11,
     "first_sample_date": "2020-07-02",
     "historic_max": {
      "value": 15.0,
@@ -22866,12 +22848,12 @@
     },
     "latest_round": {
      "samples": 30,
-     "detected": 30,
+     "detected": 23,
      "start": "2020-07-02",
      "end": "2020-07-15"
     },
     "n_results": 30,
-    "n_detections": 30,
+    "n_detections": 23,
     "first_sample_date": "2020-07-02",
     "historic_max": {
      "value": 26.0,
@@ -26462,7 +26444,7 @@
      "end": "2026-06-18"
     },
     "n_results": 33,
-    "n_detections": 32,
+    "n_detections": 25,
     "first_sample_date": "2020-09-23",
     "historic_max": {
      "value": 23.0,
@@ -26485,7 +26467,7 @@
      "end": "2026-06-18"
     },
     "n_results": 33,
-    "n_detections": 33,
+    "n_detections": 32,
     "first_sample_date": "2020-09-23",
     "historic_max": {
      "value": 947.0,
@@ -28104,7 +28086,7 @@
      "end": "2025-03-31"
     },
     "n_results": 2,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-03-07",
     "historic_max": {
      "value": 6.4e-05,
@@ -28968,7 +28950,7 @@
      "end": "2026-08-24"
     },
     "n_results": 8,
-    "n_detections": 6,
+    "n_detections": 3,
     "first_sample_date": "2020-06-16",
     "historic_max": {
      "value": 0.008,
@@ -28991,7 +28973,7 @@
      "end": "2026-07-02"
     },
     "n_results": 42,
-    "n_detections": 35,
+    "n_detections": 25,
     "first_sample_date": "2020-06-16",
     "historic_max": {
      "value": 8.8,
@@ -32100,7 +32082,7 @@
      "end": "2025-01-06"
     },
     "n_results": 2,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2022-07-18",
     "historic_max": {
      "value": 6.5e-05,
@@ -35921,7 +35903,7 @@
      "end": "2025-09-30"
     },
     "n_results": 26,
-    "n_detections": 26,
+    "n_detections": 24,
     "first_sample_date": "2020-09-22",
     "historic_max": {
      "value": 33.325,
@@ -36128,7 +36110,7 @@
      "end": "2025-09-26"
     },
     "n_results": 3,
-    "n_detections": 3,
+    "n_detections": 1,
     "first_sample_date": "2020-12-22",
     "historic_max": {
      "value": 6.9e-05,
@@ -37188,7 +37170,7 @@
      "end": "2026-11-23"
     },
     "n_results": 11,
-    "n_detections": 9,
+    "n_detections": 8,
     "first_sample_date": "2022-09-26",
     "historic_max": {
      "value": 1.7,
@@ -70489,7 +70471,7 @@
      "end": "2026-11-24"
     },
     "n_results": 71,
-    "n_detections": 63,
+    "n_detections": 62,
     "first_sample_date": "2020-02-11",
     "historic_max": {
      "value": 10.9,
@@ -70519,7 +70501,7 @@
      "end": "2026-09-09"
     },
     "n_results": 9,
-    "n_detections": 7,
+    "n_detections": 4,
     "first_sample_date": "2020-09-09",
     "historic_max": {
      "value": 0.0073,
@@ -70838,7 +70820,7 @@
      "end": "2026-10-21"
     },
     "n_results": 197,
-    "n_detections": 192,
+    "n_detections": 189,
     "first_sample_date": "2020-03-17",
     "historic_max": {
      "value": 24.63,
@@ -70868,13 +70850,8 @@
      "end": "2025-03-06"
     },
     "n_results": 2,
-    "n_detections": 1,
-    "first_sample_date": "2022-06-08",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2022-06-08"
-    }
+    "n_detections": 0,
+    "first_sample_date": "2022-06-08"
    },
    "lead": {
     "latest": {
@@ -70891,7 +70868,7 @@
      "end": "2025-09-15"
     },
     "n_results": 30,
-    "n_detections": 20,
+    "n_detections": 10,
     "first_sample_date": "2020-09-13",
     "historic_max": {
      "value": 22.876,
@@ -70914,7 +70891,7 @@
      "end": "2025-09-15"
     },
     "n_results": 30,
-    "n_detections": 30,
+    "n_detections": 15,
     "first_sample_date": "2020-09-13",
     "historic_max": {
      "value": 1760.429,
@@ -71882,7 +71859,7 @@
      "end": "2026-03-25"
     },
     "n_results": 5,
-    "n_detections": 5,
+    "n_detections": 2,
     "first_sample_date": "2020-03-18",
     "historic_max": {
      "value": 0.082,
@@ -71890,10 +71867,10 @@
      "date": "2026-03-25"
     },
     "trend": {
-     "direction": "steady",
+     "direction": "rising",
      "latest_value": 0.082,
      "latest_date": "2026-03-25",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-02-13"
     }
    },
@@ -71935,7 +71912,7 @@
      "end": "2025-09-25"
     },
     "n_results": 15,
-    "n_detections": 15,
+    "n_detections": 13,
     "first_sample_date": "2020-09-24",
     "historic_max": {
      "value": 8.13,
@@ -72884,7 +72861,7 @@
      "end": "2026-03-25"
     },
     "n_results": 6,
-    "n_detections": 6,
+    "n_detections": 1,
     "first_sample_date": "2020-03-18",
     "historic_max": {
      "value": 0.073,
@@ -72892,10 +72869,10 @@
      "date": "2026-03-25"
     },
     "trend": {
-     "direction": "steady",
+     "direction": "rising",
      "latest_value": 0.073,
      "latest_date": "2026-03-25",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-02-13"
     }
    },
@@ -72937,7 +72914,7 @@
      "end": "2025-09-25"
     },
     "n_results": 15,
-    "n_detections": 15,
+    "n_detections": 10,
     "first_sample_date": "2020-09-24",
     "historic_max": {
      "value": 4.336,
@@ -75012,7 +74989,7 @@
      "end": "2024-03-06"
     },
     "n_results": 2,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2021-01-26",
     "historic_max": {
      "value": 5.4e-05,
@@ -75367,7 +75344,7 @@
      "end": "2026-08-10"
     },
     "n_results": 15,
-    "n_detections": 15,
+    "n_detections": 13,
     "first_sample_date": "2020-09-26",
     "historic_max": {
      "value": 12.98,
@@ -83124,13 +83101,8 @@
      "end": "2026-08-05"
     },
     "n_results": 3,
-    "n_detections": 2,
-    "first_sample_date": "2020-09-23",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2020-09-23"
-    }
+    "n_detections": 0,
+    "first_sample_date": "2020-09-23"
    },
    "lead": {
     "latest": {
@@ -83147,7 +83119,7 @@
      "end": "2026-09-09"
     },
     "n_results": 30,
-    "n_detections": 24,
+    "n_detections": 16,
     "first_sample_date": "2020-10-21",
     "historic_max": {
      "value": 110.0,
@@ -85117,7 +85089,7 @@
      "end": "2026-03-10"
     },
     "n_results": 4,
-    "n_detections": 4,
+    "n_detections": 1,
     "first_sample_date": "2020-09-28",
     "historic_max": {
      "value": 0.14,
@@ -85125,10 +85097,10 @@
      "date": "2026-03-10"
     },
     "trend": {
-     "direction": "steady",
+     "direction": "rising",
      "latest_value": 0.14,
      "latest_date": "2026-03-10",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-03-05"
     }
    },
@@ -85170,7 +85142,7 @@
      "end": "2025-09-24"
     },
     "n_results": 15,
-    "n_detections": 13,
+    "n_detections": 10,
     "first_sample_date": "2023-06-19",
     "historic_max": {
      "value": 4.7,
@@ -85685,7 +85657,7 @@
      "end": "2025-08-06"
     },
     "n_results": 6,
-    "n_detections": 5,
+    "n_detections": 1,
     "first_sample_date": "2020-08-13",
     "historic_max": {
      "value": 0.22,
@@ -88206,13 +88178,8 @@
      "end": "2026-05-27"
     },
     "n_results": 3,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2024-05-14",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2024-05-14"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -88893,7 +88860,7 @@
      "end": "2026-05-27"
     },
     "n_results": 6,
-    "n_detections": 4,
+    "n_detections": 3,
     "first_sample_date": "2021-06-09",
     "historic_max": {
      "value": 0.24,
@@ -89125,7 +89092,7 @@
      "end": "2026-05-12"
     },
     "n_results": 8,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2020-05-19",
     "historic_max": {
      "value": 0.36,
@@ -89596,7 +89563,7 @@
      "end": "2026-03-10"
     },
     "n_results": 4,
-    "n_detections": 3,
+    "n_detections": 1,
     "first_sample_date": "2023-03-20",
     "historic_max": {
      "value": 0.17,
@@ -91241,7 +91208,7 @@
      "end": "2026-08-27"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 6,
     "first_sample_date": "2020-09-24",
     "historic_max": {
      "value": 9.4,
@@ -91468,13 +91435,8 @@
      "end": "2026-05-27"
     },
     "n_results": 3,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2024-05-14",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2024-05-14"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -91977,7 +91939,7 @@
      "end": "2026-09-08"
     },
     "n_results": 8,
-    "n_detections": 5,
+    "n_detections": 2,
     "first_sample_date": "2020-09-14",
     "historic_max": {
      "value": 0.14,
@@ -91985,10 +91947,10 @@
      "date": "2024-12-18"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2026-09-08",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2025-08-27"
     }
    }
@@ -92507,20 +92469,21 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 0.0,
+     "value": null,
      "units": "MG/L",
      "date": "2026-06-15",
      "qualifier": "No problem",
-     "sample_source": "Entry Point"
+     "sample_source": "Entry Point",
+     "reported_zero": true
     },
     "latest_round": {
      "samples": 1,
-     "detected": 1,
+     "detected": 0,
      "start": "2026-06-15",
      "end": "2026-06-15"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 2,
     "first_sample_date": "2020-04-02",
     "historic_max": {
      "value": 0.19,
@@ -92529,9 +92492,9 @@
     },
     "trend": {
      "direction": "steady",
-     "latest_value": 0.0,
+     "latest_value": null,
      "latest_date": "2026-06-15",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2025-06-04"
     }
    }
@@ -93082,20 +93045,21 @@
   "chem": {
    "nitrate": {
     "latest": {
-     "value": 0.0,
+     "value": null,
      "units": "MG/L",
      "date": "2026-04-27",
      "qualifier": "No problem",
-     "sample_source": "Entry Point"
+     "sample_source": "Entry Point",
+     "reported_zero": true
     },
     "latest_round": {
      "samples": 1,
-     "detected": 1,
+     "detected": 0,
      "start": "2026-04-27",
      "end": "2026-04-27"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 2,
     "first_sample_date": "2020-05-18",
     "historic_max": {
      "value": 0.15,
@@ -93103,8 +93067,8 @@
      "date": "2025-04-29"
     },
     "trend": {
-     "direction": "steady",
-     "latest_value": 0.0,
+     "direction": "falling",
+     "latest_value": null,
      "latest_date": "2026-04-27",
      "prior_value": 0.15,
      "prior_date": "2025-04-29"
@@ -94404,7 +94368,7 @@
      "end": "2026-04-21"
     },
     "n_results": 7,
-    "n_detections": 7,
+    "n_detections": 3,
     "first_sample_date": "2020-04-07",
     "historic_max": {
      "value": 0.2,
@@ -94498,18 +94462,13 @@
      "end": "2025-04-01"
     },
     "n_results": 3,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2021-01-25",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2021-01-27"
-    },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2025-04-01",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2021-01-27"
     }
    }
@@ -97443,18 +97402,13 @@
      "end": "2026-09-22"
     },
     "n_results": 6,
-    "n_detections": 2,
+    "n_detections": 0,
     "first_sample_date": "2021-08-26",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2024-09-23"
-    },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2026-09-22",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2025-09-25"
     }
    }
@@ -97683,7 +97637,7 @@
      "end": "2026-03-04"
     },
     "n_results": 7,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2021-06-30",
     "historic_max": {
      "value": 0.105,
@@ -98556,13 +98510,8 @@
      "end": "2026-02-02"
     },
     "n_results": 6,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2021-07-21",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2024-04-11"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -98650,7 +98599,7 @@
      "end": "2026-08-28"
     },
     "n_results": 6,
-    "n_detections": 3,
+    "n_detections": 2,
     "first_sample_date": "2020-09-03",
     "historic_max": {
      "value": 0.176,
@@ -98754,7 +98703,7 @@
      "end": "2026-06-10"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2023-09-21",
     "historic_max": {
      "value": 0.1,
@@ -99394,7 +99343,7 @@
      "end": "2026-06-10"
     },
     "n_results": 6,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2021-05-25",
     "historic_max": {
      "value": 0.131,
@@ -99783,13 +99732,8 @@
      "end": "2026-09-30"
     },
     "n_results": 6,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2020-08-20",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2024-09-15"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -100210,7 +100154,7 @@
      "end": "2026-01-08"
     },
     "n_results": 5,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2020-09-23",
     "historic_max": {
      "value": 0.131,
@@ -100218,10 +100162,10 @@
      "date": "2022-07-28"
     },
     "trend": {
-     "direction": "falling",
+     "direction": "steady",
      "latest_value": null,
      "latest_date": "2026-01-08",
-     "prior_value": 0.0,
+     "prior_value": null,
      "prior_date": "2024-06-24"
     }
    }
@@ -100284,13 +100228,8 @@
      "end": "2026-09-10"
     },
     "n_results": 4,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2022-06-01",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2024-09-05"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -100770,7 +100709,7 @@
      "end": "2026-02-26"
     },
     "n_results": 7,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2021-07-21",
     "historic_max": {
      "value": 0.218,
@@ -100886,7 +100825,7 @@
      "end": "2026-09-03"
     },
     "n_results": 7,
-    "n_detections": 6,
+    "n_detections": 5,
     "first_sample_date": "2021-06-30",
     "historic_max": {
      "value": 3.543,
@@ -101277,13 +101216,8 @@
      "end": "2026-09-29"
     },
     "n_results": 7,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2020-06-23",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2023-05-15"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -102342,7 +102276,7 @@
      "end": "2026-09-10"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2023-09-19",
     "historic_max": {
      "value": 0.35,
@@ -102403,13 +102337,8 @@
      "end": "2026-09-10"
     },
     "n_results": 4,
-    "n_detections": 1,
+    "n_detections": 0,
     "first_sample_date": "2023-09-19",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2023-09-19"
-    },
     "trend": {
      "direction": "steady",
      "latest_value": null,
@@ -103604,13 +103533,8 @@
      "end": "2026-03-10"
     },
     "n_results": 7,
-    "n_detections": 2,
-    "first_sample_date": "2020-05-05",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2023-04-25"
-    }
+    "n_detections": 0,
+    "first_sample_date": "2020-05-05"
    },
    "lead": {
     "latest": {
@@ -104625,7 +104549,7 @@
      "end": "2025-08-25"
     },
     "n_results": 4,
-    "n_detections": 2,
+    "n_detections": 1,
     "first_sample_date": "2021-07-26",
     "historic_max": {
      "value": 0.32,
@@ -107527,13 +107451,8 @@
      "end": "2025-09-29"
     },
     "n_results": 2,
-    "n_detections": 1,
-    "first_sample_date": "2022-08-29",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2022-08-29"
-    }
+    "n_detections": 0,
+    "first_sample_date": "2022-08-29"
    },
    "lead": {
     "latest": {
@@ -107568,7 +107487,7 @@
      "end": "2025-09-30"
     },
     "n_results": 10,
-    "n_detections": 9,
+    "n_detections": 7,
     "first_sample_date": "2022-08-29",
     "historic_max": {
      "value": 1.67,
@@ -107962,13 +107881,8 @@
      "end": "2025-06-03"
     },
     "n_results": 2,
-    "n_detections": 1,
-    "first_sample_date": "2022-05-31",
-    "historic_max": {
-     "value": 0.0,
-     "units": "MG/L",
-     "date": "2022-05-31"
-    }
+    "n_detections": 0,
+    "first_sample_date": "2022-05-31"
    },
    "lead": {
     "latest": {
@@ -107985,7 +107899,7 @@
      "end": "2026-10-14"
     },
     "n_results": 40,
-    "n_detections": 40,
+    "n_detections": 39,
     "first_sample_date": "2020-08-11",
     "historic_max": {
      "value": 20.0,
@@ -108008,7 +107922,7 @@
      "end": "2026-10-14"
     },
     "n_results": 40,
-    "n_detections": 40,
+    "n_detections": 39,
     "first_sample_date": "2020-08-11",
     "historic_max": {
      "value": 1916.14,
@@ -112041,7 +111955,7 @@
      "end": "2026-01-28"
     },
     "n_results": 7,
-    "n_detections": 5,
+    "n_detections": 2,
     "first_sample_date": "2020-01-31",
     "historic_max": {
      "value": 0.158,
@@ -112071,7 +111985,7 @@
      "end": "2024-09-04"
     },
     "n_results": 10,
-    "n_detections": 10,
+    "n_detections": 9,
     "first_sample_date": "2021-09-21",
     "historic_max": {
      "value": 0.446,
@@ -112423,7 +112337,7 @@
      "end": "2024-08-20"
     },
     "n_results": 19,
-    "n_detections": 16,
+    "n_detections": 13,
     "first_sample_date": "2022-11-22",
     "historic_max": {
      "value": 0.009803,

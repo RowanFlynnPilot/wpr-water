@@ -94,11 +94,19 @@ def parse_result(row: dict) -> dict:
     # Non-detects are null by policy. A null ResultAmt with another qualifier
     # (chem data has 'Unexplained' rows) is a value DNR did not record —
     # preserved as null with its qualifier, never coerced.
-    if qualifier == "Non-detect" or row["ResultAmt"] is None:
+    #
+    # DNR writes every non-detect as ResultAmt "0". About 300 chem rows carry
+    # the same "0" under another qualifier ("No problem"). A result of 0 is
+    # not a measured concentration, so it is null too — flagged, with DNR's
+    # qualifier kept, so the UI can say "DNR recorded 0" rather than "<LOD".
+    amt = row["ResultAmt"]
+    reported_zero = amt is not None and float(amt) == 0 and qualifier != "Non-detect"
+    if qualifier == "Non-detect" or amt is None or reported_zero:
         value = None
     else:
-        value = float(row["ResultAmt"])
+        value = float(amt)
     return {
+        **({"reported_zero": True} if reported_zero else {}),
         "pws_id_dnr": row["PwsId"],
         "pwsid": epa_pwsid(row["PwsId"]),
         "analyte": row["ContamDesc"],
@@ -314,6 +322,7 @@ def summarize_chem(rows: list[dict]) -> dict:
                 "value": last["value"], "units": last["units"],
                 "date": last["date"], "qualifier": last["qualifier"],
                 "sample_source": last["source_code"],
+                **({"reported_zero": True} if last.get("reported_zero") else {}),
             },
             # the round "latest" was drawn from, so the card can say
             # "highest of N samples" instead of implying a single reading

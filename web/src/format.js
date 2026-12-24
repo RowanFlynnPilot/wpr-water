@@ -65,6 +65,9 @@ export const fmtNum = (n) => (n == null ? '—' : n.toLocaleString('en-US'))
 // Editorial policy: non-detects are null, never 0. Render honestly.
 export function fmtResult(entry) {
   if (!entry) return { text: 'not tested', cls: 'nd' }
+  if (entry.value == null && entry.reported_zero) {
+    return { text: 'not detected', cls: 'nd', title: 'DNR recorded this result as 0, without a non-detect flag' }
+  }
   if (entry.value == null && entry.qualifier && entry.qualifier !== 'Non-detect') {
     // e.g. DNR 'Unexplained' rows: no value in the record, not a non-detect
     return { text: 'n/a', cls: 'nd', title: `No value in DNR's record (qualifier: ${entry.qualifier})` }
