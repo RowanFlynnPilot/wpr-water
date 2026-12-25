@@ -493,6 +493,7 @@ def main() -> None:
     raw_private_wells = json.loads((RAW / "uwsp_private_wells.json").read_text())
     raw_brrts = json.loads((RAW / "dnr_brrts_sites.json").read_text())
     raw_pfas_sites = json.loads((RAW / "dnr_pfas_sites.json").read_text())
+    epa_pfas = json.loads((RAW / "epa_pfas_tools.json").read_text())
     raw_bacteria = json.loads((RAW / "dws_bacteria_positives.json").read_text())
     unknown_sources = {r["SampleSourceCode"] for r in raw_bacteria} - {"Distribution System", "Well"}
     if unknown_sources:
@@ -725,6 +726,10 @@ def main() -> None:
         "counties": dict(sorted(county_rollup.items())),
         "fish_advisories": advisory_list,
         "pfas_sites": pfas_sites,
+        # EPA PFAS Analytic Tools: Superfund sites with PFAS detections in the
+        # eight counties, and counts of industrial-source records in or near
+        # the coverage area (a rectangle, so "near" is literal).
+        "epa_pfas": epa_pfas,
         "service_lines_source": {
             "source_year": psc["source_year"], "finalized": psc["finalized"], "url": psc["url"],
         },

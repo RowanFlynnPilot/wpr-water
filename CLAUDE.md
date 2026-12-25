@@ -41,6 +41,8 @@ python -m scrapers.sdwis_enforcement
 python -m scrapers.echo_sdwa
 python -m scrapers.uwsp_private_wells
 python -m scrapers.dnr_brrts_sites
+python -m scrapers.epa_service_areas
+python -m scrapers.epa_pfas_tools
 python -m transforms.build_water
 ```
 
@@ -61,6 +63,7 @@ python -m transforms.build_water
 
 | EPA Water System Boundaries (AGOL FeatureServer) | Service-area polygons by PWSID for the address lookup; `Symbology_Field` says utility-sourced vs EPA-modeled (label modeled ones as estimates) | Versioned releases | POST, `PWSID IN (...)` chunks |
 | PSC `LSL_Totals.pdf` | Service lines by material (lead / unknown / galvanized), utility side and customer side, per PSC-regulated utility. Joined by the hand-reviewed `data/psc_utility_map.json`. Never sum the two sides: one line has both | Annual (August) — run `python -m scrapers.psc_lead_service_lines` by hand, not in the weekly cron | GET PDF |
+| EPA PFAS Analytic Tools (AGOL FeatureServer) | Superfund sites with PFAS detections (layer 2, by its County field) plus in-or-near-area counts of TRI on-site releases and discharge monitoring records (both zero 2026-12-25). Never use the Industry Sectors layer: it is not evidence of PFAS | ~Weekly | GET |
 | Census Bureau geocoder | Address → lon/lat, called from the reader's browser (JSONP). Disclose it; WPR never receives the address | Live | GET JSONP |
 
 Lead/copper DWS results are individual tap samples; compliance is a 90th-

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T01:33:49.183501+00:00",
+ "built_at": "2026-12-25T01:43:55.996083+00:00",
  "pulled_at": "2026-12-24T23:19:00.259166+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
@@ -408,6 +408,54 @@
    "lat": 45.66292
   }
  ],
+ "epa_pfas": {
+  "superfund_pfas_sites": [
+   {
+    "name": "MID-STATE DISPOSAL, INC. LANDFILL",
+    "epa_id": "WID980823082",
+    "city": "CLEVELAND TOWNSHIP",
+    "county": "Marathon",
+    "npl_status": "Final",
+    "url": "https://www.epa.gov/superfund/mid-state-disposal",
+    "lat": 44.848331,
+    "lon": -90.04
+   },
+   {
+    "name": "SPICKLER LANDFILL",
+    "epa_id": "WID980902969",
+    "city": "SPENCER",
+    "county": "Marathon",
+    "npl_status": "Final",
+    "url": "https://www.epa.gov/superfund/spickler-landfill",
+    "lat": 44.689689,
+    "lon": -90.265611
+   },
+   {
+    "name": "UNITY AUTO MART",
+    "epa_id": "WIN000505544",
+    "city": "UNITY",
+    "county": "Marathon",
+    "npl_status": "Final",
+    "url": "https://www.epa.gov/superfund/unityautomart",
+    "lat": 44.85169,
+    "lon": -90.31548
+   },
+   {
+    "name": "WAUSAU GROUND WATER CONTAMINATION",
+    "epa_id": "WID980993521",
+    "city": "WAUSAU",
+    "county": "Marathon",
+    "npl_status": "Final",
+    "url": "https://www.epa.gov/superfund/wausau-groundwater",
+    "lat": 44.9773,
+    "lon": -89.6292
+   }
+  ],
+  "records_in_or_near_area": {
+   "tri_onsite_releases": 0,
+   "discharge_monitoring": 0
+  }
+ },
  "service_lines_source": {
   "source_year": 2025,
   "finalized": "8/20/2026",

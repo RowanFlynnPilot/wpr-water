@@ -100,6 +100,7 @@ const INDEX = [
     ['f-direction', 'Rising and falling'],
     ['f-hazard', 'Hazard Index'],
     ['f-sites', 'Contamination sites'],
+    ['f-epa-sites', 'EPA records'],
     ['f-untested', 'Never tested'],
   ]],
   ['Lead', [
@@ -897,6 +898,57 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="note">
             Source: DNR EM_PFAS map service, open sites layer; each site links to its DNR BRRTS
             record. &ldquo;Drinking water affected&rdquo; is DNR&rsquo;s own flag.
+          </p>
+        </div>
+      )}
+
+      {summary.epa_pfas && (
+        <div className="panel" id="f-epa-sites">
+          <h3>What EPA&rsquo;s PFAS records show for this area</h3>
+          {summary.epa_pfas.superfund_pfas_sites.length > 0 && (
+            <>
+              <p className="subhead">
+                Federal Superfund sites in the eight counties where EPA records PFAS detections.
+                These are long-standing cleanup sites; a detection there says nothing by itself
+                about any drinking water system.
+              </p>
+              <ul className="plain-list">
+                {summary.epa_pfas.superfund_pfas_sites.map((x) => (
+                  <li key={x.epa_id}>
+                    <a href={x.url} target="_blank" rel="noreferrer">
+                      {titleCase(x.name)}
+                    </a>{' '}
+                    — {titleCase(x.city)}, {x.county} County
+                    <div className="result-meta">
+                      National Priorities List status: {x.npl_status} · EPA ID {x.epa_id}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          <p className="note">
+            {summary.epa_pfas.records_in_or_near_area.tri_onsite_releases === 0 &&
+            summary.epa_pfas.records_in_or_near_area.discharge_monitoring === 0 ? (
+              <>
+                EPA&rsquo;s PFAS tools list no facility in or near the coverage area reporting PFAS
+                releases to the Toxics Release Inventory, and none with PFAS discharge monitoring
+                on record. That reflects what facilities are required to report, not a finding
+                that none uses PFAS.
+              </>
+            ) : (
+              <>
+                EPA&rsquo;s PFAS tools list{' '}
+                {summary.epa_pfas.records_in_or_near_area.tri_onsite_releases} Toxics Release
+                Inventory record(s) and {summary.epa_pfas.records_in_or_near_area.discharge_monitoring}{' '}
+                discharge monitoring record(s) for PFAS in or near the coverage area.
+              </>
+            )}{' '}
+            Source:{' '}
+            <a href="https://echo.epa.gov/trends/pfas-tools" target="_blank" rel="noreferrer">
+              EPA PFAS Analytic Tools
+            </a>
+            .
           </p>
         </div>
       )}
