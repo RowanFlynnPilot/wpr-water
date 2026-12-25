@@ -13,6 +13,7 @@ from transforms.build_water import (
     latest_round_row,
     parse_result,
     summarize_chem,
+    funding_projects,
     summarize_positives,
     surface_water_high,
     trend_direction,
@@ -187,3 +188,33 @@ def test_byproducts_have_reference_values_and_round_rules():
     from transforms.build_water import CHEM_KEYS, CHEM_REFERENCES, CHEM_ROUND_GAP_DAYS
     assert set(CHEM_KEYS.values()) == set(CHEM_REFERENCES) == set(CHEM_ROUND_GAP_DAYS)
     assert CHEM_REFERENCES["tthm"]["value"] == 80 and CHEM_REFERENCES["haa5"]["value"] == 60
+
+
+def _funding(municipality="WESTON, VILLAGE OF", county="Marathon", program="EC", cost=10, sfy=2026):
+    return {"sfy": sfy, "projects": [{"municipality": municipality, "county": county, "program": program,
+                                      "requested_cost": cost, "population": 1, "project_number": "1-01"}]}
+
+
+def test_funding_keeps_only_our_counties_and_puts_pfas_projects_first():
+    lists = {"lists": [
+        {"sfy": 2026, "projects": _funding(program="BASE", cost=99)["projects"]
+                                  + _funding()["projects"]
+                                  + _funding("MADISON, CITY OF", "Dane")["projects"]},
+        _funding(sfy=2025),
+    ]}
+    rows = funding_projects(lists, {"WESTON, VILLAGE OF": "WI7370163"})
+    assert [(r["sfy"], r["program"]) for r in rows] == [(2026, "EC"), (2026, "BASE"), (2025, "EC")]
+    assert rows[0]["pwsid"] == "WI7370163" and "population" not in rows[0]
+
+
+def test_funded_municipality_missing_from_the_map_fails_the_build():
+    import pytest
+    with pytest.raises(RuntimeError, match="sdwlp_municipality_map"):
+        funding_projects({"lists": [_funding("MOSINEE, CITY OF")]}, {})
+
+
+def test_funding_list_names_and_amounts_parse():
+    from scrapers.dnr_sdwlp_funding import amount, municipality_name
+    assert municipality_name("RHINELANDER, CITY OF1,2") == "RHINELANDER, CITY OF"
+    assert municipality_name("THREE LAKES SD #1") == "THREE LAKES SD #1"
+    assert amount("$ 1 ,423,960") == 1423960 and amount("$ -") == 0 and amount("$0") == 0

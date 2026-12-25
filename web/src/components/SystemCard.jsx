@@ -24,6 +24,7 @@ import {
   unitLabel,
 } from '../format.js'
 import ServiceAreaMap from './ServiceAreaMap.jsx'
+import FundingTable from './FundingTable.jsx'
 
 function AnalyteCell({ analyte, latest, historicMax }) {
   const entry = latest?.[analyte]
@@ -345,6 +346,21 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
               not by itself a violation.
             </p>
           )}
+        </div>
+      )}
+
+      {s.funding && (
+        <div className="panel">
+          <h3>On the state&rsquo;s funding lists</h3>
+          <p className="subhead">
+            Projects for this system on DNR&rsquo;s Safe Drinking Water Loan Program funding
+            lists. A funding list is DNR&rsquo;s estimate of the loan and loan forgiveness a project
+            qualifies for in that state fiscal year (July to June). It is not a signed loan, the
+            figures can change, and a project can appear on more than one year&rsquo;s list, so
+            rows are not added together. &ldquo;Forgiveness&rdquo; is the part of a loan that
+            does not have to be repaid.
+          </p>
+          <FundingTable caption="This system's projects on the state's funding lists" projects={s.funding} />
         </div>
       )}
 

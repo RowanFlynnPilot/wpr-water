@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-25T02:48:18.518926+00:00",
+ "built_at": "2026-12-25T04:09:01.272904+00:00",
  "pulled_at": "2026-12-25T02:41:30.838821+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
@@ -1840,6 +1840,246 @@
    "lon": -89.29536
   }
  ],
+ "funding": {
+  "lists": [
+   {
+    "sfy": 2025,
+    "as_of": "Updated January 2, 2025",
+    "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Aid/loans/fundingList/SDWLP_SFY2025_Funding_List.pdf"
+   },
+   {
+    "sfy": 2026,
+    "as_of": "Updated April 22, 2026",
+    "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Aid/loans/fundingList/SDWLP_SFY2026_Funding_List.pdf"
+   }
+  ],
+  "projects": [
+   {
+    "sfy": 2026,
+    "pwsid": "WI7440126",
+    "program": "EC",
+    "municipality": "RHINELANDER, CITY OF",
+    "project_number": "5288-21",
+    "description": "Construct Well No. 9 (EC2)",
+    "county": "Oneida",
+    "requested_cost": 7131000,
+    "loan_amount": 3572050,
+    "ec_forgiveness": 3500000,
+    "general_forgiveness": 58950,
+    "total_forgiveness": 3558950
+   },
+   {
+    "sfy": 2026,
+    "pwsid": "WI7370163",
+    "program": "EC",
+    "municipality": "WESTON, VILLAGE OF",
+    "project_number": "4935-05",
+    "description": "Treat Well #3 for PFAs (EC1)",
+    "county": "Marathon",
+    "requested_cost": 6801998,
+    "loan_amount": 3400999,
+    "ec_forgiveness": 3400999,
+    "general_forgiveness": 0,
+    "total_forgiveness": 3400999
+   },
+   {
+    "sfy": 2026,
+    "pwsid": "WI7720134",
+    "program": "BASE",
+    "municipality": "VESPER, VILLAGE OF",
+    "project_number": "5549-09",
+    "description": "Construction Watermain Loop for Southwest",
+    "county": "Wood",
+    "requested_cost": 2584748,
+    "loan_amount": 1550849,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 1033899,
+    "total_forgiveness": 1033899
+   },
+   {
+    "sfy": 2026,
+    "pwsid": "WI7720134",
+    "program": "BASE",
+    "municipality": "VESPER, VILLAGE OF",
+    "project_number": "5549-07",
+    "description": "Replace Raw Watermain from Wells to Treatment Plant",
+    "county": "Wood",
+    "requested_cost": 2584748,
+    "loan_amount": 2018647,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 566101,
+    "total_forgiveness": 566101
+   },
+   {
+    "sfy": 2026,
+    "pwsid": "WI7720171",
+    "program": "BASE",
+    "municipality": "BIRON, VILLAGE OF",
+    "project_number": "5395-06",
+    "description": "CTH U Loop Extension",
+    "county": "Wood",
+    "requested_cost": 1185502,
+    "loan_amount": 533476,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 652026,
+    "total_forgiveness": 652026
+   },
+   {
+    "sfy": 2026,
+    "pwsid": "WI7500127",
+    "program": "BASE",
+    "municipality": "JUNCTION CITY, VILLAGE OF",
+    "project_number": "4989-11",
+    "description": "Recoat Water Tank",
+    "county": "Portage",
+    "requested_cost": 642849,
+    "loan_amount": 257139,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 385710,
+    "total_forgiveness": 385710
+   },
+   {
+    "sfy": 2026,
+    "pwsid": "WI7500127",
+    "program": "BASE",
+    "municipality": "JUNCTION CITY, VILLAGE OF",
+    "project_number": "4989-12",
+    "description": "Construct Looping Main between Case and 3rd Streets",
+    "county": "Portage",
+    "requested_cost": 608870,
+    "loan_amount": 243548,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 365322,
+    "total_forgiveness": 365322
+   },
+   {
+    "sfy": 2026,
+    "pwsid": "WI4590455",
+    "program": "BASE",
+    "municipality": "MATTOON, VILLAGE OF",
+    "project_number": "4842-06",
+    "description": "Construct Looping Main",
+    "county": "Shawano",
+    "requested_cost": 566995,
+    "loan_amount": 340197,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 226798,
+    "total_forgiveness": 226798
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI8610125",
+    "program": "EC",
+    "municipality": "MEDFORD, CITY OF",
+    "project_number": "4844-03",
+    "description": "Construct Well #14 (EC)",
+    "county": "Taylor",
+    "requested_cost": 2000000,
+    "loan_amount": 1000000,
+    "ec_forgiveness": 1000000,
+    "general_forgiveness": 0,
+    "total_forgiveness": 1000000
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI7440126",
+    "program": "BASE",
+    "municipality": "RHINELANDER, CITY OF",
+    "project_number": "5288-18",
+    "description": "Replace WM on Messner, Rose, Evergreen Streets, Lakeshore Dr",
+    "county": "Oneida",
+    "requested_cost": 3798271,
+    "loan_amount": 2198271,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 1600000,
+    "total_forgiveness": 1600000
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI7720134",
+    "program": "BASE",
+    "municipality": "VESPER, VILLAGE OF",
+    "project_number": "5549-09",
+    "description": "Construction Watermain Loop for Southwest",
+    "county": "Wood",
+    "requested_cost": 2584748,
+    "loan_amount": 1680086,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 904662,
+    "total_forgiveness": 904662
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI7720134",
+    "program": "BASE",
+    "municipality": "VESPER, VILLAGE OF",
+    "project_number": "5549-07",
+    "description": "Replace Raw Watermain from Wells to Treatment Plant",
+    "county": "Wood",
+    "requested_cost": 2584748,
+    "loan_amount": 1889410,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 695338,
+    "total_forgiveness": 695338
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI7440129",
+    "program": "BASE",
+    "municipality": "THREE LAKES SD #1",
+    "project_number": "5441-04",
+    "description": "Replace WM:Stanzil,North,S MI,RR,Olkowski,Nielson,Park,East",
+    "county": "Oneida",
+    "requested_cost": 1363680,
+    "loan_amount": 1363680,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 0,
+    "total_forgiveness": 0
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI8610126",
+    "program": "BASE",
+    "municipality": "RIB LAKE, VILLAGE OF",
+    "project_number": "5367-02",
+    "description": "Water Tower Rehabilitation",
+    "county": "Taylor",
+    "requested_cost": 785900,
+    "loan_amount": 392950,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 392950,
+    "total_forgiveness": 392950
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI7340086",
+    "program": "BASE",
+    "municipality": "ANTIGO, CITY OF",
+    "project_number": "4754-16",
+    "description": "Replace WMs on Edison St",
+    "county": "Langlade",
+    "requested_cost": 747643,
+    "loan_amount": 299057,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 448586,
+    "total_forgiveness": 448586
+   },
+   {
+    "sfy": 2025,
+    "pwsid": "WI4590455",
+    "program": "BASE",
+    "municipality": "MATTOON, VILLAGE OF",
+    "project_number": "4842-06",
+    "description": "Construct Looping Main",
+    "county": "Shawano",
+    "requested_cost": 566995,
+    "loan_amount": 566995,
+    "ec_forgiveness": 0,
+    "general_forgiveness": 0,
+    "total_forgiveness": 0
+   }
+  ]
+ },
  "service_lines_source": {
   "source_year": 2025,
   "finalized": "8/20/2026",

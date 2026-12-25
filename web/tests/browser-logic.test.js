@@ -63,15 +63,17 @@ test('checklist has one row per claim and survives commas and quotes', () => {
   const f = { ...empty, overMcl: [{ s, w: { analyte: 'PFOA', value: 4.9, date: '2026-11-18' } }], untested: [s] }
   const summary = {
     epa_pfas: { superfund_pfas_sites: [{ name: 'OLD LANDFILL', county: 'Marathon', city: 'SPENCER', epa_id: 'WID1', npl_status: 'Final', url: 'https://example.test/site' }] },
+    funding: { lists: [{ sfy: 2026, url: 'https://example.test/list.pdf' }], projects: [{ sfy: 2026, municipality: 'WESTON, VILLAGE OF', county: 'Marathon', project_number: '4935-05', description: '', program: 'EC', requested_cost: 6801998, loan_amount: 3400999, total_forgiveness: 3400999, ec_forgiveness: 3400999 }] },
     surface_water_pfas: [{ site: 'Snowden Lake', county: 'Oneida', year: 2023, pfos: 'Jul-27: 69.5', pfoa: 'Jul-27: 1620**', report_url: null }],
   }
   const rows = checklistRows(f, summary, 'https://example.test/app/')
-  assert.equal(rows.length, 5)
+  assert.equal(rows.length, 6)
+  assert.ok(rows[5][6].includes('requested cost $6,801,998'))
   assert.equal(rows[3][1], 'Old Landfill')
   assert.ok(rows[4][6].includes('PFOA Jul-27: 1620**'), 'surface water result is passed through as typed')
   assert.equal(rows[1][6], 'Latest PFOA result 4.9 ng/L, sampled 2026-11-18')
   assert.equal(rows[1][8], 'https://example.test/app/#/search/WI1')
   const csv = toCsv(rows)
-  assert.equal(csv.split('\r\n').length, 5)
+  assert.equal(csv.split('\r\n').length, 6)
   assert.ok(csv.includes('"Acme ""well"", Inc"') || csv.includes('""'), 'quotes are doubled')
 })

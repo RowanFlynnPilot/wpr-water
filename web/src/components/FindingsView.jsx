@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { checklistRows, toCsv } from '../checklist.js'
+import FundingTable from './FundingTable.jsx'
 import {
   DIRECTION,
   HAZARD_INDEX,
@@ -103,6 +104,7 @@ const INDEX = [
     ['f-sites', 'Contamination sites'],
     ['f-epa-sites', 'EPA records'],
     ['f-surface', 'Rivers and lakes'],
+    ['f-funding', 'Project funding'],
     ['f-untested', 'Never tested'],
   ]],
   ['Lead', [
@@ -944,6 +946,44 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
 
       {summary.surface_water_pfas.length > 0 && (
         <SurfaceWaterPanel sites={summary.surface_water_pfas} />
+      )}
+
+      {summary.funding.projects.length > 0 && (
+        <div className="panel" id="f-funding">
+          <h3>Water projects on the state&rsquo;s funding lists</h3>
+          <p className="subhead">
+            Projects in the eight counties on DNR&rsquo;s Safe Drinking Water Loan Program funding
+            lists for state fiscal years {summary.funding.lists.map((l) => l.sfy).join(' and ')},
+            emerging-contaminant projects first. That federal program pays for work on PFAS
+            and some other contaminants; DNR&rsquo;s project description says which.
+            A funding list is DNR&rsquo;s estimate of the loan and loan forgiveness a project
+            qualifies for in that state fiscal year (July to June). It is not a signed loan, the
+            figures can change, and a project can appear on more than one year&rsquo;s list, so
+            rows are not added together. &ldquo;Forgiveness&rdquo; is the part of a loan that
+            does not have to be repaid.
+          </p>
+          <FundingTable
+            caption="Water projects on the state's funding lists"
+            projects={summary.funding.projects}
+            system={(p) => {
+              const s = systems.find((x) => x.pwsid === p.pwsid)
+              return <SystemLink s={s} onOpenSystem={onOpenSystem} />
+            }}
+          />
+          <p className="note">
+            Source: DNR Safe Drinking Water Loan Program final funding lists:{' '}
+            {summary.funding.lists.map((l, i) => (
+              <span key={l.sfy}>
+                {i > 0 && ', '}
+                <a href={l.url} target="_blank" rel="noreferrer">
+                  {l.sfy}
+                </a>{' '}
+                ({l.as_of.replace(/^Updated /, 'updated ')})
+              </span>
+            ))}
+            . The lead-service-line list is not included.
+          </p>
+        </div>
       )}
 
       <div className="panel" id="f-untested">

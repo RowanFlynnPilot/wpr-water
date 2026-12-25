@@ -30,6 +30,7 @@ from pathlib import Path
 
 import yaml
 
+from scrapers.dws_pfas_results import COUNTIES
 from transforms.digest import build_digest, merge_history, render_markdown
 
 RAW = Path("data/raw")
@@ -331,6 +332,29 @@ def surface_water_high(recorded: str) -> float | None:
     return max(values) if values else None
 
 
+def funding_projects(sdwlp: dict, municipality_map: dict) -> list[dict]:
+    """Coverage-area projects on DNR's funding lists, newest year first,
+    emerging-contaminant (PFAS) projects ahead of base projects.
+
+    One row per project per year, exactly as listed. The same project can
+    be on two years' lists, and a list is an eligibility estimate rather
+    than a signed loan, so nothing here is ever summed.
+    """
+    ours = set(COUNTIES.values())
+    out = []
+    for lst in sdwlp["lists"]:
+        for p in lst["projects"]:
+            if p["county"] not in ours:
+                continue
+            if p["municipality"] not in municipality_map:
+                raise RuntimeError(
+                    f"{p['municipality']} ({p['county']}) is on the SFY {lst['sfy']} funding list "
+                    "but not in data/sdwlp_municipality_map.json")
+            out.append({"sfy": lst["sfy"], "pwsid": municipality_map[p["municipality"]],
+                        **{k: v for k, v in p.items() if k != "population"}})
+    return sorted(out, key=lambda p: (-p["sfy"], p["program"] != "EC", -p["requested_cost"]))
+
+
 def summarize_positives(rows: list[dict]) -> dict:
     """Bacteria-positive samples since 2020 for one organism, split by where the
     sample was taken.
@@ -557,6 +581,12 @@ def main() -> None:
     # Hand-reviewed PWSID -> PSC utility id. A mapped utility missing from the
     # PSC file is a broken mapping or a changed file: fail, don't skip.
     psc_map = json.loads(Path("data/psc_utility_map.json").read_text())
+    # DNR Safe Drinking Water Loan Program funding lists, coverage-area rows.
+    # Hand-reviewed municipality -> PWSID; an unmapped municipality in our
+    # counties fails the build rather than dropping a funded project.
+    sdwlp = json.loads((RAW / "dnr_sdwlp_funding.json").read_text())
+    sdwlp_map = json.loads(Path("data/sdwlp_municipality_map.json").read_text())
+    funding = funding_projects(sdwlp, sdwlp_map)
     sdwis_systems = json.loads((RAW / "sdwis_water_systems.json").read_text())
     raw_violations = json.loads((RAW / "sdwis_violations.json").read_text())
     editorial = yaml.safe_load(EDITORIAL_PATH.read_text()) or {}
@@ -645,6 +675,8 @@ def main() -> None:
         enf = summarize_enforcement(enforcement_by_pwsid.get(pid, []))
         if enf:
             record["violations"]["enforcement"] = enf
+        if any(p["pwsid"] == pid for p in funding):
+            record["funding"] = [p for p in funding if p["pwsid"] == pid]
         for organism in BACTERIA_KEYS.values():
             if (pid, organism) in bacteria_by_system:
                 record[organism] = summarize_positives(bacteria_by_system[(pid, organism)])
@@ -778,6 +810,10 @@ def main() -> None:
         # the coverage area (a rectangle, so "near" is literal).
         "epa_pfas": epa_pfas,
         "surface_water_pfas": surface_water,
+        "funding": {
+            "lists": [{"sfy": l["sfy"], "as_of": l["as_of"], "url": l["url"]} for l in sdwlp["lists"]],
+            "projects": funding,
+        },
         "service_lines_source": {
             "source_year": psc["source_year"], "finalized": psc["finalized"], "url": psc["url"],
         },
