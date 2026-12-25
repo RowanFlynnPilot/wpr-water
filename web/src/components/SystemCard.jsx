@@ -383,15 +383,15 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
             and the customer&rsquo;s side. This utility reported these counts to the Public
             Service Commission for {s.service_lines.report_year}.
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>Side of the line</th>
-                  <th className="num">Lines</th>
-                  <th className="num">Lead</th>
-                  <th className="num">Unknown, may contain lead</th>
-                  <th className="num">Galvanized</th>
+                  <th scope="col">Side of the line</th>
+                  <th scope="col" className="num">Lines</th>
+                  <th scope="col" className="num">Lead</th>
+                  <th scope="col" className="num">Unknown, may contain lead</th>
+                  <th scope="col" className="num">Galvanized</th>
                 </tr>
               </thead>
               <tbody>
@@ -497,14 +497,14 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
               </p>
             )}
             {v.detail && v.detail.length > 0 && (
-              <div className="table-scroll">
+              <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
                 <table className="board">
                   <thead>
                     <tr>
-                      <th>Date</th>
-                      <th>Rule</th>
-                      <th>Type</th>
-                      <th>Status</th>
+                      <th scope="col">Date</th>
+                      <th scope="col">Rule</th>
+                      <th scope="col">Type</th>
+                      <th scope="col">Status</th>
                     </tr>
                   </thead>
                   <tbody>

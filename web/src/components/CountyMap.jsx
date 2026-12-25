@@ -32,6 +32,11 @@ export const MEASURES = {
     fmt: (v) => `${v.toFixed(1)}%`,
     note: 'Percent of voluntary private-well samples above 10 mg/L (UW–Stevens Point, since 1985).',
   },
+  lead: {
+    label: 'Lead service lines',
+    fmt: (v) => v.toLocaleString('en-US'),
+    note: 'Utility-owned lead service lines reported to the Public Service Commission, summed across the county’s regulated utilities. Customer-owned sides are counted separately and not included.',
+  },
 }
 
 // Equirectangular with a cos(latitude) correction: accurate enough for an

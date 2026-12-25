@@ -204,18 +204,18 @@ export default function TrendChart({ points, series, refLines = [], unit = 'ng/L
                 {v > 0 && (
                   <line x1={M.left} x2={W - M.right} y1={y(v)} y2={y(v)} stroke="#eeeeee" strokeWidth="1" />
                 )}
-                <text x={M.left - 9} y={y(v) + 3.5} textAnchor="end" fontSize="10.5" fill="#888" fontFamily="JetBrains Mono Variable, monospace">
+                <text x={M.left - 9} y={y(v) + 3.5} textAnchor="end" fontSize="10.5" fill="#666" fontFamily="JetBrains Mono Variable, monospace">
                   {v}
                 </text>
               </g>
             ))}
             {/* unit, horizontal, above the axis numbers */}
-            <text x={M.left - 9} y={M.top - 10} textAnchor="end" fontSize="10.5" fill="#888" fontFamily="Oswald Variable, sans-serif" letterSpacing="0.06em">
+            <text x={M.left - 9} y={M.top - 10} textAnchor="end" fontSize="10.5" fill="#666" fontFamily="Oswald Variable, sans-serif" letterSpacing="0.06em">
               {unit}
             </text>
             {/* self-attribution for screenshots */}
             {caption && (
-              <text x={W - M.right} y={M.top - 10} textAnchor="end" fontSize="9.5" fill="#999" fontFamily="Oswald Variable, sans-serif" letterSpacing="0.06em">
+              <text x={W - M.right} y={M.top - 10} textAnchor="end" fontSize="9.5" fill="#6b6b6b" fontFamily="Oswald Variable, sans-serif" letterSpacing="0.06em">
                 {caption}
               </text>
             )}

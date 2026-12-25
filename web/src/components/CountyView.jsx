@@ -27,6 +27,11 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
         out[c] = d.systems ? (1 - d.sampled_for_pfas / d.systems) * 100 : null
       } else if (measure === 'unresolved') {
         out[c] = d.with_unresolved_violations
+      } else if (measure === 'lead') {
+        const reporting = systems.filter((s) => s.county === c && s.service_lines)
+        out[c] = reporting.length
+          ? reporting.reduce((n, s) => n + (s.service_lines.utility.lead ?? 0), 0)
+          : null
       } else {
         out[c] = d.private_wells?.nitrate?.exceedance_pct ?? null
       }
@@ -139,18 +144,18 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
         <p className="scroll-hint" aria-hidden="true">
           swipe sideways to see the full table →
         </p>
-        <div className="table-scroll">
+        <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
           <table className="board">
             <thead>
               <tr>
-                <th>System</th>
-                <th>County</th>
-                <th>Type</th>
-                <th className="num">Serves</th>
-                <th className="num">Unresolved health-based</th>
-                <th className="num">Unresolved total</th>
-                <th>Open since</th>
-                <th>PFAS tested?</th>
+                <th scope="col">System</th>
+                <th scope="col">County</th>
+                <th scope="col">Type</th>
+                <th scope="col" className="num">Serves</th>
+                <th scope="col" className="num">Unresolved health-based</th>
+                <th scope="col" className="num">Unresolved total</th>
+                <th scope="col">Open since</th>
+                <th scope="col">PFAS tested?</th>
               </tr>
             </thead>
             <tbody>
@@ -210,16 +215,16 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>County</th>
-                  <th className="num">Nitrate samples</th>
-                  <th className="num">Median (mg/L)</th>
-                  <th className="num">% over 10 mg/L standard</th>
-                  <th className="num">Coliform samples</th>
-                  <th className="num">% positive</th>
+                  <th scope="col">County</th>
+                  <th scope="col" className="num">Nitrate samples</th>
+                  <th scope="col" className="num">Median (mg/L)</th>
+                  <th scope="col" className="num">% over 10 mg/L standard</th>
+                  <th scope="col" className="num">Coliform samples</th>
+                  <th scope="col" className="num">% positive</th>
                 </tr>
               </thead>
               <tbody>
@@ -265,14 +270,14 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>Waters</th>
-                  <th>Contaminants</th>
-                  <th>Advice</th>
-                  <th>Effective</th>
+                  <th scope="col">Waters</th>
+                  <th scope="col">Contaminants</th>
+                  <th scope="col">Advice</th>
+                  <th scope="col">Effective</th>
                 </tr>
               </thead>
               <tbody>

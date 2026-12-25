@@ -219,7 +219,7 @@ button.linklike:hover { color: var(--black); }
   background: var(--paper);
   color: var(--ink);
 }
-.search-input::placeholder { color: #999; font-style: italic; }
+.search-input::placeholder { color: #6b6b6b; font-style: italic; }
 .search-input:focus { outline: 2px solid var(--teal); outline-offset: -1px; }
 
 .result-list { list-style: none; margin: 10px 0 0; padding: 0; }
@@ -289,7 +289,7 @@ button.linklike:hover { color: var(--black); }
 .analyte-cell .a-val .unit { font-size: 11px; color: var(--ink-soft); }
 .analyte-cell .a-sub { font-size: 11px; color: var(--ink-soft); }
 .analyte-cell .a-flag { font-size: 10px; font-family: var(--head); letter-spacing: 0.04em; color: var(--danger); text-transform: uppercase; }
-.a-val.trace .tracemark { font-size: 10px; font-family: var(--head); letter-spacing: 0.05em; color: var(--slate); text-transform: uppercase; vertical-align: super; }
+.a-val.trace .tracemark { font-size: 10px; font-family: var(--head); letter-spacing: 0.05em; color: #4f6875; text-transform: uppercase; vertical-align: super; }
 
 .combined-row {
   display: flex;
@@ -473,6 +473,7 @@ table.board td { border-bottom: 1px solid var(--line-soft); padding: 7px 8px; ve
 table.board td .mono { font-size: 12.5px; }
 table.board tr:hover td { background: var(--wash); }
 .table-scroll { overflow-x: auto; }
+.table-scroll:focus-visible { outline: 2px solid var(--black); outline-offset: 2px; }
 
 summary {
   font-family: var(--head);
@@ -517,6 +518,21 @@ summary {
 .lookup .result-list button { flex-wrap: wrap; }
 .lookup .result-meta { white-space: normal; }
 .lookup-privacy { font-size: 11.5px; color: var(--ink-soft); margin: 10px 0 0; }
+
+.findings-index { margin: 14px 0 4px; font-size: 13.5px; line-height: 1.9; }
+.findings-index > div { display: flex; flex-wrap: wrap; gap: 0 14px; align-items: baseline; }
+.findings-index .fi-group {
+  font-family: var(--font-head, 'Oswald Variable', sans-serif); text-transform: uppercase;
+  letter-spacing: 0.06em; font-size: 12px; min-width: 150px;
+}
+.panel[id] { scroll-margin-top: 8px; }
+
+.embed-credit { font-size: 12px; margin: 8px 0 0; }
+.embed-code {
+  display: block; width: 100%; font-family: var(--font-mono, monospace); font-size: 12px;
+  padding: 8px; border: 1px solid var(--rule, #ddd); background: #f7f7f7; resize: vertical;
+}
+.lookup-saved { font-size: 13.5px; margin: 0 0 12px; padding: 8px 12px; background: #f2f7f6; border-left: 3px solid #3a867c; }
 
 .plain-list { list-style: none; margin: 8px 0 0; padding: 0; }
 .plain-list li { padding: 8px 0; border-top: 1px solid var(--rule, #ddd); font-size: 14px; line-height: 1.5; }

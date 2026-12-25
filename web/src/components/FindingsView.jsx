@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { checklistRows, toCsv } from '../checklist.js'
 import {
   DIRECTION,
   HAZARD_INDEX,
@@ -60,7 +61,7 @@ function WhatChanged({ digest, onOpenSystem }) {
   if (!latest) return null
   const events = open ? latest.events : latest.events.slice(0, DIGEST_PREVIEW)
   return (
-    <div className="panel">
+    <div className="panel" id="f-changes">
       <h3>What changed</h3>
       <p className="subhead">
         {latest.events.length} {latest.events.length === 1 ? 'change' : 'changes'} in the
@@ -89,6 +90,60 @@ function WhatChanged({ digest, onOpenSystem }) {
         <a href="data/processed/digest.md">plain text</a> for reuse.
       </p>
     </div>
+  )
+}
+
+const INDEX = [
+  ['PFAS', [
+    ['f-recent', 'Newest results'],
+    ['f-pfas-over', 'Above the federal limit'],
+    ['f-direction', 'Rising and falling'],
+    ['f-hazard', 'Hazard Index'],
+    ['f-sites', 'Contamination sites'],
+    ['f-untested', 'Never tested'],
+  ]],
+  ['Lead', [
+    ['f-lead-ale', 'Action level exceeded'],
+    ['f-lead-stale', 'No recent sampling'],
+    ['f-lead-lines', 'Lead pipes in the ground'],
+  ]],
+  ['Other contaminants', [
+    ['f-nitrate', 'Nitrate'],
+    ['f-rad', 'Radioactivity'],
+    ['f-ecoli', 'E. coli'],
+  ]],
+  ['This week', [['f-changes', 'What changed']]],
+]
+
+// Jump links to the sections that are on the page. Sections with nothing to
+// report are not rendered, so the index checks the document after each render.
+function FindingsIndex({ digest }) {
+  const [present, setPresent] = useState(null)
+  useEffect(() => {
+    setPresent(new Set(INDEX.flatMap(([, items]) => items.map(([id]) => id)).filter((id) => document.getElementById(id))))
+  }, [digest]) // the "what changed" panel appears once the digest has loaded
+  if (!present) return null
+  return (
+    <nav className="findings-index" aria-label="Sections on this page">
+      {INDEX.map(([group, items]) => {
+        const shown = items.filter(([id]) => present.has(id))
+        if (shown.length === 0) return null
+        return (
+          <div key={group}>
+            <span className="fi-group">{group}</span>
+            {shown.map(([id, label]) => (
+              <button
+                key={id}
+                className="linklike"
+                onClick={() => document.getElementById(id).scrollIntoView({ block: 'start' })}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        )
+      })}
+    </nav>
   )
 }
 
@@ -235,12 +290,30 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           compliance determinations. DNR and EPA decide compliance using a running annual average,
           and a system above the line here may not be in violation.
         </p>
+        <FindingsIndex digest={digest} />
+        <p className="note">
+          <button
+            className="linklike"
+            onClick={() => {
+              const base = window.location.origin + window.location.pathname
+              const blob = new Blob(['\ufeff' + toCsv(checklistRows(f, summary, base))], { type: 'text/csv' })
+              const a = document.createElement('a')
+              a.href = URL.createObjectURL(blob)
+              a.download = `water-findings-checklist-${summary.pulled_at.slice(0, 10)}.csv`
+              a.click()
+              URL.revokeObjectURL(a.href)
+            }}
+          >
+            Download every finding below as a checklist (CSV)
+          </button>{' '}
+          — one row per system and claim, with the record to check it against.
+        </p>
       </div>
 
       <WhatChanged digest={digest} onOpenSystem={onOpenSystem} />
 
       {f.recent.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-recent">
           <h3>Newest results</h3>
           <p className="subhead">
             The {f.recent.length} systems with PFAS samples recorded in the last four months,
@@ -250,16 +323,16 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>Sampled</th>
-                  <th>System</th>
-                  <th>County</th>
-                  <th className="num">PFOA</th>
-                  <th className="num">PFOS</th>
-                  <th>Direction</th>
+                  <th scope="col">Sampled</th>
+                  <th scope="col">System</th>
+                  <th scope="col">County</th>
+                  <th scope="col" className="num">PFOA</th>
+                  <th scope="col" className="num">PFOS</th>
+                  <th scope="col">Direction</th>
                 </tr>
               </thead>
               <tbody>
@@ -301,7 +374,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         </div>
       )}
 
-      <div className="panel">
+      <div className="panel" id="f-pfas-over">
         <h3>Latest PFAS sample above the federal limit</h3>
         <p className="subhead">
           The federal limit is {FEDERAL_MCL.toFixed(1)} ng/L each for PFOA and PFOS (April 2024
@@ -311,18 +384,18 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         <p className="scroll-hint" aria-hidden="true">
           swipe sideways to see the full table →
         </p>
-        <div className="table-scroll">
+        <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
           <table className="board">
             <thead>
               <tr>
-                <th>System</th>
-                <th>County</th>
-                <th>Serves</th>
-                <th className="num">Latest result</th>
-                <th className="num">× the limit</th>
-                <th>Direction</th>
-                <th>Sampled</th>
-                <th className="num">Highest ever</th>
+                <th scope="col">System</th>
+                <th scope="col">County</th>
+                <th scope="col">Serves</th>
+                <th scope="col" className="num">Latest result</th>
+                <th scope="col" className="num">× the limit</th>
+                <th scope="col">Direction</th>
+                <th scope="col">Sampled</th>
+                <th scope="col" className="num">Highest ever</th>
               </tr>
             </thead>
             <tbody>
@@ -369,7 +442,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       </div>
 
       {(f.rising.length > 0 || f.falling.length > 0) && (
-        <div className="panel">
+        <div className="panel" id="f-direction">
           <h3>Getting worse, getting better</h3>
           <p className="subhead">
             Direction between each system&rsquo;s last two sampling rounds, scored by the highest
@@ -381,16 +454,16 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>System</th>
-                  <th>County</th>
-                  <th>Analyte</th>
-                  <th className="num">Prior → latest (ng/L)</th>
-                  <th>Rounds</th>
-                  <th>Direction</th>
+                  <th scope="col">System</th>
+                  <th scope="col">County</th>
+                  <th scope="col">Analyte</th>
+                  <th scope="col" className="num">Prior → latest (ng/L)</th>
+                  <th scope="col">Rounds</th>
+                  <th scope="col">Direction</th>
                 </tr>
               </thead>
               <tbody>
@@ -428,7 +501,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {f.hazardOver.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-hazard">
           <h3>Above the standard EPA has proposed to rescind</h3>
           <p className="subhead">
             The EPA PFAS Hazard Index is a unitless combined measure for PFHxS, PFNA, HFPO-DA
@@ -438,16 +511,16 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
             index in January 2026, so every result on record falls in this year. These{' '}
             {f.hazardOver.length} systems have recorded results above it.
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>System</th>
-                  <th>County</th>
-                  <th className="num">Serves</th>
-                  <th className="num">Highest index</th>
-                  <th>Recorded</th>
-                  <th className="num">Latest round, highest result</th>
+                  <th scope="col">System</th>
+                  <th scope="col">County</th>
+                  <th scope="col" className="num">Serves</th>
+                  <th scope="col" className="num">Highest index</th>
+                  <th scope="col">Recorded</th>
+                  <th scope="col" className="num">Latest round, highest result</th>
                 </tr>
               </thead>
               <tbody>
@@ -486,7 +559,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {f.nitrateOver.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-nitrate">
           <h3>Latest nitrate sample above the {NITRATE_MCL} mg/L limit</h3>
           <p className="subhead">
             Nitrate is the contaminant most often found above its limit in this area, and the
@@ -495,17 +568,17 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>System</th>
-                  <th>County</th>
-                  <th>Serves</th>
-                  <th className="num">Latest (mg/L)</th>
-                  <th>Sampled</th>
-                  <th className="num">Highest since 2020</th>
-                  <th>Direction</th>
+                  <th scope="col">System</th>
+                  <th scope="col">County</th>
+                  <th scope="col">Serves</th>
+                  <th scope="col" className="num">Latest (mg/L)</th>
+                  <th scope="col">Sampled</th>
+                  <th scope="col" className="num">Highest since 2020</th>
+                  <th scope="col">Direction</th>
                 </tr>
               </thead>
               <tbody>
@@ -534,7 +607,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {f.leadCopper.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-lead-ale">
           <h3>Lead or copper action level exceeded</h3>
           <p className="subhead">
             EPA&rsquo;s current record flags these systems&rsquo; 90th-percentile tap results
@@ -545,15 +618,15 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>System</th>
-                  <th>County</th>
-                  <th className="num">Serves</th>
-                  <th>Exceeded</th>
-                  <th>Last sanitary survey</th>
+                  <th scope="col">System</th>
+                  <th scope="col">County</th>
+                  <th scope="col" className="num">Serves</th>
+                  <th scope="col">Exceeded</th>
+                  <th scope="col">Last sanitary survey</th>
                 </tr>
               </thead>
               <tbody>
@@ -579,7 +652,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {f.staleLead.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-lead-stale">
           <h3>No recent lead sampling on record</h3>
           <p className="subhead">
             Of {f.leadSampled} community, school and workplace systems with lead tap samples in
@@ -602,7 +675,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {f.radOver.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-rad">
           <h3>Radioactivity above a federal limit since 2020</h3>
           <p className="subhead">
             Radium, gross alpha and uranium come from the region&rsquo;s bedrock. {f.radTested}{' '}
@@ -614,16 +687,16 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>System</th>
-                  <th>Measure</th>
-                  <th className="num">Limit</th>
-                  <th className="num">Highest since 2020</th>
-                  <th>Where and when</th>
-                  <th className="num">Latest round</th>
+                  <th scope="col">System</th>
+                  <th scope="col">Measure</th>
+                  <th scope="col" className="num">Limit</th>
+                  <th scope="col" className="num">Highest since 2020</th>
+                  <th scope="col">Where and when</th>
+                  <th scope="col" className="num">Latest round</th>
                 </tr>
               </thead>
               <tbody>
@@ -658,7 +731,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {f.ecoli.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-ecoli">
           <h3>E. coli found in distribution-system samples since 2020</h3>
           <p className="subhead">
             Systems with at least one sample that DNR logs as taken from the distribution system
@@ -672,15 +745,15 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>System</th>
-                  <th className="num">Distribution positives</th>
-                  <th>Most recent</th>
-                  <th>DNR sample type</th>
-                  <th className="num">Well positives</th>
+                  <th scope="col">System</th>
+                  <th scope="col" className="num">Distribution positives</th>
+                  <th scope="col">Most recent</th>
+                  <th scope="col">DNR sample type</th>
+                  <th scope="col" className="num">Well positives</th>
                 </tr>
               </thead>
               <tbody>
@@ -707,7 +780,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {f.leadLines.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-lead-lines">
           <h3>Lead pipes still in the ground</h3>
           <p className="subhead">
             Service lines each utility reported as lead, or of unknown material that may be lead,
@@ -719,16 +792,16 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>System</th>
-                  <th className="num">Service lines</th>
-                  <th className="num">Lead, utility side</th>
-                  <th className="num">Lead, customer side</th>
-                  <th className="num">Unknown, utility side</th>
-                  <th className="num">Unknown, customer side</th>
+                  <th scope="col">System</th>
+                  <th scope="col" className="num">Service lines</th>
+                  <th scope="col" className="num">Lead, utility side</th>
+                  <th scope="col" className="num">Lead, customer side</th>
+                  <th scope="col" className="num">Unknown, utility side</th>
+                  <th scope="col" className="num">Unknown, customer side</th>
                 </tr>
               </thead>
               <tbody>
@@ -764,7 +837,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       )}
 
       {summary.pfas_sites && summary.pfas_sites.length > 0 && (
-        <div className="panel">
+        <div className="panel" id="f-sites">
           <h3>PFAS contamination sites under DNR investigation</h3>
           <p className="subhead">
             DNR&rsquo;s open PFAS sites in the coverage area, with the contamination source as
@@ -774,15 +847,15 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
               <thead>
                 <tr>
-                  <th>Site</th>
-                  <th>County</th>
-                  <th>Source</th>
-                  <th>Media affected</th>
-                  <th>Drinking water affected?</th>
+                  <th scope="col">Site</th>
+                  <th scope="col">County</th>
+                  <th scope="col">Source</th>
+                  <th scope="col">Media affected</th>
+                  <th scope="col">Drinking water affected?</th>
                 </tr>
               </thead>
               <tbody>
@@ -813,7 +886,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         </div>
       )}
 
-      <div className="panel">
+      <div className="panel" id="f-untested">
         <h3>Never tested for PFAS</h3>
         <p className="subhead">
           Only {f.sampledCount} of {fmtNum(summary.counts.systems)} public systems in the coverage
@@ -824,14 +897,14 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         <p className="scroll-hint" aria-hidden="true">
           swipe sideways to see the full table →
         </p>
-        <div className="table-scroll">
+        <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
           <table className="board">
             <thead>
               <tr>
-                <th>System</th>
-                <th>County</th>
-                <th>Type</th>
-                <th className="num">Serves</th>
+                <th scope="col">System</th>
+                <th scope="col">County</th>
+                <th scope="col">Type</th>
+                <th scope="col" className="num">Serves</th>
               </tr>
             </thead>
             <tbody>

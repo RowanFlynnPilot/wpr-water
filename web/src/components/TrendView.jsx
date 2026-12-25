@@ -69,7 +69,9 @@ function SystemSelect({ systems, current, onSelect }) {
   )
 }
 
-export default function TrendView({ systems, summary, systemId, onSelect }) {
+// embed: one system's chart for an iframe in a story — no system picker, no
+// sample table, no embed-code box.
+export default function TrendView({ systems, summary, systemId, onSelect, embed = false }) {
   const [group, setGroup] = useState('pfas') // 'pfas' | 'nitrate'
   const [pfasResults, setPfasResults] = useState(null)
   const [chemResults, setChemResults] = useState(null)
@@ -133,7 +135,7 @@ export default function TrendView({ systems, summary, systemId, onSelect }) {
         system. Reference lines are regulatory context, not compliance determinations.
       </p>
 
-      <SystemSelect systems={systems} current={system} onSelect={onSelect} />
+      {!embed && <SystemSelect systems={systems} current={system} onSelect={onSelect} />}
 
       <div className="tabs" role="group" aria-label="Contaminant group">
         <button className={group === 'pfas' ? 'active' : ''} onClick={() => setGroup('pfas')}>
@@ -184,7 +186,7 @@ export default function TrendView({ systems, summary, systemId, onSelect }) {
             Wisconsin standard of 70 ng/L applies to PFOA and PFOS combined (NR 809, Aug 2022).
           </p>
 
-          {hiPoints.length > 0 && (
+          {!embed && hiPoints.length > 0 && (
             <>
               <h3 style={{ marginTop: 22 }}>EPA PFAS Hazard Index</h3>
               <p className="subhead">
@@ -238,7 +240,25 @@ export default function TrendView({ systems, summary, systemId, onSelect }) {
         </>
       )}
 
-      {!loading && system && mainPoints.length > 0 && (
+      {!embed && !loading && system && mainPoints.length > 0 && (
+        <details style={{ marginTop: 16 }}>
+          <summary>Embed this chart in a story</summary>
+          <p className="subhead" style={{ marginTop: 8 }}>
+            Paste this into a Custom HTML block. It shows only {titleCase(system.name)}&rsquo;s
+            chart and updates with the weekly data.
+          </p>
+          <textarea
+            className="embed-code"
+            readOnly
+            rows={3}
+            aria-label="Embed code for this chart"
+            onFocus={(e) => e.target.select()}
+            value={`<iframe src="${window.location.origin}${window.location.pathname}#/embed/${system.pwsid}" title="${titleCase(system.name)} PFAS results over time" width="100%" height="860" style="border:0" loading="lazy"></iframe>`}
+          />
+        </details>
+      )}
+
+      {!embed && !loading && system && mainPoints.length > 0 && (
         <details style={{ marginTop: 16 }}>
           <summary>
             All {group === 'pfas' ? 'PFOA / PFOS' : 'nitrate'} samples for this system
@@ -246,16 +266,16 @@ export default function TrendView({ systems, summary, systemId, onSelect }) {
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
           </p>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board" style={{ marginTop: 10 }}>
               <thead>
                 <tr>
-                  <th>Date</th>
-                  <th>Analyte</th>
-                  <th className="num">Result</th>
-                  <th>Qualifier</th>
-                  <th className="num">Entry point</th>
-                  <th>Sample type</th>
+                  <th scope="col">Date</th>
+                  <th scope="col">Analyte</th>
+                  <th scope="col" className="num">Result</th>
+                  <th scope="col">Qualifier</th>
+                  <th scope="col" className="num">Entry point</th>
+                  <th scope="col">Sample type</th>
                 </tr>
               </thead>
               <tbody>

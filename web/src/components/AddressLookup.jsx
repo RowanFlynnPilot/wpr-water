@@ -3,9 +3,36 @@ import { loadServiceAreas } from '../api.js'
 import { geocode, systemsAt } from '../lookup.js'
 import { fmtNum, titleCase } from '../format.js'
 
+// The system a reader opened from a lookup, remembered in this browser only:
+// the system id, never the address. Storage can be unavailable (private
+// windows, an embedding page that blocks it); then nothing is remembered.
+const SAVED_KEY = 'wpr-water-system'
+const storage = {
+  get() {
+    try {
+      return window.localStorage.getItem(SAVED_KEY)
+    } catch {
+      return null
+    }
+  },
+  set(id) {
+    try {
+      id ? window.localStorage.setItem(SAVED_KEY, id) : window.localStorage.removeItem(SAVED_KEY)
+    } catch {
+      /* not remembered */
+    }
+  },
+}
+
 export default function AddressLookup({ systems, onSelect }) {
   const [address, setAddress] = useState('')
   const [state, setState] = useState({ status: 'idle' })
+  const [savedId, setSavedId] = useState(storage.get)
+  const saved = systems.find((s) => s.pwsid === savedId)
+  const remember = (id) => {
+    storage.set(id)
+    setSavedId(id)
+  }
 
   async function locate(getPoint) {
     setState({ status: 'working' })
@@ -45,6 +72,18 @@ export default function AddressLookup({ systems, onSelect }) {
 
   return (
     <div className="lookup">
+      {saved && (
+        <p className="lookup-saved">
+          Your water system:{' '}
+          <button className="linklike" onClick={() => onSelect(saved.pwsid)}>
+            <strong>{titleCase(saved.name)}</strong>
+          </button>{' '}
+          ·{' '}
+          <button className="linklike" onClick={() => remember(null)}>
+            forget
+          </button>
+        </p>
+      )}
       <h3>Find your water system by address</h3>
       <form onSubmit={byAddress} className="lookup-form">
         <label htmlFor="lookup-address" className="lookup-label">
@@ -91,7 +130,12 @@ export default function AddressLookup({ systems, onSelect }) {
             <ul className="result-list">
               {state.hits.map(({ area, system }) => (
                 <li key={system.pwsid}>
-                  <button onClick={() => onSelect(system.pwsid)}>
+                  <button
+                    onClick={() => {
+                      remember(system.pwsid)
+                      onSelect(system.pwsid)
+                    }}
+                  >
                     <span className="result-name">{titleCase(system.name)}</span>
                     <span className="result-meta">
                       serves {fmtNum(system.population)} ·{' '}
@@ -119,7 +163,8 @@ export default function AddressLookup({ systems, onSelect }) {
       <p className="lookup-privacy">
         Your address is sent to the U.S. Census Bureau&rsquo;s geocoder to find its coordinates and
         to no one else; the match against service areas happens in your browser. Wausau Pilot
-        &amp; Review does not receive or store it.
+        &amp; Review does not receive or store it. If you open a result, this browser remembers
+        which water system it was — not your address — until you choose &ldquo;forget&rdquo;.
       </p>
     </div>
   )

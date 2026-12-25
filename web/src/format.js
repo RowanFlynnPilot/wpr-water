@@ -10,7 +10,7 @@ export const DIRECTION = {
   falling: { arrow: '↓', label: 'falling', color: '#2b655d' },
   steady: { arrow: '→', label: 'steady', color: '#666666' },
   // the entry point that produced the prior high was not sampled again
-  unresampled: { arrow: '?', label: 'not re-sampled', color: '#b98a2e' },
+  unresampled: { arrow: '?', label: 'not re-sampled', color: '#8a6414' },
 }
 
 export const fmtTrendValue = (v) => (v == null ? '<LOD' : String(v))

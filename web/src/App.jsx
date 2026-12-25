@@ -19,7 +19,9 @@ const TABS = [
 
 function parseHash() {
   const m = window.location.hash.match(/^#\/(\w+)(?:\/([A-Za-z0-9]+))?/)
-  if (!m || !TABS.some((t) => t.id === m[1])) return { tab: 'search', system: null }
+  // #/embed/<pwsid> is not a tab: it renders one system's chart with no chrome,
+  // for an iframe inside a story.
+  if (!m || !(m[1] === 'embed' || TABS.some((t) => t.id === m[1]))) return { tab: 'search', system: null }
   return { tab: m[1], system: m[2] || null }
 }
 
@@ -84,6 +86,26 @@ export default function App() {
   const goTo = (nextTab, nextSystemId) => {
     if (nextSystemId !== undefined) setSystemId(nextSystemId)
     setTab(nextTab)
+  }
+
+  if (tab === 'embed') {
+    const full = `${window.location.origin}${window.location.pathname}#/trends/${systemId ?? ''}`
+    return (
+      <div className="app embed">
+        {error && <div className="error">Could not load data: {error}</div>}
+        {summary && systems && (
+          <main>
+            <TrendView systems={systems} summary={summary} systemId={systemId} embed />
+            <p className="embed-credit">
+              Data as of {fmtDate(summary.pulled_at.slice(0, 10))} ·{' '}
+              <a href={full} target="_blank" rel="noreferrer">
+                See every system in What&rsquo;s in the Water? — Wausau Pilot &amp; Review
+              </a>
+            </p>
+          </main>
+        )}
+      </div>
+    )
   }
 
   return (
