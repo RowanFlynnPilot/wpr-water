@@ -14,6 +14,17 @@ FEDERAL_MCL = 4.0
 HAZARD_INDEX = "EPA PFAS HAZARD INDEX"
 KEEP_DIGESTS = 12
 
+# Contaminants whose new results are announced when above the reference
+# value. Lead and copper are left out on purpose: a single tap sample over
+# the action level means little, and EPA's own exceedance flag is reported
+# separately below.
+CHEM_WATCH = {
+    "nitrate": "nitrate", "arsenic": "arsenic", "radium": "radium (226 + 228)",
+    "gross_alpha": "gross alpha", "uranium": "uranium",
+    "tthm": "total trihalomethanes", "haa5": "haloacetic acids (HAA5)",
+}
+_UNITS = {"MG/L": "mg/L", "UG/L": "µg/L", "PCI/L": "pCi/L"}
+
 
 def _latest(system: dict, analyte: str) -> dict | None:
     return ((system.get("pfas") or {}).get("latest") or {}).get(analyte)
@@ -33,8 +44,12 @@ def _who(system: dict) -> dict:
     }
 
 
-def system_events(prev: dict | None, cur: dict) -> list[dict]:
-    """Events for one system. prev is None when the system is new to the build."""
+def system_events(prev: dict | None, cur: dict, chem_references: dict | None = None) -> list[dict]:
+    """Events for one system. prev is None when the system is new to the build.
+
+    chem_references: the transform's labeled reference values; without them
+    no chemistry events are produced.
+    """
     events: list[dict] = []
     who = _who(cur)
     prev = prev or {}
@@ -76,6 +91,29 @@ def system_events(prev: dict | None, cur: dict) -> list[dict]:
         if (cur.get("echo") or {}).get(key) and not (prev.get("echo") or {}).get(key):
             events.append({**who, "kind": "action_level_exceeded", "metal": metal})
 
+    # A new sampling round whose highest result is above the reference value.
+    # Only when the previous build already tracked that contaminant for this
+    # system, so adding a contaminant to the pull does not flood the digest.
+    for key, label in CHEM_WATCH.items():
+        new = (cur.get("chem") or {}).get(key, {}).get("latest")
+        old = (prev.get("chem") or {}).get(key, {}).get("latest")
+        ref = (chem_references or {}).get(key)
+        if not (new and old and ref) or new["date"] <= old["date"]:
+            continue
+        if (new["value"] or 0) > ref["value"]:
+            events.append({**who, "kind": "chem_above_reference", "label": label,
+                           "value": new["value"], "units": new["units"], "date": new["date"],
+                           "sample_source": new.get("sample_source"),
+                           "reference": ref["value"]})
+
+    # More E. coli-positive distribution-system samples than last build.
+    if prev:
+        new_e = ((cur.get("ecoli") or {}).get("distribution") or {})
+        old_n = ((prev.get("ecoli") or {}).get("distribution") or {}).get("positives", 0)
+        if new_e.get("positives", 0) > old_n:
+            events.append({**who, "kind": "ecoli_positive", "added": new_e["positives"] - old_n,
+                           "date": new_e["latest_date"]})
+
     if prev:
         old_u = prev["violations"]["unresolved_health_based"]
         new_u = cur["violations"]["unresolved_health_based"]
@@ -89,20 +127,24 @@ def _weight(e: dict) -> tuple:
     """Sort key: the things a reporter should see first sort first."""
     order = {
         "serious_violator_added": 0, "hazard_index_above": 1,
-        "action_level_exceeded": 2, "new_pfas_result": 4,
+        "action_level_exceeded": 2, "ecoli_positive": 2, "chem_above_reference": 3,
+        "new_pfas_result": 4,
         "unresolved_health_based_changed": 5, "serious_violator_removed": 6,
         "first_pfas_sample": 7,
     }[e["kind"]]
     if e["kind"] == "new_pfas_result" and e["crossed"]:
         order = 3
     size = max(e.get("value") or 0, e.get("prior_value") or 0)
+    if e["kind"] == "chem_above_reference":
+        size = e["value"] / e["reference"]  # units differ; rank by how far over
     return (order, -size, e["name"])
 
 
 def build_digest(prev_systems: list[dict], systems: list[dict],
-                 prev_built: str, built: str) -> dict:
+                 prev_built: str, built: str, chem_references: dict) -> dict:
     prev_by = {s["pwsid"]: s for s in prev_systems}
-    events = [e for s in systems for e in system_events(prev_by.get(s["pwsid"]), s)]
+    events = [e for s in systems
+              for e in system_events(prev_by.get(s["pwsid"]), s, chem_references)]
     events.sort(key=_weight)
     for e in events:
         e["text"] = describe(e)  # one sentence, so the widget needs no second copy of the wording
@@ -155,6 +197,16 @@ def describe(e: dict) -> str:
         return f"{where}: no longer carries EPA's Serious Violator designation."
     if k == "action_level_exceeded":
         return f"{where}: EPA record now flags a {e['metal']} action level exceedance."
+    if k == "chem_above_reference":
+        units = _UNITS[e["units"]]
+        well = " in untreated well water" if e["sample_source"] == "Well" else ""
+        return (f"{where}: {e['label']} {e['value']:g} {units}{well}, sampled {_d(e['date'])}, "
+                f"above the {e['reference']:g} {units} reference value "
+                "(a single result is not a violation).")
+    if k == "ecoli_positive":
+        n = e["added"]
+        return (f"{where}: {n} more E. coli-positive distribution-system sample{'s' if n > 1 else ''} "
+                f"on DNR's record, the latest dated {_d(e['date'])} (not by itself a violation).")
     if k == "unresolved_health_based_changed":
         return (f"{where}: unresolved health-based violations went from "
                 f"{e['prior']} to {e['now']}.")

@@ -1,4 +1,4 @@
-import { MUNICIPAL_TRACKER_IDS, fmtCombined, fmtDate, fmtResult, titleCase } from '../format.js'
+import { MUNICIPAL_TRACKER_IDS, fmtCombined, fmtDate, fmtDollars, fmtResult, titleCase } from '../format.js'
 
 function Val({ label, entry }) {
   const r = fmtResult(entry)
@@ -64,6 +64,17 @@ export default function RemediationView({ systems, onShowTrend, onOpenSystem }) 
                   signed off.
                 </p>
               )}
+              {(s.funding || [])
+                .filter((f) => f.program === 'EC')
+                .map((f) => (
+                  <p className="subhead" key={f.sfy + f.project_number}>
+                    On DNR&rsquo;s {f.sfy} emerging-contaminants funding list:{' '}
+                    {f.description || `project ${f.project_number}`}. Requested cost{' '}
+                    {fmtDollars(f.requested_cost)}; estimated loan forgiveness{' '}
+                    {fmtDollars(f.total_forgiveness)}. An estimate of eligibility, not a signed
+                    loan.
+                  </p>
+                ))}
               <p style={{ marginBottom: 0 }}>
                 <button className="linklike" onClick={() => onShowTrend(s.pwsid)}>
                   Trend chart →

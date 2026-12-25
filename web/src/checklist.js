@@ -78,8 +78,8 @@ export function checklistRows(f, summary, baseUrl) {
 
   for (const p of summary.funding.projects)
     place(`State funding list, SFY ${p.sfy}`, p.municipality, p.county,
-      `Project ${p.project_number} (${p.description || 'no description'}), program ${p.program}: requested cost $${p.requested_cost.toLocaleString('en-US')}, estimated loan $${p.loan_amount.toLocaleString('en-US')}, estimated forgiveness $${p.total_forgiveness.toLocaleString('en-US')} of which $${p.ec_forgiveness.toLocaleString('en-US')} BIL emerging contaminants`,
-      summary.funding.lists.find((l) => l.sfy === p.sfy).url)
+      `Project ${p.project_number} (${p.program === 'LSL' ? 'lead service line replacement' : p.description || 'no description'}), program ${p.program}: requested cost $${p.requested_cost.toLocaleString('en-US')}, loan $${p.loan_amount.toLocaleString('en-US')}, forgiveness $${p.total_forgiveness.toLocaleString('en-US')} of which $${p.ec_forgiveness.toLocaleString('en-US')} BIL emerging contaminants`,
+      p.list_url)
 
   return [HEADER, ...rows]
 }

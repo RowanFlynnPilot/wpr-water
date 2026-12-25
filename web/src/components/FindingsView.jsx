@@ -953,8 +953,9 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           <h3>Water projects on the state&rsquo;s funding lists</h3>
           <p className="subhead">
             Projects in the eight counties on DNR&rsquo;s Safe Drinking Water Loan Program funding
-            lists for state fiscal years {summary.funding.lists.map((l) => l.sfy).join(' and ')},
-            emerging-contaminant projects first. That federal program pays for work on PFAS
+            lists and its Lead Service Line Replacement Program lists, newest year first;
+            within a year, emerging-contaminant projects, then lead service lines, then
+            general projects. That federal program pays for work on PFAS
             and some other contaminants; DNR&rsquo;s project description says which.
             A funding list is DNR&rsquo;s estimate of the loan and loan forgiveness a project
             qualifies for in that state fiscal year (July to June). It is not a signed loan, the
@@ -971,17 +972,18 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
             }}
           />
           <p className="note">
-            Source: DNR Safe Drinking Water Loan Program final funding lists:{' '}
+            Source: DNR funding lists:{' '}
             {summary.funding.lists.map((l, i) => (
-              <span key={l.sfy}>
+              <span key={l.sfy + l.kind}>
                 {i > 0 && ', '}
                 <a href={l.url} target="_blank" rel="noreferrer">
-                  {l.sfy}
+                  {l.sfy} {l.kind}
                 </a>{' '}
-                ({l.as_of.replace(/^Updated /, 'updated ')})
+                ({l.as_of.replace(/^Updated /, '')})
               </span>
             ))}
-            . The lead-service-line list is not included.
+            . For lead service lines the loan and forgiveness columns are DNR&rsquo;s allocation
+            on that list; a project can be listed with nothing allocated.
           </p>
         </div>
       )}

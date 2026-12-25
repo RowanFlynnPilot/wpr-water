@@ -191,13 +191,13 @@ def test_byproducts_have_reference_values_and_round_rules():
 
 
 def _funding(municipality="WESTON, VILLAGE OF", county="Marathon", program="EC", cost=10, sfy=2026):
-    return {"sfy": sfy, "projects": [{"municipality": municipality, "county": county, "program": program,
+    return {"sfy": sfy, "url": "u", "projects": [{"municipality": municipality, "county": county, "program": program,
                                       "requested_cost": cost, "population": 1, "project_number": "1-01"}]}
 
 
 def test_funding_keeps_only_our_counties_and_puts_pfas_projects_first():
     lists = {"lists": [
-        {"sfy": 2026, "projects": _funding(program="BASE", cost=99)["projects"]
+        {"sfy": 2026, "url": "u", "projects": _funding(program="BASE", cost=99)["projects"]
                                   + _funding()["projects"]
                                   + _funding("MADISON, CITY OF", "Dane")["projects"]},
         _funding(sfy=2025),
@@ -205,6 +205,16 @@ def test_funding_keeps_only_our_counties_and_puts_pfas_projects_first():
     rows = funding_projects(lists, {"WESTON, VILLAGE OF": "WI7370163"})
     assert [(r["sfy"], r["program"]) for r in rows] == [(2026, "EC"), (2026, "BASE"), (2025, "EC")]
     assert rows[0]["pwsid"] == "WI7370163" and "population" not in rows[0]
+
+
+def test_lead_line_list_rows_are_kept_only_for_mapped_municipalities():
+    lsl = {"sfy": 2026, "url": "u", "projects": [
+        {"municipality": "WAUSAU, CITY OF", "project_number": "4930-26", "scope": "CT",
+         "requested_cost": 9, "loan_amount": 4, "total_forgiveness": 5},
+        {"municipality": "OSHKOSH, CITY OF", "project_number": "4874-24", "scope": "CT",
+         "requested_cost": 9, "loan_amount": 4, "total_forgiveness": 5}]}
+    (row,) = funding_projects({"lists": [], "lsl_lists": [lsl]}, {"WAUSAU, CITY OF": "WI7370102"})
+    assert row["program"] == "LSL" and row["pwsid"] == "WI7370102" and row["ec_forgiveness"] == 0
 
 
 def test_funded_municipality_missing_from_the_map_fails_the_build():

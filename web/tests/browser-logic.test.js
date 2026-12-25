@@ -63,7 +63,7 @@ test('checklist has one row per claim and survives commas and quotes', () => {
   const f = { ...empty, overMcl: [{ s, w: { analyte: 'PFOA', value: 4.9, date: '2026-11-18' } }], untested: [s] }
   const summary = {
     epa_pfas: { superfund_pfas_sites: [{ name: 'OLD LANDFILL', county: 'Marathon', city: 'SPENCER', epa_id: 'WID1', npl_status: 'Final', url: 'https://example.test/site' }] },
-    funding: { lists: [{ sfy: 2026, url: 'https://example.test/list.pdf' }], projects: [{ sfy: 2026, municipality: 'WESTON, VILLAGE OF', county: 'Marathon', project_number: '4935-05', description: '', program: 'EC', requested_cost: 6801998, loan_amount: 3400999, total_forgiveness: 3400999, ec_forgiveness: 3400999 }] },
+    funding: { projects: [{ sfy: 2026, list_url: 'https://example.test/list.pdf', municipality: 'WESTON, VILLAGE OF', county: 'Marathon', project_number: '4935-05', description: '', program: 'EC', requested_cost: 6801998, loan_amount: 3400999, total_forgiveness: 3400999, ec_forgiveness: 3400999 }] },
     surface_water_pfas: [{ site: 'Snowden Lake', county: 'Oneida', year: 2023, pfos: 'Jul-27: 69.5', pfoa: 'Jul-27: 1620**', report_url: null }],
   }
   const rows = checklistRows(f, summary, 'https://example.test/app/')

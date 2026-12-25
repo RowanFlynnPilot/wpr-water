@@ -179,7 +179,7 @@ export const CHEM_LABELS = {
 // DNR funding list programs. EC = the federal emerging-contaminants money,
 // which covers PFAS and some other contaminants: never label a row "PFAS"
 // unless DNR's own project description says so.
-export const FUNDING_PROGRAM = { EC: 'Emerging contaminants', BASE: 'General' }
+export const FUNDING_PROGRAM = { EC: 'Emerging contaminants', LSL: 'Lead service lines', BASE: 'General' }
 export const fmtDollars = (n) => '$' + n.toLocaleString('en-US')
 
 export const RADIONUCLIDE_KEYS = ['radium', 'gross_alpha', 'uranium']

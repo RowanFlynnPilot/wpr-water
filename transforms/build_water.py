@@ -332,12 +332,16 @@ def surface_water_high(recorded: str) -> float | None:
     return max(values) if values else None
 
 
+FUNDING_ORDER = {"EC": 0, "LSL": 1, "BASE": 2}
+
+
 def funding_projects(sdwlp: dict, municipality_map: dict) -> list[dict]:
-    """Coverage-area projects on DNR's funding lists, newest year first,
-    emerging-contaminant (PFAS) projects ahead of base projects.
+    """Coverage-area projects on DNR's funding lists, newest year first;
+    within a year emerging-contaminant projects, then lead service lines,
+    then general ("base") projects.
 
     One row per project per year, exactly as listed. The same project can
-    be on two years' lists, and a list is an eligibility estimate rather
+    be on two years' lists, and a list is an estimate or allocation rather
     than a signed loan, so nothing here is ever summed.
     """
     ours = set(COUNTIES.values())
@@ -350,9 +354,19 @@ def funding_projects(sdwlp: dict, municipality_map: dict) -> list[dict]:
                 raise RuntimeError(
                     f"{p['municipality']} ({p['county']}) is on the SFY {lst['sfy']} funding list "
                     "but not in data/sdwlp_municipality_map.json")
-            out.append({"sfy": lst["sfy"], "pwsid": municipality_map[p["municipality"]],
-                        **{k: v for k, v in p.items() if k != "population"}})
-    return sorted(out, key=lambda p: (-p["sfy"], p["program"] != "EC", -p["requested_cost"]))
+            out.append({"sfy": lst["sfy"], "pwsid": municipality_map[p["municipality"]], "list_url": lst["url"],
+                        **{k: v for k, v in p.items() if k not in ("population", "county")}})
+    # Lead service line lists carry no county: the hand-reviewed map is the filter.
+    for lst in sdwlp.get("lsl_lists", []):
+        for p in lst["projects"]:
+            if p["municipality"] in municipality_map:
+                if "annotated" in p:
+                    raise RuntimeError(
+                        f"LSL SFY {lst['sfy']} {p['municipality']} {p['project_number']}: DNR wrote a note "
+                        f"instead of figures ({p['annotated']!r}); decide by hand how to show it")
+                out.append({"sfy": lst["sfy"], "pwsid": municipality_map[p["municipality"]], "list_url": lst["url"],
+                            "program": "LSL", "ec_forgiveness": 0, "description": "", **p})
+    return sorted(out, key=lambda p: (-p["sfy"], FUNDING_ORDER[p["program"]], -p["requested_cost"]))
 
 
 def summarize_positives(rows: list[dict]) -> dict:
@@ -811,7 +825,9 @@ def main() -> None:
         "epa_pfas": epa_pfas,
         "surface_water_pfas": surface_water,
         "funding": {
-            "lists": [{"sfy": l["sfy"], "as_of": l["as_of"], "url": l["url"]} for l in sdwlp["lists"]],
+            "lists": [{"sfy": l["sfy"], "kind": kind, "as_of": l["as_of"], "url": l["url"]}
+                      for kind, key in (("main list", "lists"), ("lead service line list", "lsl_lists"))
+                      for l in sdwlp[key]],
             "projects": funding,
         },
         "service_lines_source": {
@@ -858,6 +874,7 @@ def main() -> None:
         digest = build_digest(
             json.loads(prev_systems_path.read_text()), systems,
             prev_summary.get("pulled_at") or prev_summary["built_at"], summary["pulled_at"],
+            CHEM_REFERENCES,
         )
         history = json.loads(digest_path.read_text()) if digest_path.exists() else None
         history = merge_history(history, digest, summary["pulled_at"])

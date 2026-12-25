@@ -16,8 +16,8 @@ export default function FundingTable({ caption, projects, system }) {
               <th scope="col">{system ? 'System and project' : 'Project'}</th>
               <th scope="col">List</th>
               <th scope="col" className="num">Requested cost</th>
-              <th scope="col" className="num">Estimated loan</th>
-              <th scope="col" className="num">Estimated forgiveness</th>
+              <th scope="col" className="num">Loan</th>
+              <th scope="col" className="num">Forgiveness</th>
             </tr>
           </thead>
           <tbody>
@@ -26,7 +26,10 @@ export default function FundingTable({ caption, projects, system }) {
                 <td>
                   {system && system(p)}
                   <div className={system ? 'result-meta' : undefined}>
-                    {p.description || 'No description on the list'} · project {p.project_number}
+                    {p.program === 'LSL'
+                      ? `Lead service line replacement (DNR scope: ${p.scope})`
+                      : p.description || 'No description on the list'}{' '}
+                    · project {p.project_number}
                   </div>
                 </td>
                 <td>

@@ -2317,5 +2317,1062 @@
    ],
    "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Aid/loans/fundingList/SDWLP_SFY2026_Funding_List.pdf"
   }
+ ],
+ "lsl_lists": [
+  {
+   "sfy": 2025,
+   "title": "SFY 2025 Lead Service Line Replacement Program Final Funding List 05/08/2025",
+   "as_of": "05/08/2025",
+   "projects": [
+    {
+     "municipality": "WATERTOWN, CITY OF",
+     "project_number": "5439-09",
+     "scope": "CT",
+     "requested_cost": 3334100,
+     "loan_amount": 0,
+     "total_forgiveness": 3334100
+    },
+    {
+     "municipality": "MANITOWOC, CITY OF",
+     "project_number": "5191-19",
+     "scope": "CT",
+     "requested_cost": 5574800,
+     "loan_amount": 80000,
+     "total_forgiveness": 5494800
+    },
+    {
+     "municipality": "GREEN BAY, CITY OF",
+     "project_number": "5331-32",
+     "scope": "CT",
+     "requested_cost": 990000,
+     "loan_amount": 117500,
+     "total_forgiveness": 352500
+    },
+    {
+     "municipality": "TWO RIVERS, CITY OF",
+     "project_number": "4920-51",
+     "scope": "CT",
+     "requested_cost": 1977536,
+     "loan_amount": 1038657,
+     "total_forgiveness": 938879
+    },
+    {
+     "municipality": "KENOSHA, CITY OF",
+     "project_number": "4825-09",
+     "scope": "CT",
+     "requested_cost": 7700000,
+     "loan_amount": 2772000,
+     "total_forgiveness": 4928000
+    },
+    {
+     "municipality": "WATERTOWN, CITY OF",
+     "project_number": "5439-07",
+     "scope": "CT",
+     "requested_cost": 1771000,
+     "loan_amount": 442750,
+     "total_forgiveness": 1328250
+    },
+    {
+     "municipality": "ASHLAND, CITY OF",
+     "project_number": "4759-29",
+     "scope": "Municipal",
+     "requested_cost": 843680,
+     "loan_amount": 98043,
+     "total_forgiveness": 745637
+    },
+    {
+     "municipality": "FOND DU LAC, CITY OF",
+     "project_number": "5142-17",
+     "scope": "CT",
+     "requested_cost": 1155000,
+     "loan_amount": 288750,
+     "total_forgiveness": 866250
+    },
+    {
+     "municipality": "WATERTOWN, CITY OF",
+     "project_number": "5439-08",
+     "scope": "Municipal",
+     "requested_cost": 8915700,
+     "loan_amount": 6657851,
+     "total_forgiveness": 2257849
+    },
+    {
+     "municipality": "WAUSAU, CITY OF",
+     "project_number": "4930-22",
+     "scope": "CT",
+     "requested_cost": 14959156,
+     "loan_amount": 6112297,
+     "total_forgiveness": 8846859
+    },
+    {
+     "municipality": "RACINE, CITY OF",
+     "project_number": "4887-22",
+     "scope": "Municipal",
+     "requested_cost": 3275000,
+     "loan_amount": 969375,
+     "total_forgiveness": 2305625
+    },
+    {
+     "municipality": "MILWAUKEE, CITY OF",
+     "project_number": "4851-47",
+     "scope": "Municipal",
+     "requested_cost": 34220000,
+     "loan_amount": 11256941,
+     "total_forgiveness": 22963059
+    },
+    {
+     "municipality": "OSHKOSH, CITY OF",
+     "project_number": "4874-19",
+     "scope": "CT",
+     "requested_cost": 2000000,
+     "loan_amount": 240000,
+     "total_forgiveness": 1760000
+    },
+    {
+     "municipality": "FOND DU LAC, CITY OF",
+     "project_number": "5142-18",
+     "scope": "CT",
+     "requested_cost": 1332100,
+     "loan_amount": 0,
+     "total_forgiveness": 1332100
+    },
+    {
+     "municipality": "THORP, CITY OF",
+     "project_number": "4922-19",
+     "scope": "Municipal",
+     "requested_cost": 254425,
+     "loan_amount": 157213,
+     "total_forgiveness": 97213
+    },
+    {
+     "municipality": "WEST ALLIS, CITY OF",
+     "project_number": "5404-10",
+     "scope": "CT",
+     "requested_cost": 1692350,
+     "loan_amount": 0,
+     "total_forgiveness": 1692350
+    },
+    {
+     "municipality": "WEST ALLIS, CITY OF",
+     "project_number": "5404-11",
+     "scope": "CT",
+     "requested_cost": 1277650,
+     "loan_amount": 638825,
+     "total_forgiveness": 638825
+    },
+    {
+     "municipality": "WHITEWATER, CITY OF",
+     "project_number": "5650-02",
+     "scope": "Municipal",
+     "requested_cost": 3606400,
+     "loan_amount": 2434460,
+     "total_forgiveness": 1171940
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-12",
+     "scope": "CT",
+     "requested_cost": 10232230,
+     "loan_amount": 440609,
+     "total_forgiveness": 1321827
+    },
+    {
+     "municipality": "APPLETON, CITY OF",
+     "project_number": "4755-06",
+     "scope": "CT",
+     "requested_cost": 618975,
+     "loan_amount": 0,
+     "total_forgiveness": 618975
+    },
+    {
+     "municipality": "REESEVILLE, VILLAGE OF",
+     "project_number": "4891-06",
+     "annotated": "$16,500 $16,500 50% application withdrawn $0 40% $0 application withdrawn $0 $0"
+    },
+    {
+     "municipality": "ELKHORN, CITY OF",
+     "project_number": "5525-11",
+     "scope": "Municipal",
+     "requested_cost": 1605000,
+     "loan_amount": 1447095,
+     "total_forgiveness": 157905
+    },
+    {
+     "municipality": "FOND DU LAC, CITY OF",
+     "project_number": "5142-16",
+     "scope": "Municipal",
+     "requested_cost": 457500,
+     "loan_amount": 265000,
+     "total_forgiveness": 192500
+    },
+    {
+     "municipality": "SPOONER, CITY OF",
+     "project_number": "4911-10",
+     "annotated": "$749,250 $252,038 100% application withdrawn $0 55% $0 application withdrawn $0 $0"
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-14",
+     "scope": "CT",
+     "requested_cost": 4465000,
+     "loan_amount": 65000,
+     "total_forgiveness": 4400000
+    },
+    {
+     "municipality": "OSHKOSH, CITY OF",
+     "project_number": "4874-18",
+     "scope": "Municipal",
+     "requested_cost": 2320000,
+     "loan_amount": 1160000,
+     "total_forgiveness": 1160000
+    },
+    {
+     "municipality": "WALWORTH, VILLAGE OF",
+     "project_number": "5652-04",
+     "scope": "Municipal",
+     "requested_cost": 348134,
+     "loan_amount": 266723,
+     "total_forgiveness": 67643
+    },
+    {
+     "municipality": "RICHLAND CENTER, CITY OF",
+     "project_number": "4893-08",
+     "scope": "Municipal",
+     "requested_cost": 594000,
+     "loan_amount": 396000,
+     "total_forgiveness": 198000
+    },
+    {
+     "municipality": "NORTH FOND DU LAC, VILLAGE OF",
+     "project_number": "4863-16",
+     "scope": "Municipal",
+     "requested_cost": 307846,
+     "loan_amount": 217147,
+     "total_forgiveness": 90699
+    },
+    {
+     "municipality": "WEYAUWEGA, CITY OF",
+     "project_number": "4936-04",
+     "scope": "Municipal",
+     "requested_cost": 734173,
+     "loan_amount": 547844,
+     "total_forgiveness": 186328
+    },
+    {
+     "municipality": "SHOREWOOD, VILLAGE OF",
+     "project_number": "5630-03",
+     "scope": "CT",
+     "requested_cost": 8160000,
+     "loan_amount": 6380411,
+     "total_forgiveness": 1779590
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-13",
+     "scope": "Municipal",
+     "requested_cost": 500000,
+     "loan_amount": 252500,
+     "total_forgiveness": 247500
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-11",
+     "scope": "CT",
+     "requested_cost": 781520,
+     "loan_amount": 592281,
+     "total_forgiveness": 592281
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-10",
+     "annotated": "$436,570 incl. above 50% combined with 4907\u201011 $0 10% $0 $0 combined with 4907\u201011 $0"
+    },
+    {
+     "municipality": "CEDARBURG, CITY OF",
+     "project_number": "5628-03",
+     "scope": "Municipal",
+     "requested_cost": 1935000,
+     "loan_amount": 1601141,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-11",
+     "scope": "CT 102",
+     "requested_cost": 14700,
+     "loan_amount": 3675,
+     "total_forgiveness": 11025
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-12",
+     "scope": "CT 103",
+     "requested_cost": 316050,
+     "loan_amount": 0,
+     "total_forgiveness": 316050
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-13",
+     "scope": "CT 104",
+     "requested_cost": 46200,
+     "loan_amount": 11550,
+     "total_forgiveness": 34650
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-14",
+     "scope": "CT 105",
+     "requested_cost": 69300,
+     "loan_amount": 17325,
+     "total_forgiveness": 51975
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-15",
+     "scope": "CT 106",
+     "requested_cost": 192500,
+     "loan_amount": 0,
+     "total_forgiveness": 192500
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-10",
+     "scope": "Municipal",
+     "requested_cost": 5806929,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    }
+   ],
+   "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Aid/loans/fundingList/LSL_SFY2025_Funding_List.pdf"
+  },
+  {
+   "sfy": 2026,
+   "title": "SFY 2026 Lead Service Line Replacement Program Funding List 12/15/2025",
+   "as_of": "12/15/2025",
+   "projects": [
+    {
+     "municipality": "MILWAUKEE, CITY OF",
+     "project_number": "4851-52",
+     "scope": "CT",
+     "requested_cost": 13794000,
+     "loan_amount": 0,
+     "total_forgiveness": 13794000
+    },
+    {
+     "municipality": "MILWAUKEE, CITY OF",
+     "project_number": "4851-53",
+     "scope": "CT",
+     "requested_cost": 24054000,
+     "loan_amount": 24054000,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "MILWAUKEE, CITY OF",
+     "project_number": "4851-49",
+     "scope": "Municipal",
+     "requested_cost": 5544000,
+     "loan_amount": 0,
+     "total_forgiveness": 5544000
+    },
+    {
+     "municipality": "MILWAUKEE, CITY OF",
+     "project_number": "4851-50",
+     "scope": "Municipal",
+     "requested_cost": 7140000,
+     "loan_amount": 7140000,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "CUDAHY, CITY OF",
+     "project_number": "4790-08",
+     "scope": "CT",
+     "requested_cost": 842771,
+     "loan_amount": 111045,
+     "total_forgiveness": 731726
+    },
+    {
+     "municipality": "MANITOWOC, CITY OF",
+     "project_number": "5191-23",
+     "scope": "CT",
+     "requested_cost": 549375,
+     "loan_amount": 26040,
+     "total_forgiveness": 523335
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-20",
+     "scope": "CT",
+     "requested_cost": 73500,
+     "loan_amount": 0,
+     "total_forgiveness": 73500
+    },
+    {
+     "municipality": "OSHKOSH, CITY OF",
+     "project_number": "4874-22",
+     "scope": "CT",
+     "requested_cost": 3937500,
+     "loan_amount": 2257500,
+     "total_forgiveness": 1680000
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-18",
+     "scope": "CT",
+     "requested_cost": 838200,
+     "loan_amount": 11000,
+     "total_forgiveness": 827200
+    },
+    {
+     "municipality": "WEST ALLIS, CITY OF",
+     "project_number": "5404-13",
+     "scope": "CT",
+     "requested_cost": 612977,
+     "loan_amount": 87177,
+     "total_forgiveness": 525800
+    },
+    {
+     "municipality": "RACINE, CITY OF",
+     "project_number": "4887-23",
+     "scope": "Municipal",
+     "requested_cost": 40000000,
+     "loan_amount": 19351042,
+     "total_forgiveness": 20648958
+    },
+    {
+     "municipality": "WAUSAU, CITY OF",
+     "project_number": "4930-26",
+     "scope": "CT",
+     "requested_cost": 18979908,
+     "loan_amount": 4829127,
+     "total_forgiveness": 11332910
+    },
+    {
+     "municipality": "MANITOWOC, CITY OF",
+     "project_number": "5191-21",
+     "scope": "CT",
+     "requested_cost": 8194725,
+     "loan_amount": 3909375,
+     "total_forgiveness": 3909375
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-16",
+     "scope": "Municipal",
+     "requested_cost": 4409979,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-15",
+     "scope": "CT",
+     "requested_cost": 196600,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "GREEN BAY, CITY OF",
+     "project_number": "5331-33",
+     "scope": "CT",
+     "requested_cost": 470000,
+     "loan_amount": 0,
+     "total_forgiveness": 470000
+    },
+    {
+     "municipality": "ARGYLE, VILLAGE OF",
+     "project_number": "5658-03",
+     "scope": "Municipal",
+     "requested_cost": 295630,
+     "loan_amount": 65908,
+     "total_forgiveness": 65908
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-18",
+     "scope": "CT",
+     "requested_cost": 306600,
+     "loan_amount": 75625,
+     "total_forgiveness": 226875
+    },
+    {
+     "municipality": "KENOSHA, CITY OF",
+     "project_number": "4825-10",
+     "scope": "CT",
+     "requested_cost": 4235000,
+     "loan_amount": 0,
+     "total_forgiveness": 4235000
+    },
+    {
+     "municipality": "TWO RIVERS, CITY OF",
+     "project_number": "4920-58",
+     "scope": "CT",
+     "requested_cost": 2919625,
+     "loan_amount": 0,
+     "total_forgiveness": 571588
+    },
+    {
+     "municipality": "MANITOWOC, CITY OF",
+     "project_number": "5191-20",
+     "scope": "CT",
+     "requested_cost": 2625210,
+     "loan_amount": 1251000,
+     "total_forgiveness": 1251000
+    },
+    {
+     "municipality": "MANITOWOC, CITY OF",
+     "project_number": "5191-22",
+     "scope": "CT",
+     "requested_cost": 3405675,
+     "loan_amount": 1615875,
+     "total_forgiveness": 1615875
+    },
+    {
+     "municipality": "OSHKOSH, CITY OF",
+     "project_number": "4874-21",
+     "scope": "Municipal",
+     "requested_cost": 2089000,
+     "loan_amount": 1044500,
+     "total_forgiveness": 1044500
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-17",
+     "scope": "CT",
+     "requested_cost": 3731900,
+     "loan_amount": 658959,
+     "total_forgiveness": 658959
+    },
+    {
+     "municipality": "CUDAHY, CITY OF",
+     "project_number": "4790-07",
+     "scope": "CT",
+     "requested_cost": 359094,
+     "loan_amount": 233834,
+     "total_forgiveness": 77945
+    },
+    {
+     "municipality": "WEST ALLIS, CITY OF",
+     "project_number": "5404-12",
+     "scope": "Municipal",
+     "requested_cost": 612977,
+     "loan_amount": 262900,
+     "total_forgiveness": 262900
+    },
+    {
+     "municipality": "CUDAHY, CITY OF",
+     "project_number": "4790-06",
+     "scope": "CT",
+     "requested_cost": 329780,
+     "loan_amount": 143164,
+     "total_forgiveness": 143164
+    },
+    {
+     "municipality": "THORP, CITY OF",
+     "project_number": "4922-20",
+     "scope": "Municipal",
+     "requested_cost": 733150,
+     "loan_amount": 366575,
+     "total_forgiveness": 366575
+    },
+    {
+     "municipality": "MARKESAN, CITY OF",
+     "project_number": "5122-12",
+     "scope": "Municipal",
+     "requested_cost": 318000,
+     "loan_amount": 70000,
+     "total_forgiveness": 210000
+    },
+    {
+     "municipality": "MARSHFIELD, CITY OF",
+     "project_number": "5364-17",
+     "scope": "CT",
+     "requested_cost": 110250,
+     "loan_amount": 82688,
+     "total_forgiveness": 27563
+    },
+    {
+     "municipality": "SUPERIOR WATER LIGHT & POWER",
+     "project_number": "5660-03",
+     "scope": "CT",
+     "requested_cost": 8583500,
+     "loan_amount": 1072500,
+     "total_forgiveness": 3217500
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-16",
+     "scope": "CT",
+     "requested_cost": 3590800,
+     "loan_amount": 893200,
+     "total_forgiveness": 2679600
+    },
+    {
+     "municipality": "ANTIGO, CITY OF",
+     "project_number": "4754-17",
+     "scope": "Municipal",
+     "requested_cost": 567000,
+     "loan_amount": 0,
+     "total_forgiveness": 550000
+    },
+    {
+     "municipality": "FOND DU LAC, CITY OF",
+     "project_number": "5142-19",
+     "scope": "Municipal",
+     "requested_cost": 5197000,
+     "loan_amount": 3890250,
+     "total_forgiveness": 1296750
+    },
+    {
+     "municipality": "KEWAUNEE, CITY OF",
+     "project_number": "5508-08",
+     "scope": "CT",
+     "requested_cost": 61480,
+     "loan_amount": 46800,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-17",
+     "scope": "Municipal",
+     "requested_cost": 500000,
+     "loan_amount": 247500,
+     "total_forgiveness": 247500
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-14",
+     "scope": "CT",
+     "requested_cost": 59100,
+     "loan_amount": 55000,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-16",
+     "scope": "CT",
+     "requested_cost": 4626100,
+     "loan_amount": 1187515,
+     "total_forgiveness": 395838
+    },
+    {
+     "municipality": "APPLETON, CITY OF",
+     "project_number": "4755-07",
+     "scope": "CT",
+     "requested_cost": 404250,
+     "loan_amount": 202125,
+     "total_forgiveness": 202125
+    },
+    {
+     "municipality": "LODI, CITY OF",
+     "project_number": "4835-09",
+     "scope": "Municipal",
+     "requested_cost": 787650,
+     "loan_amount": 242247,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHOREWOOD, VILLAGE OF",
+     "project_number": "5630-04",
+     "scope": "Municipal",
+     "requested_cost": 655290,
+     "loan_amount": 574200,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "GLENDALE, CITY OF",
+     "project_number": "5626-04",
+     "scope": "CT",
+     "requested_cost": 154000,
+     "loan_amount": 77000,
+     "total_forgiveness": 77000
+    },
+    {
+     "municipality": "SPOONER, CITY OF",
+     "project_number": "4911-12",
+     "scope": "Municipal",
+     "requested_cost": 158171,
+     "loan_amount": 0,
+     "total_forgiveness": 51275
+    },
+    {
+     "municipality": "RICE LAKE, CITY OF",
+     "project_number": "5513-08",
+     "scope": "Municipal",
+     "requested_cost": 732500,
+     "loan_amount": 183125,
+     "total_forgiveness": 549375
+    },
+    {
+     "municipality": "CHIPPEWA FALLS, CITY OF",
+     "project_number": "4783-06",
+     "scope": "Municipal",
+     "requested_cost": 1915500,
+     "loan_amount": 957750,
+     "total_forgiveness": 957750
+    },
+    {
+     "municipality": "CEDARBURG, CITY OF",
+     "project_number": "5628-04",
+     "scope": "Municipal",
+     "requested_cost": 1307000,
+     "loan_amount": 1100000,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "WALWORTH, VILLAGE OF",
+     "project_number": "5652-07",
+     "scope": "Municipal",
+     "requested_cost": 1224900,
+     "loan_amount": 259500,
+     "total_forgiveness": 259500
+    }
+   ],
+   "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Aid/loans/fundingList/LSL_SFY2026_Funding_List.pdf"
+  },
+  {
+   "sfy": 2027,
+   "title": "Lead Service Line Replacement Program SFY 2027 Funding List Published Oct. 22, 2026",
+   "as_of": "Oct. 22, 2026",
+   "projects": [
+    {
+     "municipality": "MILWAUKEE, CITY OF",
+     "project_number": "4851-57",
+     "scope": "CT",
+     "requested_cost": 90816000,
+     "loan_amount": 8466605,
+     "total_forgiveness": 19125062
+    },
+    {
+     "municipality": "MILWAUKEE, CITY OF",
+     "project_number": "4851-55",
+     "scope": "Municipal",
+     "requested_cost": 35757600,
+     "loan_amount": 12435412,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "CUDAHY, CITY OF",
+     "project_number": "4790-12",
+     "scope": "CT",
+     "requested_cost": 606000,
+     "loan_amount": 0,
+     "total_forgiveness": 301417
+    },
+    {
+     "municipality": "RACINE, CITY OF",
+     "project_number": "4887-27",
+     "scope": "Municipal",
+     "requested_cost": 40000000,
+     "loan_amount": 7833238,
+     "total_forgiveness": 11526677
+    },
+    {
+     "municipality": "SUPERIOR WATER LIGHT & POWER",
+     "project_number": "5660-04",
+     "scope": "CT",
+     "requested_cost": 9428575,
+     "loan_amount": 0,
+     "total_forgiveness": 4384828
+    },
+    {
+     "municipality": "OSHKOSH, CITY OF",
+     "project_number": "4874-24",
+     "scope": "CT",
+     "requested_cost": 2700000,
+     "loan_amount": 0,
+     "total_forgiveness": 2475000
+    },
+    {
+     "municipality": "MELLEN, CITY OF",
+     "project_number": "5444-07",
+     "scope": "Municipal",
+     "requested_cost": 1207800,
+     "loan_amount": 0,
+     "total_forgiveness": 773278
+    },
+    {
+     "municipality": "NEENAH, CITY OF",
+     "project_number": "4856-04",
+     "scope": "CT",
+     "requested_cost": 1935150,
+     "loan_amount": 483788,
+     "total_forgiveness": 1451363
+    },
+    {
+     "municipality": "WAUSAU, CITY OF",
+     "project_number": "4930-28",
+     "scope": "CT",
+     "requested_cost": 11253838,
+     "loan_amount": 1629852,
+     "total_forgiveness": 4889556
+    },
+    {
+     "municipality": "BELOIT, CITY OF",
+     "project_number": "5471-14",
+     "scope": "CT",
+     "requested_cost": 9011200,
+     "loan_amount": 0,
+     "total_forgiveness": 6360847
+    },
+    {
+     "municipality": "WEST ALLIS, CITY OF",
+     "project_number": "5404-17",
+     "scope": "Municipal",
+     "requested_cost": 3728168,
+     "loan_amount": 1610084,
+     "total_forgiveness": 1610084
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-21",
+     "scope": "CT",
+     "requested_cost": 3332000,
+     "loan_amount": 0,
+     "total_forgiveness": 3300000
+    },
+    {
+     "municipality": "CUDAHY, CITY OF",
+     "project_number": "4790-11",
+     "scope": "CT",
+     "requested_cost": 3000000,
+     "loan_amount": 741668,
+     "total_forgiveness": 557545
+    },
+    {
+     "municipality": "CUDAHY, CITY OF",
+     "project_number": "4790-10",
+     "scope": "CT",
+     "requested_cost": 2400000,
+     "loan_amount": 1039370,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "OSHKOSH, CITY OF",
+     "project_number": "4874-23",
+     "scope": "Municipal",
+     "requested_cost": 4649500,
+     "loan_amount": 2062500,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "OSHKOSH, CITY OF",
+     "project_number": "4874-26",
+     "scope": "Municipal",
+     "requested_cost": 2310000,
+     "loan_amount": 2310000,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "WAUSAU, CITY OF",
+     "project_number": "4930-27",
+     "scope": "Municipal",
+     "requested_cost": 7374162,
+     "loan_amount": 4099407,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "BURLINGTON, CITY OF",
+     "project_number": "5475-04",
+     "scope": "Municipal",
+     "requested_cost": 6015000,
+     "loan_amount": 3394785,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "TWO RIVERS, CITY OF",
+     "project_number": "4920-63",
+     "scope": "CT",
+     "requested_cost": 8743882,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "NEW LONDON, CITY OF",
+     "project_number": "5564-10",
+     "scope": "Municipal",
+     "requested_cost": 342010,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "ELKHORN, CITY OF",
+     "project_number": "5525-19",
+     "scope": "Municipal",
+     "requested_cost": 4247600,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "APPLETON, CITY OF",
+     "project_number": "4755-08",
+     "scope": "CT",
+     "requested_cost": 1102500,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "WISCONSIN RAPIDS, CITY OF",
+     "project_number": "5510-05",
+     "scope": "Municipal",
+     "requested_cost": 264000,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-20",
+     "scope": "CT",
+     "requested_cost": 1103000,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHOREWOOD, VILLAGE OF",
+     "project_number": "5630-05",
+     "scope": "CT",
+     "requested_cost": 2507000,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SPOONER, CITY OF",
+     "project_number": "4911-14",
+     "scope": "Municipal",
+     "requested_cost": 93106,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "KIMBERLY, VILLAGE OF",
+     "project_number": "5375-03",
+     "scope": "Municipal",
+     "requested_cost": 1753195,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHOREWOOD, VILLAGE OF",
+     "project_number": "5630-07",
+     "scope": "CT",
+     "requested_cost": 3083000,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHEBOYGAN, CITY OF",
+     "project_number": "4901-19",
+     "scope": "Municipal",
+     "requested_cost": 1103000,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "FOND DU LAC, CITY OF",
+     "project_number": "5142-20",
+     "scope": "Municipal",
+     "requested_cost": 5338750,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "FORT ATKINSON, CITY OF",
+     "project_number": "5052-02",
+     "scope": "CT",
+     "requested_cost": 4083750,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "WHITEFISH BAY, VILLAGE OF",
+     "project_number": "5214-17",
+     "scope": "Municipal",
+     "requested_cost": 2786300,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHOREWOOD, VILLAGE OF",
+     "project_number": "5630-06",
+     "scope": "Municipal",
+     "requested_cost": 809735,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "WAUPACA, CITY OF",
+     "project_number": "4929-11",
+     "scope": "Municipal",
+     "requested_cost": 10206600,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "NORTH FOND DU LAC, VILLAGE OF",
+     "project_number": "4863-19",
+     "scope": "Municipal",
+     "requested_cost": 436000,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHEBOYGAN FALLS, CITY OF",
+     "project_number": "5656-05",
+     "scope": "Municipal",
+     "requested_cost": 521851,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SHEBOYGAN FALLS, CITY OF",
+     "project_number": "5656-06",
+     "scope": "Municipal",
+     "requested_cost": 257194,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "CHETEK, CITY OF",
+     "project_number": "4781-10",
+     "scope": "Municipal",
+     "requested_cost": 532571,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "SOUTH MILWAUKEE, CITY OF",
+     "project_number": "4907-19",
+     "scope": "Municipal",
+     "requested_cost": 672400,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "CEDARBURG, CITY OF",
+     "project_number": "5628-05",
+     "scope": "Municipal",
+     "requested_cost": 592500,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "NIAGARA, CITY OF",
+     "project_number": "4862-17",
+     "scope": "Municipal",
+     "requested_cost": 178245,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    },
+    {
+     "municipality": "MILTON, CITY OF",
+     "project_number": "4850-08",
+     "scope": "Municipal",
+     "requested_cost": 381000,
+     "loan_amount": 0,
+     "total_forgiveness": 0
+    }
+   ],
+   "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Aid/loans/fundingList/LSL_SFY2027_Funding_List.pdf"
+  }
  ]
 }
