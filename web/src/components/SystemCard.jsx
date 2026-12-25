@@ -339,39 +339,51 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
         </div>
       )}
 
-      {s.ecoli && (
+      {(s.ecoli || s.coliform) && (
         <div className="panel">
-          <h3>E. coli-positive samples</h3>
+          <h3>Bacteria-positive samples</h3>
           <p className="subhead">
-            Samples DNR&rsquo;s laboratory records show as positive for E. coli since 2020. A
-            positive sample is not by itself a violation; that depends on follow-up sampling. DNR&rsquo;s
-            sample type is shown as recorded: the public record does not say why a
-            special-purpose sample such as &ldquo;New&rdquo; or &ldquo;Investigation&rdquo; was taken.
+            Samples DNR&rsquo;s laboratory records show as positive since 2020. E. coli is a
+            direct health concern. Total coliform is not: it is an indicator that contamination
+            could get in, and it triggers follow-up sampling. A positive sample is not by itself a
+            violation. DNR&rsquo;s sample type is shown as recorded: the public record does not
+            say why a special-purpose sample such as &ldquo;New&rdquo; or
+            &ldquo;Investigation&rdquo; was taken.
           </p>
-          <ul className="plain-list">
-            {[
-              ['distribution', 'logged as from the distribution system (the pipes after the well)'],
-              ['well', 'from a well (untreated source water)'],
-            ]
-              .filter(([k]) => s.ecoli[k])
-              .map(([k, where]) => {
-                const e = s.ecoli[k]
-                return (
-                  <li key={k}>
-                    <strong className="mono">{e.positives}</strong> {where},{' '}
-                    {e.positives === 1
-                      ? fmtDate(e.latest_date)
-                      : `${fmtMonthYear(e.first_date)} to ${fmtMonthYear(e.latest_date)}`}
-                    <div className="result-meta">
-                      DNR sample type:{' '}
-                      {Object.entries(e.types)
-                        .map(([t, n]) => `${t} (${n})`)
-                        .join(', ')}
-                    </div>
-                  </li>
-                )
-              })}
-          </ul>
+          {[
+            ['ecoli', 'E. coli'],
+            ['coliform', 'Total coliform'],
+          ]
+            .filter(([organism]) => s[organism])
+            .map(([organism, label]) => (
+              <div key={organism}>
+                <h4 className="bact-head">{label}</h4>
+                <ul className="plain-list">
+                  {[
+                    ['distribution', 'logged as from the distribution system (the pipes after the well)'],
+                    ['well', 'from a well (untreated source water)'],
+                  ]
+                    .filter(([k]) => s[organism][k])
+                    .map(([k, where]) => {
+                      const e = s[organism][k]
+                      return (
+                        <li key={k}>
+                          <strong className="mono">{e.positives}</strong> {where},{' '}
+                          {e.positives === 1
+                            ? fmtDate(e.latest_date)
+                            : `${fmtMonthYear(e.first_date)} to ${fmtMonthYear(e.latest_date)}`}
+                          <div className="result-meta">
+                            DNR sample type:{' '}
+                            {Object.entries(e.types)
+                              .map(([t, n]) => `${t} (${n})`)
+                              .join(', ')}
+                          </div>
+                        </li>
+                      )
+                    })}
+                </ul>
+              </div>
+            ))}
         </div>
       )}
 

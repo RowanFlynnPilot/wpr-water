@@ -534,6 +534,7 @@ summary {
 }
 .lookup-saved { font-size: 13.5px; margin: 0 0 12px; padding: 8px 12px; background: #f2f7f6; border-left: 3px solid #3a867c; }
 
+.bact-head { font-family: var(--head); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; margin: 14px 0 0; }
 .plain-list { list-style: none; margin: 8px 0 0; padding: 0; }
 .plain-list li { padding: 8px 0; border-top: 1px solid var(--rule, #ddd); font-size: 14px; line-height: 1.5; }
 .plain-list li:first-child { border-top: 0; }

@@ -13,7 +13,7 @@ from transforms.build_water import (
     latest_round_row,
     parse_result,
     summarize_chem,
-    summarize_ecoli,
+    summarize_positives,
     trend_direction,
 )
 
@@ -41,13 +41,13 @@ def test_ecoli_positives_keep_well_and_distribution_apart():
     rows = [{"SampleDate": "2022-06-01T00:00:00", "SampleSourceCode": "Well", "SampleTypeDesc": "Raw Water / Well"},
             {"SampleDate": "2024-08-09T00:00:00", "SampleSourceCode": "Well", "SampleTypeDesc": "Raw Water / Well"},
             {"SampleDate": "2023-07-11T00:00:00", "SampleSourceCode": "Distribution System", "SampleTypeDesc": "Repeat"}]
-    assert summarize_ecoli(rows) == {
+    assert summarize_positives(rows) == {
         "distribution": {"positives": 1, "first_date": "2023-07-11", "latest_date": "2023-07-11",
                          "types": {"Repeat": 1}},
         "well": {"positives": 2, "first_date": "2022-06-01", "latest_date": "2024-08-09",
                  "types": {"Raw Water / Well": 2}},
     }
-    assert summarize_ecoli(rows[:2]).keys() == {"well"}
+    assert summarize_positives(rows[:2]).keys() == {"well"}
 
 
 def test_tap_sample_round_spans_weeks_but_not_years():

@@ -246,6 +246,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       radOver,
       radTested,
       ecoli,
+      coliformSystems: systems.filter((s) => s.coliform).length,
       rising,
       falling,
       overMcl,
@@ -740,7 +741,9 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
             &ldquo;Distribution&rdquo;, &ldquo;Repeat&rdquo; and &ldquo;Check&rdquo; are monitoring
             samples, while types such as &ldquo;New&rdquo; and &ldquo;Investigation&rdquo; are
             special-purpose samples whose reason the public record does not give. A positive
-            sample is not by itself a violation.
+            sample is not by itself a violation. Total coliform, a far more common and less
+            serious indicator, is on each system&rsquo;s own page ({f.coliformSystems} systems
+            have a positive on record).
           </p>
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →

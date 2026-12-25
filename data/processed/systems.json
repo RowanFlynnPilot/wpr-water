@@ -420,6 +420,16 @@
    "significant_deficiencies": 3,
    "last_sanitary_survey": "2026-04-23"
   },
+  "coliform": {
+   "well": {
+    "positives": 1,
+    "first_date": "2020-07-22",
+    "latest_date": "2020-07-22",
+    "types": {
+     "Investigation": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -584,6 +594,16 @@
      "prior_date": "2025-06-02"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-06-17",
+    "latest_date": "2024-06-17",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -679,6 +699,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-05-10"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 8,
+    "first_date": "2024-06-17",
+    "latest_date": "2025-07-14",
+    "types": {
+     "Additional": 4,
+     "Distribution": 2,
+     "Investigation": 2
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-07-22",
+    "latest_date": "2024-07-22",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -1717,6 +1757,25 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-09-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2020-10-14",
+    "latest_date": "2021-01-11",
+    "types": {
+     "New": 1,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-01-14",
+    "latest_date": "2021-01-14",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -3471,6 +3530,25 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2021-08-04"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2025-07-21",
+    "latest_date": "2025-07-28",
+    "types": {
+     "Check": 1,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-07-28",
+    "latest_date": "2025-07-28",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -3786,6 +3864,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-12-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2023-09-19",
+    "latest_date": "2024-11-04",
+    "types": {
+     "Additional": 3,
+     "Distribution": 2,
+     "Repeat": 2,
+     "Check": 1,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-10-04",
+    "latest_date": "2023-10-04",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -4589,6 +4689,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-09-29"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2024-09-25",
+    "latest_date": "2024-10-15",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2024-09-30",
+    "latest_date": "2024-10-15",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -4906,6 +5026,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-07-07"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-06-03",
+    "latest_date": "2024-08-12",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-06-12",
+    "latest_date": "2024-06-12",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -5061,6 +5202,27 @@
      "latest_date": "2026-03-09",
      "prior_value": 0.319,
      "prior_date": "2025-04-15"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2021-09-22",
+    "latest_date": "2024-09-18",
+    "types": {
+     "Distribution": 3,
+     "Check": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-09-28",
+    "latest_date": "2021-09-28",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -5391,6 +5553,29 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-09-29"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 8,
+    "first_date": "2021-08-31",
+    "latest_date": "2021-12-21",
+    "types": {
+     "Investigation": 3,
+     "Repeat": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2021-10-27",
+    "latest_date": "2021-12-21",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -5961,6 +6146,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-13"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2021-05-26",
+    "latest_date": "2023-05-23",
+    "types": {
+     "Distribution": 2
+    }
+   }
   }
  },
  {
@@ -6573,6 +6768,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-09-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2024-08-20",
+    "latest_date": "2026-09-22",
+    "types": {
+     "Distribution": 3,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2026-09-22",
+    "latest_date": "2026-09-22",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -6656,6 +6871,26 @@
     "latest_date": "2022-05-02",
     "types": {
      "Distribution": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2022-05-02",
+    "latest_date": "2024-05-07",
+    "types": {
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-05-07",
+    "latest_date": "2024-05-07",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -6852,6 +7087,26 @@
     "latest_date": "2025-06-23",
     "types": {
      "Check": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2025-06-18",
+    "latest_date": "2025-06-23",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-06-23",
+    "latest_date": "2025-06-23",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -7133,6 +7388,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-08-04"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-07-21",
+    "latest_date": "2025-07-21",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -7398,6 +7663,17 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2023-09-28"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2023-05-01",
+    "latest_date": "2026-08-24",
+    "types": {
+     "Investigation": 2,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -7814,6 +8090,17 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-10-23"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2023-08-22",
+    "latest_date": "2023-08-30",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -8354,6 +8641,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-09-15"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-08-25",
+    "latest_date": "2021-09-01",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-09-01",
+    "latest_date": "2021-09-01",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -8626,6 +8933,28 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2022-05-26"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 13,
+    "first_date": "2023-09-27",
+    "latest_date": "2026-11-22",
+    "types": {
+     "Investigation": 4,
+     "Check": 3,
+     "Distribution": 3,
+     "Repeat": 3
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2023-10-03",
+    "latest_date": "2026-11-22",
+    "types": {
+     "TRIGGERED GWR": 3,
+     "Investigation": 2
+    }
+   }
   }
  },
  {
@@ -8701,6 +9030,16 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2022-10-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-10-13",
+    "latest_date": "2022-10-13",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -8761,6 +9100,27 @@
      "latest_date": "2026-05-20",
      "prior_value": 0.835,
      "prior_date": "2025-05-13"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2024-05-13",
+    "latest_date": "2024-07-16",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-05-20",
+    "latest_date": "2024-05-20",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -8941,6 +9301,16 @@
      "Distribution": 1
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-05-02",
+    "latest_date": "2022-05-02",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -9072,6 +9442,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-09-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 8,
+    "first_date": "2020-09-22",
+    "latest_date": "2021-10-26",
+    "types": {
+     "Check": 2,
+     "Distribution": 2,
+     "Investigation": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2020-09-29",
+    "latest_date": "2021-09-22",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -9132,6 +9523,16 @@
      "latest_date": "2026-06-09",
      "prior_value": 0.231,
      "prior_date": "2025-06-02"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-06-02",
+    "latest_date": "2025-06-02",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -10385,6 +10786,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-03-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2020-09-29",
+    "latest_date": "2020-09-29",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -11812,6 +12223,27 @@
      "prior_date": "2025-05-13"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2024-06-17",
+    "latest_date": "2024-08-06",
+    "types": {
+     "Additional": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-06-24",
+    "latest_date": "2024-06-24",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -12727,6 +13159,29 @@
      "prior_date": "2025-06-16"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 20,
+    "first_date": "2022-09-06",
+    "latest_date": "2023-02-14",
+    "types": {
+     "Investigation": 8,
+     "Check": 4,
+     "Repeat": 4,
+     "Additional": 3,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2022-09-11",
+    "latest_date": "2023-02-14",
+    "types": {
+     "TRIGGERED GWR": 3,
+     "Investigation": 2
+    }
+   }
   }
  },
  {
@@ -12787,6 +13242,26 @@
      "latest_date": "2026-07-23",
      "prior_value": 0.386,
      "prior_date": "2025-06-17"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2020-02-07",
+    "latest_date": "2020-02-13",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-02-13",
+    "latest_date": "2020-02-13",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -13125,6 +13600,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-07"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 40,
+    "first_date": "2020-07-13",
+    "latest_date": "2026-05-18",
+    "types": {
+     "New": 31,
+     "Distribution": 9
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-08-19",
+    "latest_date": "2024-08-19",
+    "types": {
+     "Raw Water / Well": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -13935,6 +14429,16 @@
    "cu_ale": null,
    "significant_deficiencies": 4,
    "last_sanitary_survey": "2025-11-21"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-11-10",
+    "latest_date": "2026-11-10",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -14412,6 +14916,18 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-02-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2020-10-06",
+    "latest_date": "2020-10-14",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -15254,6 +15770,16 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-08-14"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-07-18",
+    "latest_date": "2023-07-18",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -16088,6 +16614,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-09-09"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2023-08-22",
+    "latest_date": "2024-11-05",
+    "types": {
+     "Additional": 3,
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-09-03",
+    "latest_date": "2024-09-03",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -16435,6 +16982,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-09-02"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-07-14",
+    "latest_date": "2025-07-14",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -16495,6 +17052,28 @@
      "latest_date": "2025-06-11",
      "prior_value": null,
      "prior_date": "2024-07-24"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2023-05-23",
+    "latest_date": "2024-05-28",
+    "types": {
+     "Investigation": 4,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2023-05-25",
+    "latest_date": "2023-07-24",
+    "types": {
+     "Investigation": 2,
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -16603,6 +17182,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-08-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2020-01-28",
+    "latest_date": "2021-11-03",
+    "types": {
+     "Distribution": 2
+    }
+   }
   }
  },
  {
@@ -16678,6 +17267,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-05-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2023-08-28",
+    "latest_date": "2023-09-05",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-09-05",
+    "latest_date": "2023-09-05",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -16891,6 +17500,29 @@
      "Investigation": 2,
      "Distribution": 1,
      "Repeat": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 24,
+    "first_date": "2020-04-22",
+    "latest_date": "2025-03-25",
+    "types": {
+     "Distribution": 9,
+     "Repeat": 6,
+     "Investigation": 6,
+     "Check": 3
+    }
+   },
+   "well": {
+    "positives": 12,
+    "first_date": "2020-04-30",
+    "latest_date": "2026-10-07",
+    "types": {
+     "Investigation": 5,
+     "Raw Water / Well": 4,
+     "TRIGGERED GWR": 3
     }
    }
   }
@@ -18749,6 +19381,27 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2022-12-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2020-11-16",
+    "latest_date": "2025-09-09",
+    "types": {
+     "Investigation": 4,
+     "Distribution": 2,
+     "Repeat": 2,
+     "Check": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2020-11-18",
+    "latest_date": "2025-09-09",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -18959,6 +19612,27 @@
      "latest_date": "2025-06-16",
      "prior_value": 2.484,
      "prior_date": "2024-04-29"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2024-04-29",
+    "latest_date": "2024-05-28",
+    "types": {
+     "Investigation": 3,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-05-02",
+    "latest_date": "2024-05-02",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -19309,6 +19983,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-04-26"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2023-07-31",
+    "latest_date": "2024-08-05",
+    "types": {
+     "Distribution": 2,
+     "Repeat": 2,
+     "Check": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2023-08-07",
+    "latest_date": "2024-08-05",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -19384,6 +20078,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-07-31"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-07-11",
+    "latest_date": "2022-07-13",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-07-13",
+    "latest_date": "2022-07-13",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -19444,6 +20158,28 @@
      "latest_date": "2025-03-12",
      "prior_value": 6.489,
      "prior_date": "2024-06-04"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 20,
+    "first_date": "2020-09-21",
+    "latest_date": "2026-08-04",
+    "types": {
+     "Repeat": 5,
+     "Check": 4,
+     "Investigation": 4,
+     "Additional": 4,
+     "Distribution": 3
+    }
+   },
+   "well": {
+    "positives": 4,
+    "first_date": "2023-07-13",
+    "latest_date": "2026-08-04",
+    "types": {
+     "TRIGGERED GWR": 4
     }
    }
   }
@@ -19541,6 +20277,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-10-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-10-03",
+    "latest_date": "2022-11-01",
+    "types": {
+     "Additional": 2,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -19976,6 +20723,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-23"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2025-08-04",
+    "latest_date": "2025-09-23",
+    "types": {
+     "Additional": 2,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-09-29",
+    "latest_date": "2025-09-29",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -20170,6 +20936,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2026-06-23",
+    "latest_date": "2026-06-25",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2026-06-25",
+    "latest_date": "2026-06-25",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -20607,6 +21393,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2025-06-23",
+    "latest_date": "2025-06-26",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-06-26",
+    "latest_date": "2025-06-26",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -20682,6 +21487,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-04-23"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-08-26",
+    "latest_date": "2025-08-26",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -20885,6 +21700,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-08-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 14,
+    "first_date": "2020-10-19",
+    "latest_date": "2022-11-28",
+    "types": {
+     "Investigation": 6,
+     "Distribution": 4,
+     "Check": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2020-10-20",
+    "latest_date": "2022-08-30",
+    "types": {
+     "TRIGGERED GWR": 2,
+     "Raw Water / Well": 1
+    }
+   }
   }
  },
  {
@@ -21094,6 +21931,27 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-04-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 26,
+    "first_date": "2021-04-12",
+    "latest_date": "2022-11-14",
+    "types": {
+     "Distribution": 8,
+     "Repeat": 7,
+     "Check": 6,
+     "Investigation": 5
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2021-04-19",
+    "latest_date": "2022-05-03",
+    "types": {
+     "TRIGGERED GWR": 6
+    }
+   }
   }
  },
  {
@@ -21329,6 +22187,16 @@
      "latest_date": "2025-07-17",
      "prior_value": 0.827,
      "prior_date": "2024-08-06"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-10-12",
+    "latest_date": "2021-10-12",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -21751,6 +22619,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-07-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 12,
+    "first_date": "2020-10-13",
+    "latest_date": "2026-09-21",
+    "types": {
+     "Check": 3,
+     "Distribution": 3,
+     "Repeat": 3,
+     "Investigation": 2,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2020-11-18",
+    "latest_date": "2026-09-08",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -21948,6 +22838,19 @@
      "latest_date": "2025-06-10",
      "prior_value": null,
      "prior_date": "2024-06-04"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 14,
+    "first_date": "2020-09-03",
+    "latest_date": "2022-06-09",
+    "types": {
+     "Investigation": 8,
+     "Check": 2,
+     "Distribution": 2,
+     "Repeat": 2
     }
    }
   }
@@ -22635,6 +23538,26 @@
      "prior_date": "2024-07-01"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2024-07-01",
+    "latest_date": "2024-07-08",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-07-08",
+    "latest_date": "2024-07-08",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -22691,6 +23614,18 @@
      "prior_date": "2024-07-01"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2026-07-28",
+    "latest_date": "2026-10-26",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -22745,6 +23680,16 @@
      "latest_date": "2025-03-12",
      "prior_value": null,
      "prior_date": "2024-08-19"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-07-28",
+    "latest_date": "2026-07-28",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -23438,6 +24383,26 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2022-05-13"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2024-09-03",
+    "latest_date": "2025-06-03",
+    "types": {
+     "Distribution": 2,
+     "Repeat": 2,
+     "Check": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2024-09-09",
+    "latest_date": "2024-09-09",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -23797,6 +24762,30 @@
     "latest_date": "2022-10-25",
     "types": {
      "Raw Water / Well": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 234,
+    "first_date": "2020-06-04",
+    "latest_date": "2026-12-01",
+    "types": {
+     "New": 204,
+     "Investigation": 22,
+     "Distribution": 5,
+     "Repeat": 2,
+     "Check": 1
+    }
+   },
+   "well": {
+    "positives": 14,
+    "first_date": "2020-02-06",
+    "latest_date": "2026-06-02",
+    "types": {
+     "Investigation": 7,
+     "Raw Water / Well": 6,
+     "TRIGGERED GWR": 1
     }
    }
   },
@@ -24233,6 +25222,27 @@
     "latest_date": "2021-08-26",
     "types": {
      "Check": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 19,
+    "first_date": "2020-07-31",
+    "latest_date": "2026-12-02",
+    "types": {
+     "New": 16,
+     "Investigation": 3
+    }
+   },
+   "well": {
+    "positives": 13,
+    "first_date": "2020-07-21",
+    "latest_date": "2026-08-14",
+    "types": {
+     "Raw Water / Well": 9,
+     "Check": 3,
+     "Investigation": 1
     }
    }
   },
@@ -24987,6 +25997,26 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-05-28"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 23,
+    "first_date": "2020-11-02",
+    "latest_date": "2026-05-20",
+    "types": {
+     "New": 23
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2021-09-20",
+    "latest_date": "2024-09-18",
+    "types": {
+     "Raw Water / Well": 4,
+     "Check": 1,
+     "Investigation": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -25384,6 +26414,27 @@
     }
    }
   },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2024-09-09",
+    "latest_date": "2025-08-28",
+    "types": {
+     "New": 4,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 10,
+    "first_date": "2024-03-19",
+    "latest_date": "2025-09-23",
+    "types": {
+     "Investigation": 4,
+     "Raw Water / Well": 4,
+     "Check": 2
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -25745,6 +26796,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-03-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2021-07-06",
+    "latest_date": "2026-09-01",
+    "types": {
+     "New": 3,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 4,
+    "first_date": "2020-07-20",
+    "latest_date": "2020-07-28",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Raw Water / Well": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -26234,6 +27306,17 @@
     }
    }
   },
+  "coliform": {
+   "well": {
+    "positives": 234,
+    "first_date": "2020-01-08",
+    "latest_date": "2026-12-16",
+    "types": {
+     "Raw Water / Well": 233,
+     "Investigation": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -26700,6 +27783,17 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-04-07"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 16,
+    "first_date": "2021-05-10",
+    "latest_date": "2025-07-30",
+    "types": {
+     "New": 15,
+     "Distribution": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -27099,6 +28193,17 @@
     }
    }
   },
+  "coliform": {
+   "well": {
+    "positives": 2,
+    "first_date": "2023-05-24",
+    "latest_date": "2026-12-09",
+    "types": {
+     "Investigation": 1,
+     "Raw Water / Well": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -27433,6 +28538,24 @@
     "latest_date": "2022-08-01",
     "types": {
      "Raw Water / Well": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-08-04",
+    "latest_date": "2021-08-04",
+    "types": {
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 11,
+    "first_date": "2020-05-04",
+    "latest_date": "2026-05-05",
+    "types": {
+     "Raw Water / Well": 11
     }
    }
   },
@@ -27871,6 +28994,16 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-03-19"
   },
+  "coliform": {
+   "well": {
+    "positives": 1,
+    "first_date": "2021-05-10",
+    "latest_date": "2021-05-10",
+    "types": {
+     "Raw Water / Well": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -28291,6 +29424,25 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2025-08-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-07-09",
+    "latest_date": "2024-07-09",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 12,
+    "first_date": "2021-09-16",
+    "latest_date": "2026-09-22",
+    "types": {
+     "Raw Water / Well": 11,
+     "TRIGGERED GWR": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -28716,6 +29868,16 @@
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2025-03-12"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2024-05-28",
+    "latest_date": "2024-05-29",
+    "types": {
+     "New": 3
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -29074,6 +30236,24 @@
      "units": "UG/L",
      "date": "2026-06-08",
      "sample_source": "Entry Point"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-08-05",
+    "latest_date": "2021-08-05",
+    "types": {
+     "New": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-05-08",
+    "latest_date": "2023-05-08",
+    "types": {
+     "Raw Water / Well": 1
     }
    }
   }
@@ -29467,6 +30647,26 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2025-08-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-06-01",
+    "latest_date": "2021-06-01",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 10,
+    "first_date": "2020-11-03",
+    "latest_date": "2025-09-17",
+    "types": {
+     "Raw Water / Well": 6,
+     "Investigation": 3,
+     "TRIGGERED GWR": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -30563,6 +31763,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-09-09"
+  },
+  "coliform": {
+   "well": {
+    "positives": 3,
+    "first_date": "2022-04-06",
+    "latest_date": "2026-07-01",
+    "types": {
+     "Raw Water / Well": 3
+    }
+   }
   }
  },
  {
@@ -31209,6 +32419,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 13,
+    "first_date": "2020-07-13",
+    "latest_date": "2024-08-14",
+    "types": {
+     "New": 9,
+     "Distribution": 4
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -32720,6 +33941,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-09-13",
+    "latest_date": "2022-09-13",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -33195,6 +34426,28 @@
     "latest_date": "2021-07-15",
     "types": {
      "TRIGGERED GWR": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2021-07-13",
+    "latest_date": "2025-11-18",
+    "types": {
+     "Check": 2,
+     "Distribution": 2,
+     "Repeat": 2,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2021-07-15",
+    "latest_date": "2025-11-18",
+    "types": {
+     "TRIGGERED GWR": 2,
+     "Investigation": 1
     }
    }
   }
@@ -33952,6 +35205,17 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-07-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2020-08-11",
+    "latest_date": "2024-07-29",
+    "types": {
+     "Distribution": 4,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -34047,6 +35311,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-08-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2023-12-06",
+    "latest_date": "2026-10-27",
+    "types": {
+     "Distribution": 2
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-12-11",
+    "latest_date": "2023-12-11",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -34654,6 +35936,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-02-17"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2024-04-22",
+    "latest_date": "2024-08-21",
+    "types": {
+     "Investigation": 3,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 4,
+    "first_date": "2024-04-29",
+    "latest_date": "2024-08-21",
+    "types": {
+     "Investigation": 3,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -34749,6 +36053,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2025-05-29",
+    "latest_date": "2025-06-19",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-06-19",
+    "latest_date": "2025-06-19",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -34824,6 +36148,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-01-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-11-16",
+    "latest_date": "2022-11-16",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -35828,6 +37162,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-11-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-07-02",
+    "latest_date": "2025-07-02",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -36410,6 +37754,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-09-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-09-21",
+    "latest_date": "2022-10-18",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2022-09-26",
+    "latest_date": "2022-10-18",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -36485,6 +37850,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-17"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-10-07",
+    "latest_date": "2024-10-07",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -36710,6 +38085,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-05-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2023-05-10",
+    "latest_date": "2023-05-15",
+    "types": {
+     "Check": 1,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -36787,6 +38173,27 @@
    "last_sanitary_survey": "2023-05-10"
   },
   "ecoli": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-05-03",
+    "latest_date": "2022-05-09",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2022-05-09",
+    "latest_date": "2022-05-11",
+    "types": {
+     "Repeat": 5,
+     "TRIGGERED GWR": 1
+    }
+   }
+  },
+  "coliform": {
    "distribution": {
     "positives": 3,
     "first_date": "2022-05-03",
@@ -37062,6 +38469,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-05-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-05-12",
+    "latest_date": "2026-05-12",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -37352,6 +38769,29 @@
      "Investigation": 1,
      "Repeat": 1,
      "TRIGGERED GWR": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 19,
+    "first_date": "2022-04-06",
+    "latest_date": "2026-11-23",
+    "types": {
+     "Distribution": 6,
+     "Check": 5,
+     "Repeat": 5,
+     "Investigation": 3
+    }
+   },
+   "well": {
+    "positives": 16,
+    "first_date": "2022-04-12",
+    "latest_date": "2026-11-23",
+    "types": {
+     "Investigation": 6,
+     "Repeat": 5,
+     "TRIGGERED GWR": 5
     }
    }
   }
@@ -37779,6 +39219,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-05-11"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-08-20",
+    "latest_date": "2025-08-20",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -38134,6 +39584,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-08-03"
+  },
+  "coliform": {
+   "well": {
+    "positives": 2,
+    "first_date": "2023-12-12",
+    "latest_date": "2026-05-18",
+    "types": {
+     "Raw Water / Well": 2
+    }
+   }
   }
  },
  {
@@ -39872,6 +41332,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-04-23"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2023-05-17",
+    "latest_date": "2023-05-22",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -40016,6 +41487,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-05-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2020-07-29",
+    "latest_date": "2020-08-19",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-08-19",
+    "latest_date": "2020-08-19",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -40122,6 +41614,29 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-07-16"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 11,
+    "first_date": "2022-09-13",
+    "latest_date": "2026-08-19",
+    "types": {
+     "Repeat": 3,
+     "Check": 2,
+     "Distribution": 2,
+     "Investigation": 2,
+     "Additional": 2
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2026-06-22",
+    "latest_date": "2026-07-06",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -40654,6 +42169,16 @@
      "latest_date": "2026-11-18",
      "prior_value": null,
      "prior_date": "2025-09-10"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-10-16",
+    "latest_date": "2024-10-16",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -41829,6 +43354,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2023-10-17",
+    "latest_date": "2024-06-03",
+    "types": {
+     "Check": 2,
+     "Distribution": 2,
+     "Repeat": 2,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2023-10-23",
+    "latest_date": "2023-11-14",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -42702,6 +44249,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-06-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-01-29",
+    "latest_date": "2025-01-29",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -43063,6 +44620,16 @@
      "prior_date": "2025-09-15"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-09-15",
+    "latest_date": "2025-09-15",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -43123,6 +44690,24 @@
      "latest_date": "2026-10-28",
      "prior_value": 6.16,
      "prior_date": "2025-10-29"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-07-17",
+    "latest_date": "2024-07-17",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-07-22",
+    "latest_date": "2024-07-22",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -43463,6 +45048,27 @@
      "Distribution": 1
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2022-08-15",
+    "latest_date": "2023-09-19",
+    "types": {
+     "Distribution": 3,
+     "Check": 2,
+     "Repeat": 2,
+     "Additional": 2
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2022-09-20",
+    "latest_date": "2022-09-20",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -43538,6 +45144,29 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-01-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 13,
+    "first_date": "2021-10-25",
+    "latest_date": "2026-03-11",
+    "types": {
+     "Distribution": 4,
+     "Check": 3,
+     "Repeat": 3,
+     "Additional": 2,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2021-12-13",
+    "latest_date": "2026-03-11",
+    "types": {
+     "Investigation": 3,
+     "TRIGGERED GWR": 3
+    }
+   }
   }
  },
  {
@@ -44031,6 +45660,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-28"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2025-05-27",
+    "latest_date": "2025-07-29",
+    "types": {
+     "Additional": 2,
+     "Check": 1,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-05-29",
+    "latest_date": "2025-05-29",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -44091,6 +45740,16 @@
      "latest_date": "2026-06-18",
      "prior_value": 3.76,
      "prior_date": "2025-09-30"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-10-19",
+    "latest_date": "2026-10-19",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -44332,6 +45991,16 @@
      "prior_date": "2025-06-18"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-08-24",
+    "latest_date": "2022-08-24",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -44407,6 +46076,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-03-31"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-11-04",
+    "latest_date": "2026-11-04",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -44827,6 +46506,28 @@
     "types": {
      "Check": 2,
      "Distribution": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 43,
+    "first_date": "2021-08-12",
+    "latest_date": "2026-12-17",
+    "types": {
+     "Distribution": 16,
+     "Check": 12,
+     "Repeat": 9,
+     "Investigation": 6
+    }
+   },
+   "well": {
+    "positives": 9,
+    "first_date": "2021-08-18",
+    "latest_date": "2025-04-10",
+    "types": {
+     "TRIGGERED GWR": 8,
+     "Investigation": 1
     }
    }
   }
@@ -45296,6 +46997,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-04"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-07-13",
+    "latest_date": "2022-07-18",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2022-07-18",
+    "latest_date": "2022-08-03",
+    "types": {
+     "Investigation": 2,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -45508,6 +47230,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-10-13"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 10,
+    "first_date": "2024-08-13",
+    "latest_date": "2026-09-29",
+    "types": {
+     "Distribution": 3,
+     "Investigation": 3,
+     "Check": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 4,
+    "first_date": "2024-08-20",
+    "latest_date": "2026-09-29",
+    "types": {
+     "TRIGGERED GWR": 3,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -45795,6 +47539,17 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-07-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2020-08-11",
+    "latest_date": "2024-07-24",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -45878,6 +47633,29 @@
     "latest_date": "2022-10-25",
     "types": {
      "Investigation": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 19,
+    "first_date": "2022-08-11",
+    "latest_date": "2026-11-09",
+    "types": {
+     "Check": 5,
+     "Distribution": 4,
+     "Repeat": 4,
+     "Investigation": 3,
+     "Additional": 3
+    }
+   },
+   "well": {
+    "positives": 8,
+    "first_date": "2022-08-15",
+    "latest_date": "2026-11-09",
+    "types": {
+     "TRIGGERED GWR": 6,
+     "Investigation": 2
     }
    }
   }
@@ -46154,6 +47932,16 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2021-07-13"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-09-19",
+    "latest_date": "2023-09-19",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -46510,6 +48298,20 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-08-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2021-08-12",
+    "latest_date": "2025-07-22",
+    "types": {
+     "Distribution": 3,
+     "Additional": 3,
+     "Check": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -46585,6 +48387,18 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-06-16"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2024-05-07",
+    "latest_date": "2024-05-09",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -47450,6 +49264,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-06-10",
+    "latest_date": "2026-06-10",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -48090,6 +49914,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": null
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 11,
+    "first_date": "2020-05-06",
+    "latest_date": "2020-07-14",
+    "types": {
+     "Check": 3,
+     "Repeat": 3,
+     "Investigation": 2,
+     "Additional": 2,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2020-05-12",
+    "latest_date": "2020-07-14",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -48215,6 +50061,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-13"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-07-25",
+    "latest_date": "2023-07-25",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -48978,6 +50834,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-04"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2021-07-13",
+    "latest_date": "2022-07-18",
+    "types": {
+     "Check": 2,
+     "Distribution": 2,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-07-18",
+    "latest_date": "2022-07-18",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -49053,6 +50929,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 10,
+    "first_date": "2023-06-19",
+    "latest_date": "2023-09-06",
+    "types": {
+     "Additional": 3,
+     "Check": 2,
+     "Investigation": 2,
+     "Repeat": 2,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-07-27",
+    "latest_date": "2023-07-27",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -49275,6 +51173,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-04-29"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-06-28",
+    "latest_date": "2022-06-30",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-06-30",
+    "latest_date": "2022-06-30",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -49350,6 +51268,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": null
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2021-04-13",
+    "latest_date": "2021-04-19",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-04-19",
+    "latest_date": "2021-04-19",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -49735,6 +51672,27 @@
      "Repeat": 2
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 10,
+    "first_date": "2022-08-08",
+    "latest_date": "2022-09-15",
+    "types": {
+     "Check": 3,
+     "Repeat": 3,
+     "Additional": 3,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2022-09-15",
+    "latest_date": "2022-09-15",
+    "types": {
+     "TRIGGERED GWR": 3
+    }
+   }
   }
  },
  {
@@ -49872,6 +51830,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-03-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2023-11-21",
+    "latest_date": "2024-01-18",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2023-11-27",
+    "latest_date": "2023-12-20",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -50003,6 +51983,16 @@
      "prior_date": "2025-11-11"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-11-11",
+    "latest_date": "2025-11-11",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -50063,6 +52053,28 @@
      "latest_date": "2026-02-17",
      "prior_value": 1.02,
      "prior_date": "2025-03-26"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-05-15",
+    "latest_date": "2024-06-03",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2024-05-21",
+    "latest_date": "2024-06-03",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -50202,6 +52214,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-05-16"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-06-02",
+    "latest_date": "2021-06-04",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2021-06-04",
+    "latest_date": "2021-06-22",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -50277,6 +52310,29 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-07"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2025-08-11",
+    "latest_date": "2026-07-28",
+    "types": {
+     "Additional": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2025-08-14",
+    "latest_date": "2026-08-03",
+    "types": {
+     "TRIGGERED GWR": 2,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -50428,6 +52484,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-09-10"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-10-12",
+    "latest_date": "2021-10-12",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -50621,6 +52687,16 @@
      "prior_date": "2025-08-11"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2020-07-31",
+    "latest_date": "2020-07-31",
+    "types": {
+     "New": 2
+    }
+   }
   }
  },
  {
@@ -50750,6 +52826,29 @@
      "latest_date": "2026-08-11",
      "prior_value": null,
      "prior_date": "2025-06-18"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2022-08-11",
+    "latest_date": "2022-11-17",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2022-08-15",
+    "latest_date": "2022-09-13",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -50896,6 +52995,30 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-07-15"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 11,
+    "first_date": "2020-07-07",
+    "latest_date": "2025-10-14",
+    "types": {
+     "Check": 2,
+     "Distribution": 2,
+     "Investigation": 2,
+     "Repeat": 2,
+     "Additional": 2,
+     "TRIGGERED GWR": 1
+    }
+   },
+   "well": {
+    "positives": 4,
+    "first_date": "2022-06-28",
+    "latest_date": "2025-10-14",
+    "types": {
+     "Investigation": 3,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -50971,6 +53094,18 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-01-19"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2021-07-07",
+    "latest_date": "2021-09-13",
+    "types": {
+     "Additional": 2,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -51380,6 +53515,18 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2026-01-29"
+  },
+  "coliform": {
+   "well": {
+    "positives": 6,
+    "first_date": "2020-08-11",
+    "latest_date": "2026-08-27",
+    "types": {
+     "Raw Water / Well": 4,
+     "Check": 1,
+     "Investigation": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -52531,6 +54678,28 @@
    "significant_deficiencies": 3,
    "last_sanitary_survey": "2024-09-26"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 11,
+    "first_date": "2020-11-30",
+    "latest_date": "2026-12-16",
+    "types": {
+     "Distribution": 7,
+     "Check": 2,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2020-12-04",
+    "latest_date": "2025-12-22",
+    "types": {
+     "TRIGGERED GWR": 2,
+     "Raw Water / Well": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -53127,6 +55296,30 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-09-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 12,
+    "first_date": "2022-09-20",
+    "latest_date": "2026-07-09",
+    "types": {
+     "Check": 4,
+     "Distribution": 2,
+     "Repeat": 2,
+     "Additional": 2,
+     "Investigation": 2
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2022-06-15",
+    "latest_date": "2026-05-21",
+    "types": {
+     "TRIGGERED GWR": 2,
+     "Investigation": 2,
+     "Raw Water / Well": 1
+    }
+   }
   }
  },
  {
@@ -53587,6 +55780,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-04-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2023-10-19",
+    "latest_date": "2024-11-19",
+    "types": {
+     "Distribution": 3,
+     "Check": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-11-19",
+    "latest_date": "2024-11-19",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -54158,6 +56372,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-06-01"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-07-12",
+    "latest_date": "2026-07-22",
+    "types": {
+     "Distribution": 3
+    }
+   }
   }
  },
  {
@@ -54271,6 +56495,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-07-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-06-04",
+    "latest_date": "2024-06-04",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -54355,6 +56589,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-06-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-05-28",
+    "latest_date": "2026-05-28",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -54633,6 +56877,16 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-06-23",
+    "latest_date": "2021-06-23",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -55294,6 +57548,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-05-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-07-24",
+    "latest_date": "2025-07-09",
+    "types": {
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-07-09",
+    "latest_date": "2025-07-09",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -55542,6 +57816,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-09-20",
+    "latest_date": "2026-09-02",
+    "types": {
+     "Distribution": 2,
+     "Investigation": 2
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2026-09-02",
+    "latest_date": "2026-09-02",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -55615,6 +57908,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-08-21"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2024-09-26",
+    "latest_date": "2025-08-27",
+    "types": {
+     "Distribution": 3,
+     "Check": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-07-29",
+    "latest_date": "2025-07-29",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -55856,6 +58170,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-03-12"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-04-23",
+    "latest_date": "2024-04-23",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -56245,6 +58569,27 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2026-06-08"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2022-06-08",
+    "latest_date": "2022-06-21",
+    "types": {
+     "Check": 2,
+     "Investigation": 2,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2022-06-09",
+    "latest_date": "2022-06-20",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -56394,6 +58739,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-06-02"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2026-06-16",
+    "latest_date": "2026-06-18",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2026-06-18",
+    "latest_date": "2026-06-18",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -57154,6 +59519,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-07-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-07-30",
+    "latest_date": "2026-07-30",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -57345,6 +59720,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-10-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-02-16",
+    "latest_date": "2026-02-16",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -57818,6 +60203,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-08-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2020-09-02",
+    "latest_date": "2020-09-02",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -58616,6 +61011,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": null
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-06-10",
+    "latest_date": "2021-06-14",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-06-14",
+    "latest_date": "2021-06-14",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -58807,6 +61222,17 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2025-05-28",
+    "latest_date": "2025-06-03",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -60051,6 +62477,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-09-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 27,
+    "first_date": "2020-06-22",
+    "latest_date": "2021-01-12",
+    "types": {
+     "Check": 8,
+     "Repeat": 8,
+     "Additional": 6,
+     "Investigation": 3,
+     "Distribution": 2
+    }
+   },
+   "well": {
+    "positives": 8,
+    "first_date": "2020-06-29",
+    "latest_date": "2020-08-31",
+    "types": {
+     "TRIGGERED GWR": 8
+    }
+   }
   }
  },
  {
@@ -60320,6 +62768,16 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-06-17",
+    "latest_date": "2021-06-17",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -61017,6 +63475,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-05-23"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-08-04",
+    "latest_date": "2026-08-04",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -62611,6 +65079,18 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-06-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2023-10-19",
+    "latest_date": "2024-01-04",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -63216,6 +65696,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-11-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2026-08-19",
+    "latest_date": "2026-09-17",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2026-08-24",
+    "latest_date": "2026-08-24",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -63271,6 +65772,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-09-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2023-08-30",
+    "latest_date": "2023-11-08",
+    "types": {
+     "Investigation": 3,
+     "Repeat": 2,
+     "Distribution": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2023-09-05",
+    "latest_date": "2023-11-08",
+    "types": {
+     "TRIGGERED GWR": 2,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -64075,6 +66598,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-19"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2024-02-21",
+    "latest_date": "2024-03-21",
+    "types": {
+     "Distribution": 1,
+     "Additional": 1
+    }
+   }
   }
  },
  {
@@ -64596,6 +67130,24 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-08-19",
+    "latest_date": "2026-08-19",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2026-08-24",
+    "latest_date": "2026-08-24",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -64882,6 +67434,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-11-04"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-09-16",
+    "latest_date": "2024-09-16",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -65148,6 +67710,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-09-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2020-08-24",
+    "latest_date": "2023-09-18",
+    "types": {
+     "Distribution": 3,
+     "Investigation": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-08-31",
+    "latest_date": "2020-08-31",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -65931,6 +68514,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-14"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 10,
+    "first_date": "2023-07-31",
+    "latest_date": "2024-10-10",
+    "types": {
+     "Check": 3,
+     "Repeat": 3,
+     "Distribution": 2,
+     "Additional": 2
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2023-08-07",
+    "latest_date": "2024-10-10",
+    "types": {
+     "TRIGGERED GWR": 3
+    }
+   }
   }
  },
  {
@@ -66170,6 +68774,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-11-10"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-11-18",
+    "latest_date": "2026-11-18",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -66752,6 +69366,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 14,
+    "first_date": "2021-05-24",
+    "latest_date": "2025-03-05",
+    "types": {
+     "Distribution": 5,
+     "Check": 3,
+     "Investigation": 3,
+     "Repeat": 3
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2024-12-26",
+    "latest_date": "2025-03-05",
+    "types": {
+     "TRIGGERED GWR": 3,
+     "Investigation": 2
+    }
+   }
   }
  },
  {
@@ -67053,6 +69689,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-08"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2021-10-06",
+    "latest_date": "2026-03-09",
+    "types": {
+     "Distribution": 4
+    }
+   }
   }
  },
  {
@@ -67467,6 +70113,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-07-16"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-07-25",
+    "latest_date": "2023-07-25",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -68203,6 +70859,16 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-05-16",
+    "latest_date": "2022-05-16",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -68268,6 +70934,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-06-11"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-08-13",
+    "latest_date": "2021-08-17",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-08-17",
+    "latest_date": "2021-08-17",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -68310,6 +70996,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-09-08"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2023-06-08",
+    "latest_date": "2023-06-12",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-06-12",
+    "latest_date": "2023-06-12",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -71065,6 +73771,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-11-07"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2024-09-05",
+    "latest_date": "2025-02-10",
+    "types": {
+     "Investigation": 3,
+     "Check": 2,
+     "Distribution": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2024-09-12",
+    "latest_date": "2024-11-13",
+    "types": {
+     "Investigation": 4,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -71127,6 +73855,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-10-31"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 14,
+    "first_date": "2025-08-19",
+    "latest_date": "2025-10-21",
+    "types": {
+     "Investigation": 11,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-08-25",
+    "latest_date": "2025-08-25",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -71305,6 +74054,26 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2023-10-18",
+    "latest_date": "2023-11-16",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2023-10-24",
+    "latest_date": "2023-11-16",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -71852,6 +74621,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-11-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2025-11-06",
+    "latest_date": "2025-11-13",
+    "types": {
+     "Check": 1,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -72096,6 +74876,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-04-07"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2021-07-30",
+    "latest_date": "2021-09-07",
+    "types": {
+     "Investigation": 4,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-08-10",
+    "latest_date": "2021-08-10",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -72265,6 +75066,19 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2026-06-15",
+    "latest_date": "2026-09-03",
+    "types": {
+     "Check": 2,
+     "Repeat": 2,
+     "Distribution": 1,
+     "Additional": 1
+    }
+   }
   }
  },
  {
@@ -72641,6 +75455,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-10-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2020-08-18",
+    "latest_date": "2023-10-17",
+    "types": {
+     "Distribution": 4,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2023-09-15",
+    "latest_date": "2023-10-24",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -73165,6 +75999,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-10-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-10-03",
+    "latest_date": "2022-10-03",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -73886,6 +76730,24 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-07-23"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-10-18",
+    "latest_date": "2021-10-18",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-10-20",
+    "latest_date": "2021-10-20",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -74200,6 +77062,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-04-10"
+  },
+  "coliform": {
+   "well": {
+    "positives": 2,
+    "first_date": "2020-11-10",
+    "latest_date": "2023-11-07",
+    "types": {
+     "Raw Water / Well": 2
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -74599,6 +77471,24 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-06-25"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-08-07",
+    "latest_date": "2023-08-07",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-07-21",
+    "latest_date": "2020-07-21",
+    "types": {
+     "Raw Water / Well": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -74942,6 +77832,16 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2025-07-30"
+  },
+  "coliform": {
+   "well": {
+    "positives": 2,
+    "first_date": "2023-08-23",
+    "latest_date": "2023-08-29",
+    "types": {
+     "Investigation": 2
+    }
+   }
   }
  },
  {
@@ -75223,6 +78123,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-10-01"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2020-12-03",
+    "latest_date": "2020-12-07",
+    "types": {
+     "Distribution": 1,
+     "Check": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-12-07",
+    "latest_date": "2020-12-07",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -75544,6 +78463,24 @@
     "latest_date": "2023-10-03",
     "types": {
      "Raw Water / Well": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2023-08-15",
+    "latest_date": "2026-08-04",
+    "types": {
+     "Distribution": 4
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2020-07-07",
+    "latest_date": "2026-07-28",
+    "types": {
+     "Raw Water / Well": 5
     }
    }
   },
@@ -76903,6 +79840,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-08-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-09-25",
+    "latest_date": "2024-09-25",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -77849,6 +80796,19 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-10-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2024-07-09",
+    "latest_date": "2024-07-30",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -79063,6 +82023,29 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-03-18"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 14,
+    "first_date": "2023-12-05",
+    "latest_date": "2026-10-23",
+    "types": {
+     "Additional": 5,
+     "Distribution": 3,
+     "Check": 2,
+     "Investigation": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2026-09-29",
+    "latest_date": "2026-10-23",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -79494,6 +82477,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-02-25"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-09-20",
+    "latest_date": "2022-09-20",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-09-27",
+    "latest_date": "2022-09-27",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -80623,6 +83624,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-03-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 8,
+    "first_date": "2023-11-16",
+    "latest_date": "2024-01-24",
+    "types": {
+     "Investigation": 8
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2023-11-29",
+    "latest_date": "2023-12-07",
+    "types": {
+     "Investigation": 2
+    }
+   }
   }
  },
  {
@@ -80685,6 +83704,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-10-26"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2026-09-16",
+    "latest_date": "2026-10-06",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2026-09-22",
+    "latest_date": "2026-10-14",
+    "types": {
+     "Investigation": 2,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -80882,6 +83923,29 @@
     "types": {
      "Investigation": 2,
      "TRIGGERED GWR": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 36,
+    "first_date": "2024-09-05",
+    "latest_date": "2026-12-02",
+    "types": {
+     "Investigation": 13,
+     "Check": 8,
+     "Distribution": 8,
+     "Repeat": 7
+    }
+   },
+   "well": {
+    "positives": 21,
+    "first_date": "2024-12-09",
+    "latest_date": "2026-12-02",
+    "types": {
+     "Investigation": 9,
+     "TRIGGERED GWR": 7,
+     "Repeat": 5
     }
    }
   }
@@ -81281,6 +84345,19 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-08-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 19,
+    "first_date": "2023-03-14",
+    "latest_date": "2025-09-30",
+    "types": {
+     "Investigation": 11,
+     "Distribution": 3,
+     "Repeat": 3,
+     "Check": 2
+    }
+   }
   }
  },
  {
@@ -81323,6 +84400,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-16"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-09-14",
+    "latest_date": "2022-09-14",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -81773,6 +84860,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-11-15"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2024-10-02",
+    "latest_date": "2026-09-22",
+    "types": {
+     "Investigation": 3,
+     "Check": 2,
+     "Distribution": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 7,
+    "first_date": "2024-10-08",
+    "latest_date": "2026-09-30",
+    "types": {
+     "Investigation": 5,
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -81815,6 +84924,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-11-05"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2021-11-02",
+    "latest_date": "2026-06-24",
+    "types": {
+     "Investigation": 7
+    }
+   }
   }
  },
  {
@@ -81844,6 +84963,26 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-10-13",
+    "latest_date": "2021-11-10",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-10-18",
+    "latest_date": "2021-10-18",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -82096,6 +85235,27 @@
     "types": {
      "Repeat": 2,
      "TRIGGERED GWR": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2024-10-24",
+    "latest_date": "2026-12-10",
+    "types": {
+     "Distribution": 3,
+     "Check": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 7,
+    "first_date": "2024-10-25",
+    "latest_date": "2026-12-10",
+    "types": {
+     "Repeat": 5,
+     "TRIGGERED GWR": 2
     }
    }
   }
@@ -82399,6 +85559,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-03-23"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2020-06-24",
+    "latest_date": "2022-03-23",
+    "types": {
+     "Investigation": 5,
+     "Distribution": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2021-09-01",
+    "latest_date": "2022-03-23",
+    "types": {
+     "Investigation": 2,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -82441,6 +85622,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-09-29"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-10-19",
+    "latest_date": "2023-10-19",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-10-26",
+    "latest_date": "2023-10-26",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -82767,6 +85966,16 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-06-10",
+    "latest_date": "2024-06-10",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -82938,6 +86147,28 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2025-04-28",
+    "latest_date": "2025-05-05",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2025-04-29",
+    "latest_date": "2025-05-05",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -82980,6 +86211,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-09-07"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2023-05-10",
+    "latest_date": "2023-05-16",
+    "types": {
+     "Check": 1,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -83009,6 +86251,28 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 15,
+    "first_date": "2020-05-11",
+    "latest_date": "2026-07-07",
+    "types": {
+     "Check": 4,
+     "Repeat": 4,
+     "Additional": 3,
+     "Distribution": 2,
+     "Investigation": 2
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2020-05-14",
+    "latest_date": "2026-07-14",
+    "types": {
+     "TRIGGERED GWR": 5
+    }
+   }
   }
  },
  {
@@ -83051,6 +86315,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-09-17"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2025-10-13",
+    "latest_date": "2025-10-27",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2025-10-15",
+    "latest_date": "2025-10-27",
+    "types": {
+     "Investigation": 2,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -83401,6 +86687,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-10-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2024-10-30",
+    "latest_date": "2025-01-08",
+    "types": {
+     "Investigation": 6,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2024-11-04",
+    "latest_date": "2025-01-02",
+    "types": {
+     "Investigation": 4,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -83459,6 +86767,29 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 20,
+    "first_date": "2021-04-28",
+    "latest_date": "2026-06-24",
+    "types": {
+     "Check": 6,
+     "Repeat": 6,
+     "Additional": 4,
+     "Distribution": 2,
+     "Investigation": 2
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2021-04-29",
+    "latest_date": "2026-04-30",
+    "types": {
+     "TRIGGERED GWR": 5,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -83645,6 +86976,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-09-29"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-10-23",
+    "latest_date": "2025-01-02",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2024-10-29",
+    "latest_date": "2025-01-08",
+    "types": {
+     "Investigation": 2,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -83988,6 +87341,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-10-29"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2021-09-22",
+    "latest_date": "2021-09-29",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-09-29",
+    "latest_date": "2021-09-29",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -84327,6 +87699,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-10-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2024-08-26",
+    "latest_date": "2024-10-29",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2024-10-09",
+    "latest_date": "2024-10-29",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -84469,6 +87863,26 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-11-15",
+    "latest_date": "2022-11-17",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-11-17",
+    "latest_date": "2022-11-17",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -84653,6 +88067,29 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-10-04"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 15,
+    "first_date": "2020-11-09",
+    "latest_date": "2026-10-21",
+    "types": {
+     "Investigation": 5,
+     "Check": 3,
+     "Distribution": 3,
+     "Repeat": 3,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2020-11-11",
+    "latest_date": "2026-10-21",
+    "types": {
+     "TRIGGERED GWR": 3,
+     "Investigation": 2
+    }
+   }
   }
  },
  {
@@ -84750,6 +88187,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-03-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-10-30",
+    "latest_date": "2024-10-30",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -84792,6 +88239,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-12-05"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2022-12-05",
+    "latest_date": "2023-04-27",
+    "types": {
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-12-06",
+    "latest_date": "2022-12-06",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -85176,6 +88643,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-09"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-06-22",
+    "latest_date": "2022-06-22",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -85218,6 +88695,19 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-09"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-05-09",
+    "latest_date": "2024-05-20",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -85247,6 +88737,16 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-05-09",
+    "latest_date": "2023-05-09",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -85331,6 +88831,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-10-07"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2021-10-07",
+    "latest_date": "2021-12-14",
+    "types": {
+     "Distribution": 1,
+     "Additional": 1
+    }
+   }
   }
  },
  {
@@ -85631,6 +89142,18 @@
    "categories": {},
    "detail": [],
    "detail_omitted": 0
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2025-11-19",
+    "latest_date": "2025-11-24",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -86028,6 +89551,24 @@
     "latest_date": "2020-04-27",
     "types": {
      "Distribution": 1
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2020-04-27",
+    "latest_date": "2023-08-15",
+    "types": {
+     "Distribution": 6
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-04-21",
+    "latest_date": "2020-04-21",
+    "types": {
+     "Raw Water / Well": 1
     }
    }
   },
@@ -87405,6 +90946,24 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-09-26"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-04-05",
+    "latest_date": "2021-04-05",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2022-08-03",
+    "latest_date": "2022-10-03",
+    "types": {
+     "Raw Water / Well": 2
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -87781,6 +91340,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-03-12"
+  },
+  "coliform": {
+   "well": {
+    "positives": 5,
+    "first_date": "2024-08-20",
+    "latest_date": "2024-09-04",
+    "types": {
+     "Raw Water / Well": 5
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -88234,6 +91803,25 @@
     }
    }
   },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-09-22",
+    "latest_date": "2024-08-28",
+    "types": {
+     "Distribution": 3
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2020-12-09",
+    "latest_date": "2024-06-05",
+    "types": {
+     "Raw Water / Well": 4,
+     "Investigation": 2
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -88643,6 +92231,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-12-11"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2023-06-13",
+    "latest_date": "2023-06-13",
+    "types": {
+     "Distribution": 2
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2021-10-12",
+    "latest_date": "2021-10-21",
+    "types": {
+     "Investigation": 1,
+     "Raw Water / Well": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2024,
@@ -89845,6 +93452,19 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": null
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2025-12-04",
+    "latest_date": "2025-12-17",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -90791,6 +94411,25 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2023-09-26"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-06-21",
+    "latest_date": "2024-06-21",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2024-06-28",
+    "latest_date": "2024-08-29",
+    "types": {
+     "TRIGGERED GWR": 1,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -91289,6 +94928,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-10-15"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2025-07-22",
+    "latest_date": "2025-08-25",
+    "types": {
+     "Distribution": 1,
+     "Additional": 1
+    }
+   }
   }
  },
  {
@@ -91601,6 +95251,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-05"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-09-22",
+    "latest_date": "2025-09-22",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -91713,6 +95373,16 @@
    "last_sanitary_survey": "2024-03-13"
   },
   "ecoli": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-08-28",
+    "latest_date": "2024-08-28",
+    "types": {
+     "Distribution": 1
+    }
+   }
+  },
+  "coliform": {
    "distribution": {
     "positives": 1,
     "first_date": "2024-08-28",
@@ -93154,6 +96824,18 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2026-03-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-08-30",
+    "latest_date": "2021-09-13",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -93254,6 +96936,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-10-03"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-04-22",
+    "latest_date": "2025-04-22",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -93446,6 +97138,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-11-21"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 13,
+    "first_date": "2023-09-22",
+    "latest_date": "2025-01-09",
+    "types": {
+     "Investigation": 9,
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-07-29",
+    "latest_date": "2024-07-29",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -93604,6 +97317,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-06-02"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2022-06-21",
+    "latest_date": "2022-06-21",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -94042,6 +97765,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-02-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2020-10-21",
+    "latest_date": "2020-10-21",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -95150,6 +98883,27 @@
      "prior_date": "2025-08-05"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2025-06-04",
+    "latest_date": "2025-09-18",
+    "types": {
+     "Distribution": 2,
+     "Investigation": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2025-06-10",
+    "latest_date": "2025-08-12",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -95210,6 +98964,27 @@
      "latest_date": "2026-05-27",
      "prior_value": 0.37,
      "prior_date": "2025-08-05"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2025-06-04",
+    "latest_date": "2026-06-26",
+    "types": {
+     "Distribution": 3,
+     "Check": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 5,
+    "first_date": "2025-06-10",
+    "latest_date": "2025-08-05",
+    "types": {
+     "Investigation": 3,
+     "TRIGGERED GWR": 2
     }
    }
   }
@@ -95430,6 +99205,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-07-09"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-09-22",
+    "latest_date": "2025-09-22",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -97634,6 +101419,26 @@
     "n_detections": 0,
     "first_sample_date": "2021-04-19"
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2023-03-20",
+    "latest_date": "2023-04-24",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-03-27",
+    "latest_date": "2023-03-27",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -97938,6 +101743,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-06-28"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2022-06-27",
+    "latest_date": "2022-07-02",
+    "types": {
+     "Repeat": 2,
+     "Check": 1,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-07-02",
+    "latest_date": "2022-07-02",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -98223,6 +102048,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-11-05"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-09-13",
+    "latest_date": "2021-09-20",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-09-20",
+    "latest_date": "2021-09-20",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -98826,6 +102671,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-04-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-05-01",
+    "latest_date": "2025-05-01",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -101041,6 +104896,16 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-05-21"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-06-07",
+    "latest_date": "2021-06-07",
+    "types": {
+     "Distribution": 1
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -101426,6 +105291,16 @@
    "last_sanitary_survey": "2023-07-28"
   },
   "ecoli": {
+   "well": {
+    "positives": 1,
+    "first_date": "2022-01-03",
+    "latest_date": "2022-01-03",
+    "types": {
+     "Raw Water / Well": 1
+    }
+   }
+  },
+  "coliform": {
    "well": {
     "positives": 1,
     "first_date": "2022-01-03",
@@ -102711,6 +106586,16 @@
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2026-06-25"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2022-10-04",
+    "latest_date": "2024-06-06",
+    "types": {
+     "Distribution": 2
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -103036,6 +106921,27 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2023-08-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-06-05",
+    "latest_date": "2024-07-30",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-07-30",
+    "latest_date": "2024-07-30",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -103180,6 +107086,16 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2025-05-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-08-26",
+    "latest_date": "2021-08-26",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -103286,6 +107202,16 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2023-05-08"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-09-27",
+    "latest_date": "2024-09-27",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -103668,6 +107594,21 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2026-06-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2023-05-02",
+    "latest_date": "2023-08-14",
+    "types": {
+     "Additional": 2,
+     "TRIGGERED GWR": 1,
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -104206,6 +108147,16 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-07"
   },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2020-07-30",
+    "latest_date": "2026-08-26",
+    "types": {
+     "Distribution": 2
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -104571,6 +108522,18 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2023-06-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2026-06-10",
+    "latest_date": "2026-06-16",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -104719,6 +108682,27 @@
      "latest_date": "2026-09-30",
      "prior_value": 3.42,
      "prior_date": "2025-09-29"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2024-08-28",
+    "latest_date": "2024-11-18",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2024-09-03",
+    "latest_date": "2024-09-03",
+    "types": {
+     "Check": 1,
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -105496,6 +109480,16 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2023-04-14"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-09-20",
+    "latest_date": "2023-09-20",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -105602,6 +109596,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-09-10"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-09-24",
+    "latest_date": "2024-09-24",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-10-04",
+    "latest_date": "2024-10-04",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -105839,6 +109851,16 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-05-08"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2020-09-23",
+    "latest_date": "2020-09-23",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -105921,6 +109943,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-09-11",
+    "latest_date": "2024-09-11",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -106653,6 +110685,16 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2026-06-30"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2020-02-17",
+    "latest_date": "2026-10-14",
+    "types": {
+     "Distribution": 6
+    }
+   }
   }
  },
  {
@@ -106913,6 +110955,17 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-03-15"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2024-04-18",
+    "latest_date": "2024-09-19",
+    "types": {
+     "Distribution": 3,
+     "Check": 1
+    }
+   }
   }
  },
  {
@@ -107152,6 +111205,19 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2025-11-13"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2026-07-14",
+    "latest_date": "2026-11-24",
+    "types": {
+     "Additional": 2,
+     "Distribution": 1,
+     "Check": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -107234,6 +111300,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2026-06-25",
+    "latest_date": "2026-09-08",
+    "types": {
+     "Investigation": 3,
+     "Check": 1,
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2026-06-30",
+    "latest_date": "2026-07-09",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -107476,6 +111563,16 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2024-05-08"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-08-24",
+    "latest_date": "2026-08-24",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -107536,6 +111633,16 @@
      "latest_date": "2026-06-19",
      "prior_value": null,
      "prior_date": "2025-06-24"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-09-08",
+    "latest_date": "2025-09-08",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -107669,6 +111776,16 @@
    "last_sanitary_survey": "2023-04-14"
   },
   "ecoli": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-06-23",
+    "latest_date": "2026-06-23",
+    "types": {
+     "Distribution": 1
+    }
+   }
+  },
+  "coliform": {
    "distribution": {
     "positives": 1,
     "first_date": "2026-06-23",
@@ -107820,6 +111937,19 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2023-04-14"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2023-09-29",
+    "latest_date": "2026-09-16",
+    "types": {
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -107915,6 +112045,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-06-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 8,
+    "first_date": "2025-06-24",
+    "latest_date": "2025-10-27",
+    "types": {
+     "Investigation": 5,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-06-30",
+    "latest_date": "2025-06-30",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -108015,6 +112166,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-08-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2021-08-02",
+    "latest_date": "2021-08-09",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-08-09",
+    "latest_date": "2021-08-09",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -108241,6 +112412,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-06-20"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 10,
+    "first_date": "2025-06-24",
+    "latest_date": "2026-11-09",
+    "types": {
+     "Investigation": 4,
+     "Check": 2,
+     "Distribution": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2025-06-30",
+    "latest_date": "2026-09-28",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -108301,6 +112493,27 @@
      "latest_date": "2026-09-10",
      "prior_value": null,
      "prior_date": "2025-03-18"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2023-10-17",
+    "latest_date": "2023-11-06",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-10-20",
+    "latest_date": "2023-10-20",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -108426,6 +112639,17 @@
      "latest_date": "2026-03-20",
      "prior_value": null,
      "prior_date": "2025-09-11"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2026-03-20",
+    "latest_date": "2026-04-13",
+    "types": {
+     "Additional": 3,
+     "Distribution": 1
     }
    }
   }
@@ -108748,6 +112972,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-07-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2025-09-17",
+    "latest_date": "2025-10-09",
+    "types": {
+     "New": 2
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2020-07-24",
+    "latest_date": "2022-09-09",
+    "types": {
+     "Investigation": 2,
+     "Raw Water / Well": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -109152,6 +113395,16 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-05-29"
   },
+  "coliform": {
+   "well": {
+    "positives": 2,
+    "first_date": "2022-10-18",
+    "latest_date": "2022-10-19",
+    "types": {
+     "Investigation": 2
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -109493,6 +113746,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-11-09"
+  },
+  "coliform": {
+   "well": {
+    "positives": 1,
+    "first_date": "2022-09-14",
+    "latest_date": "2022-09-14",
+    "types": {
+     "Investigation": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -109912,6 +114175,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-10-15"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2023-08-22",
+    "latest_date": "2026-08-05",
+    "types": {
+     "Distribution": 3
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-07-08",
+    "latest_date": "2025-07-08",
+    "types": {
+     "Raw Water / Well": 1
+    }
+   }
   },
   "service_lines": {
    "report_year": 2025,
@@ -110644,6 +114925,16 @@
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-02-07"
   },
+  "coliform": {
+   "well": {
+    "positives": 11,
+    "first_date": "2021-08-23",
+    "latest_date": "2026-08-18",
+    "types": {
+     "Raw Water / Well": 11
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -110795,6 +115086,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-07-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 12,
+    "first_date": "2021-10-07",
+    "latest_date": "2022-12-08",
+    "types": {
+     "Check": 4,
+     "Repeat": 4,
+     "Distribution": 2,
+     "Additional": 2
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2021-10-14",
+    "latest_date": "2022-12-08",
+    "types": {
+     "TRIGGERED GWR": 4,
+     "Investigation": 2
+    }
+   }
   }
  },
  {
@@ -111203,6 +115516,26 @@
     }
    }
   },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2024-06-20",
+    "latest_date": "2024-06-20",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 24,
+    "first_date": "2021-08-03",
+    "latest_date": "2026-10-15",
+    "types": {
+     "Investigation": 11,
+     "Raw Water / Well": 11,
+     "Check": 2
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -111292,6 +115625,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-04-24"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2020-10-06",
+    "latest_date": "2020-10-08",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2020-10-08",
+    "latest_date": "2020-10-08",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -112121,6 +116474,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-12-01"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2026-10-05",
+    "latest_date": "2026-10-27",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2026-10-07",
+    "latest_date": "2026-11-09",
+    "types": {
+     "TRIGGERED GWR": 1,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -112424,6 +116799,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-12-08"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2021-08-30",
+    "latest_date": "2021-09-07",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-09-07",
+    "latest_date": "2021-09-07",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -112837,6 +117231,16 @@
     }
    }
   },
+  "coliform": {
+   "well": {
+    "positives": 7,
+    "first_date": "2020-07-20",
+    "latest_date": "2026-10-19",
+    "types": {
+     "Raw Water / Well": 7
+    }
+   }
+  },
   "service_lines": {
    "report_year": 2025,
    "utility": {
@@ -113171,6 +117575,28 @@
      "TRIGGERED GWR": 1
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 34,
+    "first_date": "2020-09-14",
+    "latest_date": "2026-03-20",
+    "types": {
+     "Investigation": 28,
+     "Distribution": 4,
+     "Check": 2
+    }
+   },
+   "well": {
+    "positives": 8,
+    "first_date": "2025-07-22",
+    "latest_date": "2026-07-01",
+    "types": {
+     "Repeat": 5,
+     "Investigation": 2,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -113260,6 +117686,27 @@
      "latest_date": "2025-04-22",
      "prior_value": 0.822,
      "prior_date": "2024-04-04"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2020-08-25",
+    "latest_date": "2020-08-27",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2020-08-27",
+    "latest_date": "2020-09-29",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -113368,6 +117815,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-05-10"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2020-10-15",
+    "latest_date": "2026-05-26",
+    "types": {
+     "Distribution": 4,
+     "Repeat": 3,
+     "Check": 2
+    }
+   },
+   "well": {
+    "positives": 6,
+    "first_date": "2020-10-22",
+    "latest_date": "2022-09-27",
+    "types": {
+     "TRIGGERED GWR": 6
+    }
+   }
   }
  },
  {
@@ -113741,6 +118208,25 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-11-10"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2024-07-17",
+    "latest_date": "2026-12-07",
+    "types": {
+     "Distribution": 2,
+     "Check": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2024-07-23",
+    "latest_date": "2024-07-23",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -114198,6 +118684,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-05-16"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-12-18",
+    "latest_date": "2025-12-18",
+    "types": {
+     "Distribution": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-12-22",
+    "latest_date": "2025-12-22",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -114640,6 +119144,18 @@
    "cu_ale": "1",
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2022-08-02"
+  },
+  "coliform": {
+   "well": {
+    "positives": 31,
+    "first_date": "2020-07-23",
+    "latest_date": "2026-07-20",
+    "types": {
+     "Investigation": 13,
+     "Raw Water / Well": 13,
+     "Check": 5
+    }
+   }
   }
  },
  {
@@ -114924,6 +119440,16 @@
      "latest_date": "2025-04-09",
      "prior_value": null,
      "prior_date": "2024-04-08"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-08-02",
+    "latest_date": "2023-08-02",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -115212,6 +119738,16 @@
      "prior_date": "2025-04-30"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2025-04-30",
+    "latest_date": "2025-04-30",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -115287,6 +119823,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-05-02"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2026-04-28",
+    "latest_date": "2026-05-13",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2026-04-30",
+    "latest_date": "2026-05-13",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -115438,6 +119996,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-06-15"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-06-29",
+    "latest_date": "2022-07-05",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-07-05",
+    "latest_date": "2022-07-05",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -116112,6 +120690,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-05-28"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2020-06-22",
+    "latest_date": "2020-06-29",
+    "types": {
+     "Check": 1,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -117278,6 +121867,18 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2025-04-17"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2025-08-13",
+    "latest_date": "2025-08-27",
+    "types": {
+     "Distribution": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -117353,6 +121954,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2023-07-06"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2023-06-07",
+    "latest_date": "2024-10-08",
+    "types": {
+     "Distribution": 2,
+     "Additional": 2,
+     "Check": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-06-14",
+    "latest_date": "2023-06-14",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -117559,6 +122180,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-05-13"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2020-04-28",
+    "latest_date": "2020-05-18",
+    "types": {
+     "Investigation": 1,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-05-18",
+    "latest_date": "2020-05-18",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -117695,6 +122337,17 @@
      "latest_date": "2026-04-28",
      "prior_value": null,
      "prior_date": "2025-04-22"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2020-04-28",
+    "latest_date": "2021-05-11",
+    "types": {
+     "Distribution": 2,
+     "Additional": 1
     }
    }
   }
@@ -118990,6 +123643,19 @@
    "cu_ale": null,
    "significant_deficiencies": 2,
    "last_sanitary_survey": "2025-04-17"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 6,
+    "first_date": "2025-03-11",
+    "latest_date": "2025-09-12",
+    "types": {
+     "Distribution": 2,
+     "Investigation": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   }
   }
  },
  {
@@ -119449,6 +124115,26 @@
      "Check": 1
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2022-10-21",
+    "latest_date": "2022-10-27",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2022-10-27",
+    "latest_date": "2022-10-27",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -119619,6 +124305,26 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-07-17"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2020-06-30",
+    "latest_date": "2020-07-07",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2020-07-07",
+    "latest_date": "2020-07-07",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -120079,6 +124785,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-26"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2023-06-13",
+    "latest_date": "2023-06-28",
+    "types": {
+     "Investigation": 2,
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2023-06-22",
+    "latest_date": "2023-06-22",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -120133,6 +124860,17 @@
      "latest_date": "2024-09-25",
      "prior_value": null,
      "prior_date": "2023-11-20"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2025-10-08",
+    "latest_date": "2025-10-14",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1
     }
    }
   }
@@ -120264,6 +125002,16 @@
      "latest_date": "2025-07-30",
      "prior_value": null,
      "prior_date": "2024-07-24"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-07-22",
+    "latest_date": "2026-07-22",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -120751,6 +125499,26 @@
    "cu_ale": null,
    "significant_deficiencies": 1,
    "last_sanitary_survey": "2024-05-02"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2024-04-30",
+    "latest_date": "2024-05-23",
+    "types": {
+     "Distribution": 1,
+     "Repeat": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2024-05-23",
+    "latest_date": "2024-05-23",
+    "types": {
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -121130,6 +125898,16 @@
      "prior_date": "2023-03-28"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2023-03-28",
+    "latest_date": "2023-03-28",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -121228,6 +126006,27 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-11-11"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2023-11-01",
+    "latest_date": "2024-11-20",
+    "types": {
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1,
+     "Additional": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2023-11-08",
+    "latest_date": "2023-11-08",
+    "types": {
+     "TRIGGERED GWR": 2
+    }
+   }
   }
  },
  {
@@ -121297,6 +126096,24 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-04-23"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 2,
+    "first_date": "2026-09-10",
+    "latest_date": "2026-09-15",
+    "types": {
+     "Investigation": 2
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2026-09-10",
+    "latest_date": "2026-09-10",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -121428,6 +126245,28 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-10-22"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2021-09-29",
+    "latest_date": "2026-12-10",
+    "types": {
+     "Investigation": 3,
+     "Distribution": 2,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 4,
+    "first_date": "2026-11-04",
+    "latest_date": "2026-12-10",
+    "types": {
+     "Investigation": 3,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -121689,6 +126528,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2021-09-03"
+  },
+  "coliform": {
+   "well": {
+    "positives": 3,
+    "first_date": "2021-08-10",
+    "latest_date": "2021-08-17",
+    "types": {
+     "Investigation": 3
+    }
+   }
   }
  },
  {
@@ -121961,6 +126810,26 @@
      "latest_date": "2025-07-15",
      "prior_value": 2.26,
      "prior_date": "2024-03-05"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2025-07-15",
+    "latest_date": "2025-07-22",
+    "types": {
+     "Check": 1,
+     "Distribution": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2025-07-22",
+    "latest_date": "2025-07-22",
+    "types": {
+     "TRIGGERED GWR": 1
     }
    }
   }
@@ -122863,6 +127732,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2022-03-17"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2026-03-10",
+    "latest_date": "2026-03-10",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -123294,6 +128173,29 @@
      "prior_date": "2024-01-18"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 9,
+    "first_date": "2021-10-07",
+    "latest_date": "2026-12-01",
+    "types": {
+     "Distribution": 3,
+     "Check": 2,
+     "Additional": 2,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 3,
+    "first_date": "2021-10-13",
+    "latest_date": "2023-11-30",
+    "types": {
+     "TRIGGERED GWR": 2,
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -123445,6 +128347,16 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2024-06-27"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2021-08-23",
+    "latest_date": "2021-08-23",
+    "types": {
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -123958,6 +128870,29 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2026-06-11"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 7,
+    "first_date": "2021-06-15",
+    "latest_date": "2026-04-08",
+    "types": {
+     "Distribution": 2,
+     "Additional": 2,
+     "Check": 1,
+     "Investigation": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2021-06-22",
+    "latest_date": "2021-07-28",
+    "types": {
+     "Investigation": 1,
+     "TRIGGERED GWR": 1
+    }
+   }
   }
  },
  {
@@ -124093,6 +129028,16 @@
      "latest_date": "2026-05-13",
      "prior_value": 2.074,
      "prior_date": "2025-05-22"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 1,
+    "first_date": "2020-09-02",
+    "latest_date": "2020-09-02",
+    "types": {
+     "Distribution": 1
     }
    }
   }
@@ -124743,6 +129688,17 @@
    "cu_ale": null,
    "significant_deficiencies": 0,
    "last_sanitary_survey": "2025-10-16"
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 3,
+    "first_date": "2026-05-13",
+    "latest_date": "2026-07-16",
+    "types": {
+     "Additional": 2,
+     "Distribution": 1
+    }
+   }
   }
  },
  {
@@ -124985,6 +129941,25 @@
      "prior_date": "2025-05-01"
     }
    }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 4,
+    "first_date": "2021-07-01",
+    "latest_date": "2021-09-09",
+    "types": {
+     "Distribution": 2,
+     "Repeat": 2
+    }
+   },
+   "well": {
+    "positives": 1,
+    "first_date": "2021-09-29",
+    "latest_date": "2021-09-29",
+    "types": {
+     "Investigation": 1
+    }
+   }
   }
  },
  {
@@ -125045,6 +130020,26 @@
      "latest_date": "2026-05-05",
      "prior_value": 0.505,
      "prior_date": "2025-05-01"
+    }
+   }
+  },
+  "coliform": {
+   "distribution": {
+    "positives": 5,
+    "first_date": "2021-05-26",
+    "latest_date": "2024-05-15",
+    "types": {
+     "Distribution": 3,
+     "Check": 1,
+     "Repeat": 1
+    }
+   },
+   "well": {
+    "positives": 2,
+    "first_date": "2022-06-09",
+    "latest_date": "2022-06-30",
+    "types": {
+     "Investigation": 2
     }
    }
   }

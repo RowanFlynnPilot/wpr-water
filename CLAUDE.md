@@ -33,7 +33,7 @@ Weekly cron (Sunday 7am UTC — sampling is quarterly, weekly is generous):
 ```
 python -m scrapers.dws_pfas_results
 python -m scrapers.dws_chem_results
-python -m scrapers.dws_ecoli_positives
+python -m scrapers.dws_bacteria_positives
 python -m scrapers.dnr_fish_advisories
 python -m scrapers.sdwis_water_systems
 python -m scrapers.sdwis_violations
@@ -51,7 +51,7 @@ python -m transforms.build_water
 | DNR DWS portal API | Raw PFAS sample results, all analytes, ng/L | Nightly | POST, no auth |
 | DNR DWS portal API | Nitrate/arsenic/lead/copper results (same endpoint, codes 1040/1005/1030/1022, since 2020) | Nightly | POST, no auth |
 | DNR DWS portal API | Radionuclides (radium 226+228 `4010`, gross alpha excl. radon & uranium `4000`, uranium `4006`), in the chem pull. Some rows are untreated well water (`SampleSourceCode` "Well") — always label them | Nightly | POST, no auth |
-| DNR DWS portal API | E. coli positives only (`3013`, `DetectsOnly=true`, since 2020). Keep well and distribution-system positives apart and show DNR's sample type: "New"/"Investigation" are not routine monitoring | Nightly | POST, no auth |
+| DNR DWS portal API | Bacteria positives only (E. coli `3013`, total coliform `3100`; `DetectsOnly=true`, since 2020). Total coliform is an indicator, not a health threat in itself — never pool it with E. coli. Keep well and distribution-system positives apart and show DNR's sample type: "New"/"Investigation" are not routine monitoring | Nightly | POST, no auth |
 | EPA SDWIS (Envirofacts) | System inventory + violations + ENFORCEMENT_ACTION | Quarterly | GET JSON |
 | EPA ECHO SDWA REST | Serious Violator flag, SNC quarters, 12-qtr history, last enforcement dates | Quarterly | GET JSON (get_systems→get_qid per county; p_pwsid ignored) |
 | DNR EM_PFAS ArcGIS (layers 801/803) | PFOS fish consumption advisory designations | ~Annual revisions | GET, envelope query |

@@ -71,6 +71,9 @@ CHEM_REFERENCES = {
     "uranium": {"value": 30, "units": "UG/L", "label": "Federal MCL, uranium"},
 }
 
+# DWS bacteria pull: portal contaminant code -> per-system block name
+BACTERIA_KEYS = {"3013": "ecoli", "3100": "coliform"}
+
 # Regulatory reference values (ng/L). Displayed as labeled reference lines,
 # never as violation determinations. Verified 2026-07-04.
 THRESHOLDS = {
@@ -298,8 +301,9 @@ CHEM_ROUND_GAP_DAYS = {
 }
 
 
-def summarize_ecoli(rows: list[dict]) -> dict:
-    """E. coli-positive samples since 2020, split by where the sample was taken.
+def summarize_positives(rows: list[dict]) -> dict:
+    """Bacteria-positive samples since 2020 for one organism, split by where the
+    sample was taken.
 
     A well sample is untreated source water; a distribution-system sample is
     water on its way to taps. The two are never merged. A positive sample is
@@ -489,13 +493,14 @@ def main() -> None:
     raw_private_wells = json.loads((RAW / "uwsp_private_wells.json").read_text())
     raw_brrts = json.loads((RAW / "dnr_brrts_sites.json").read_text())
     raw_pfas_sites = json.loads((RAW / "dnr_pfas_sites.json").read_text())
-    raw_ecoli = json.loads((RAW / "dws_ecoli_positives.json").read_text())
-    unknown_sources = {r["SampleSourceCode"] for r in raw_ecoli} - {"Distribution System", "Well"}
+    raw_bacteria = json.loads((RAW / "dws_bacteria_positives.json").read_text())
+    unknown_sources = {r["SampleSourceCode"] for r in raw_bacteria} - {"Distribution System", "Well"}
     if unknown_sources:
-        raise RuntimeError(f"E. coli rows with an unhandled sample source: {unknown_sources}")
-    ecoli_by_pwsid: dict[str, list[dict]] = defaultdict(list)
-    for r in raw_ecoli:
-        ecoli_by_pwsid[epa_pwsid(r["PwsId"])].append(r)
+        raise RuntimeError(f"bacteria rows with an unhandled sample source: {unknown_sources}")
+    # (pwsid, "ecoli" | "coliform") -> rows. The two organisms are never pooled.
+    bacteria_by_system: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for r in raw_bacteria:
+        bacteria_by_system[(epa_pwsid(r["PwsId"]), BACTERIA_KEYS[r["ContamCode"]])].append(r)
     psc = json.loads((RAW / "psc_lead_service_lines.json").read_text())
     psc_by_id = {u["psc_id"]: u for u in psc["utilities"]}
     # Hand-reviewed PWSID -> PSC utility id. A mapped utility missing from the
@@ -589,8 +594,9 @@ def main() -> None:
         enf = summarize_enforcement(enforcement_by_pwsid.get(pid, []))
         if enf:
             record["violations"]["enforcement"] = enf
-        if pid in ecoli_by_pwsid:
-            record["ecoli"] = summarize_ecoli(ecoli_by_pwsid[pid])
+        for organism in BACTERIA_KEYS.values():
+            if (pid, organism) in bacteria_by_system:
+                record[organism] = summarize_positives(bacteria_by_system[(pid, organism)])
         if pid in psc_map:
             u = psc_by_id[psc_map[pid]["psc_id"]]
             # Utility-owned and customer-owned sides are counted separately by
