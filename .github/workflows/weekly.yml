@@ -116,6 +116,7 @@ jobs:
       - run: python -m scrapers.sdwis_enforcement
       - run: python -m scrapers.epa_service_areas
       - run: python -m scrapers.epa_pfas_tools
+      - run: python -m scrapers.dnr_surface_water_pfas
       - run: python -m transforms.build_water
       - name: Commit refreshed data
         run: |

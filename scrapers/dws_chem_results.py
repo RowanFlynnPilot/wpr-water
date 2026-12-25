@@ -30,6 +30,13 @@ CHEM_ANALYTES = {
     "4010": "radium",       # RADIUM, (226 + 228), pCi/L
     "4000": "gross_alpha",  # GROSS ALPHA, EXCL. R & U, pCi/L
     "4006": "uranium",      # COMBINED URANIUM, ug/L
+    # Disinfection byproducts, codes from the portal's Contam select and
+    # checked against Marathon County rows 2026-12-25. All distribution-system
+    # samples, ug/L. Manganese (1032) is deliberately not pulled: DNR's rows
+    # for one system read hundreds of "MG/L", an apparent units error we
+    # cannot correct and should not publish.
+    "2950": "tthm",         # TTHM, ug/L
+    "2456": "haa5",         # HAA5, ug/L
 }
 
 # Recent-history window: enough for a trend, bounded for volume.

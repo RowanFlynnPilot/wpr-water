@@ -402,6 +402,54 @@
      "date": "2026-05-11",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 10.8,
+     "units": "UG/L",
+     "date": "2026-07-20",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-20",
+     "end": "2026-07-20"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-31",
+    "historic_max": {
+     "value": 16.36,
+     "units": "UG/L",
+     "date": "2022-08-24",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 4.46,
+     "units": "UG/L",
+     "date": "2026-07-20",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-20",
+     "end": "2026-07-20"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-31",
+    "historic_max": {
+     "value": 4.46,
+     "units": "UG/L",
+     "date": "2026-07-20",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -1340,6 +1388,54 @@
      "units": "UG/L",
      "date": "2026-09-29",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 0.59,
+     "units": "UG/L",
+     "date": "2026-09-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-29",
+     "end": "2026-09-29"
+    },
+    "n_results": 7,
+    "n_detections": 5,
+    "first_sample_date": "2020-09-30",
+    "historic_max": {
+     "value": 3.35,
+     "units": "UG/L",
+     "date": "2023-09-28",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.6,
+     "units": "UG/L",
+     "date": "2026-09-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-29",
+     "end": "2026-09-29"
+    },
+    "n_results": 7,
+    "n_detections": 6,
+    "first_sample_date": "2020-09-30",
+    "historic_max": {
+     "value": 2.18,
+     "units": "UG/L",
+     "date": "2023-09-28",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -13682,6 +13778,54 @@
      "date": "2020-03-18",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 6.1,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-20",
+    "historic_max": {
+     "value": 11.4,
+     "units": "UG/L",
+     "date": "2024-07-16",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.9,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-20",
+    "historic_max": {
+     "value": 3.76,
+     "units": "UG/L",
+     "date": "2024-07-16",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -15062,6 +15206,54 @@
      "date": "2020-04-22",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 8.13,
+     "units": "UG/L",
+     "date": "2026-07-01",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-01",
+     "end": "2026-07-01"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2020-07-16",
+    "historic_max": {
+     "value": 8.13,
+     "units": "UG/L",
+     "date": "2026-07-01",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": null,
+     "units": "UG/L",
+     "date": "2026-07-01",
+     "qualifier": "Non-detect",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 0,
+     "start": "2026-07-01",
+     "end": "2026-07-01"
+    },
+    "n_results": 3,
+    "n_detections": 1,
+    "first_sample_date": "2020-07-16",
+    "historic_max": {
+     "value": 0.44,
+     "units": "UG/L",
+     "date": "2023-09-05",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -15664,6 +15856,54 @@
      "units": "UG/L",
      "date": "2021-09-21",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 6.43,
+     "units": "UG/L",
+     "date": "2025-07-28",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-07-28",
+     "end": "2025-07-28"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-07-27",
+    "historic_max": {
+     "value": 6.43,
+     "units": "UG/L",
+     "date": "2025-07-28",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 5.36,
+     "units": "UG/L",
+     "date": "2025-07-28",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-07-28",
+     "end": "2025-07-28"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-07-27",
+    "historic_max": {
+     "value": 5.36,
+     "units": "UG/L",
+     "date": "2025-07-28",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -24892,6 +25132,54 @@
      "date": "2026-01-29",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 23.21,
+     "units": "UG/L",
+     "date": "2026-08-27",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-27",
+     "end": "2026-08-27"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-20",
+    "historic_max": {
+     "value": 26.2,
+     "units": "UG/L",
+     "date": "2023-07-18",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 31.0,
+     "units": "UG/L",
+     "date": "2026-08-27",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-27",
+     "end": "2026-08-27"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-20",
+    "historic_max": {
+     "value": 31.0,
+     "units": "UG/L",
+     "date": "2026-08-27",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -25392,6 +25680,54 @@
      "date": "2026-03-09",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 8.71,
+     "units": "UG/L",
+     "date": "2026-08-25",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-25",
+     "end": "2026-08-25"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 28.7,
+     "units": "UG/L",
+     "date": "2023-08-17",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 3.09,
+     "units": "UG/L",
+     "date": "2026-08-25",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-25",
+     "end": "2026-08-25"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 7.58,
+     "units": "UG/L",
+     "date": "2022-08-23",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -25836,6 +26172,54 @@
      "date": "2020-09-01",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 38.2,
+     "units": "UG/L",
+     "date": "2026-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-12",
+     "end": "2026-08-12"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-01",
+    "historic_max": {
+     "value": 61.23,
+     "units": "UG/L",
+     "date": "2024-09-03",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 39.0,
+     "units": "UG/L",
+     "date": "2026-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-12",
+     "end": "2026-08-12"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-01",
+    "historic_max": {
+     "value": 39.0,
+     "units": "UG/L",
+     "date": "2026-08-12",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -26237,6 +26621,54 @@
      "units": "UG/L",
      "date": "2020-04-07",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": null,
+     "units": "UG/L",
+     "date": "2026-08-26",
+     "qualifier": "Non-detect",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 0,
+     "start": "2026-08-26",
+     "end": "2026-08-26"
+    },
+    "n_results": 7,
+    "n_detections": 6,
+    "first_sample_date": "2020-07-15",
+    "historic_max": {
+     "value": 19.5,
+     "units": "UG/L",
+     "date": "2024-07-23",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 0.41,
+     "units": "UG/L",
+     "date": "2026-08-26",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-26",
+     "end": "2026-08-26"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-15",
+    "historic_max": {
+     "value": 3.7,
+     "units": "UG/L",
+     "date": "2022-08-17",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -26675,6 +27107,54 @@
      "date": "2023-02-15",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 46.34,
+     "units": "UG/L",
+     "date": "2026-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-12",
+     "end": "2026-08-12"
+    },
+    "n_results": 11,
+    "n_detections": 11,
+    "first_sample_date": "2020-09-08",
+    "historic_max": {
+     "value": 73.74,
+     "units": "UG/L",
+     "date": "2025-08-06",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 53.0,
+     "units": "UG/L",
+     "date": "2026-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-12",
+     "end": "2026-08-12"
+    },
+    "n_results": 11,
+    "n_detections": 11,
+    "first_sample_date": "2020-09-08",
+    "historic_max": {
+     "value": 55.52,
+     "units": "UG/L",
+     "date": "2023-08-14",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -27099,6 +27579,54 @@
      "units": "UG/L",
      "date": "2026-02-03",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 3.07,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 39.1,
+     "units": "UG/L",
+     "date": "2023-08-22",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 0.32,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 7.48,
+     "units": "UG/L",
+     "date": "2023-08-22",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -27630,6 +28158,54 @@
      "date": "2024-11-05",
      "sample_source": "Well"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 17.7,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 9,
+    "n_detections": 8,
+    "first_sample_date": "2020-08-12",
+    "historic_max": {
+     "value": 56.8,
+     "units": "UG/L",
+     "date": "2023-07-12",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 3.59,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-12",
+    "historic_max": {
+     "value": 20.51,
+     "units": "UG/L",
+     "date": "2025-07-08",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -28150,6 +28726,54 @@
      "date": "2026-09-22",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 7.46,
+     "units": "UG/L",
+     "date": "2026-08-27",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-27",
+     "end": "2026-08-27"
+    },
+    "n_results": 14,
+    "n_detections": 12,
+    "first_sample_date": "2020-08-24",
+    "historic_max": {
+     "value": 10.1,
+     "units": "UG/L",
+     "date": "2022-08-17",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.6,
+     "units": "UG/L",
+     "date": "2026-08-27",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-27",
+     "end": "2026-08-27"
+    },
+    "n_results": 14,
+    "n_detections": 10,
+    "first_sample_date": "2020-08-24",
+    "historic_max": {
+     "value": 6.82,
+     "units": "UG/L",
+     "date": "2022-08-17",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -28581,6 +29205,54 @@
      "date": "2020-09-14",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 5.05,
+     "units": "UG/L",
+     "date": "2026-09-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-22",
+     "end": "2026-09-22"
+    },
+    "n_results": 6,
+    "n_detections": 6,
+    "first_sample_date": "2020-09-14",
+    "historic_max": {
+     "value": 84.7,
+     "units": "UG/L",
+     "date": "2020-09-14",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.74,
+     "units": "UG/L",
+     "date": "2026-09-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-22",
+     "end": "2026-09-22"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-14",
+    "historic_max": {
+     "value": 42.67,
+     "units": "UG/L",
+     "date": "2022-09-12",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -28963,6 +29635,54 @@
      "units": "UG/L",
      "date": "2023-07-25",
      "sample_source": "Well"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 18.8,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-29",
+    "historic_max": {
+     "value": 18.8,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.37,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-29",
+    "historic_max": {
+     "value": 4.59,
+     "units": "UG/L",
+     "date": "2020-07-29",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -29457,6 +30177,54 @@
      "date": "2026-06-09",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 57.5,
+     "units": "UG/L",
+     "date": "2026-10-13",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-10-13",
+     "end": "2026-10-13"
+    },
+    "n_results": 55,
+    "n_detections": 55,
+    "first_sample_date": "2020-01-14",
+    "historic_max": {
+     "value": 81.2,
+     "units": "UG/L",
+     "date": "2024-10-15",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 6.6,
+     "units": "UG/L",
+     "date": "2026-10-13",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-10-13",
+     "end": "2026-10-13"
+    },
+    "n_results": 55,
+    "n_detections": 55,
+    "first_sample_date": "2020-01-14",
+    "historic_max": {
+     "value": 17.24,
+     "units": "UG/L",
+     "date": "2023-07-17",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -29919,6 +30687,54 @@
      "units": "UG/L",
      "date": "2020-06-23",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 14.8,
+     "units": "UG/L",
+     "date": "2026-09-23",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-23",
+     "end": "2026-09-23"
+    },
+    "n_results": 6,
+    "n_detections": 6,
+    "first_sample_date": "2020-09-01",
+    "historic_max": {
+     "value": 26.8,
+     "units": "UG/L",
+     "date": "2020-09-01",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 3.17,
+     "units": "UG/L",
+     "date": "2026-09-23",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-23",
+     "end": "2026-09-23"
+    },
+    "n_results": 6,
+    "n_detections": 6,
+    "first_sample_date": "2020-09-01",
+    "historic_max": {
+     "value": 6.96,
+     "units": "UG/L",
+     "date": "2020-09-01",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -30395,6 +31211,54 @@
      "date": "2020-06-30",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 20.15,
+     "units": "UG/L",
+     "date": "2026-10-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-10-14",
+     "end": "2026-10-14"
+    },
+    "n_results": 9,
+    "n_detections": 9,
+    "first_sample_date": "2020-08-05",
+    "historic_max": {
+     "value": 30.5,
+     "units": "UG/L",
+     "date": "2024-07-28",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 33.07,
+     "units": "UG/L",
+     "date": "2026-10-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-10-14",
+     "end": "2026-10-14"
+    },
+    "n_results": 9,
+    "n_detections": 9,
+    "first_sample_date": "2020-08-05",
+    "historic_max": {
+     "value": 63.77,
+     "units": "UG/L",
+     "date": "2025-07-23",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -30813,6 +31677,54 @@
      "date": "2026-06-08",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 23.96,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-08",
+    "historic_max": {
+     "value": 39.2,
+     "units": "UG/L",
+     "date": "2022-09-06",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 6.96,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-08",
+    "historic_max": {
+     "value": 10.4,
+     "units": "UG/L",
+     "date": "2021-07-20",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "coliform": {
@@ -31206,6 +32118,54 @@
      "units": "UG/L",
      "date": "2020-07-21",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 11.6,
+     "units": "UG/L",
+     "date": "2026-08-03",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-03",
+     "end": "2026-08-03"
+    },
+    "n_results": 6,
+    "n_detections": 6,
+    "first_sample_date": "2020-09-21",
+    "historic_max": {
+     "value": 13.4,
+     "units": "UG/L",
+     "date": "2023-09-11",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 0.61,
+     "units": "UG/L",
+     "date": "2026-08-03",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-03",
+     "end": "2026-08-03"
+    },
+    "n_results": 6,
+    "n_detections": 3,
+    "first_sample_date": "2020-09-21",
+    "historic_max": {
+     "value": 4.41,
+     "units": "UG/L",
+     "date": "2022-09-20",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -31657,6 +32617,54 @@
      "units": "UG/L",
      "date": "2026-06-02",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 8.39,
+     "units": "UG/L",
+     "date": "2026-07-30",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-30",
+     "end": "2026-07-30"
+    },
+    "n_results": 5,
+    "n_detections": 5,
+    "first_sample_date": "2022-08-09",
+    "historic_max": {
+     "value": 8.39,
+     "units": "UG/L",
+     "date": "2026-07-30",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.66,
+     "units": "UG/L",
+     "date": "2026-07-30",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-30",
+     "end": "2026-07-30"
+    },
+    "n_results": 5,
+    "n_detections": 5,
+    "first_sample_date": "2022-08-09",
+    "historic_max": {
+     "value": 3.28,
+     "units": "UG/L",
+     "date": "2025-09-09",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -32389,6 +33397,54 @@
      "date": "2022-06-12",
      "sample_source": "Distribution System"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 6.33,
+     "units": "UG/L",
+     "date": "2026-08-05",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-05",
+     "end": "2026-08-05"
+    },
+    "n_results": 7,
+    "n_detections": 6,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 6.33,
+     "units": "UG/L",
+     "date": "2026-08-05",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.9,
+     "units": "UG/L",
+     "date": "2026-08-05",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-05",
+     "end": "2026-08-05"
+    },
+    "n_results": 7,
+    "n_detections": 6,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 2.34,
+     "units": "UG/L",
+     "date": "2025-08-08",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -33042,6 +34098,54 @@
      "units": "UG/L",
      "date": "2022-01-11",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 18.42,
+     "units": "UG/L",
+     "date": "2026-08-10",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-10",
+     "end": "2026-08-10"
+    },
+    "n_results": 7,
+    "n_detections": 5,
+    "first_sample_date": "2020-09-15",
+    "historic_max": {
+     "value": 24.75,
+     "units": "UG/L",
+     "date": "2023-08-02",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 0.39,
+     "units": "UG/L",
+     "date": "2026-08-10",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-10",
+     "end": "2026-08-10"
+    },
+    "n_results": 7,
+    "n_detections": 4,
+    "first_sample_date": "2020-09-15",
+    "historic_max": {
+     "value": 4.96,
+     "units": "UG/L",
+     "date": "2021-08-03",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -40242,6 +41346,54 @@
      "date": "2025-09-18",
      "sample_source": "Distribution System"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 2.13,
+     "units": "UG/L",
+     "date": "2026-08-31",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-31",
+     "end": "2026-08-31"
+    },
+    "n_results": 4,
+    "n_detections": 4,
+    "first_sample_date": "2023-08-17",
+    "historic_max": {
+     "value": 4.26,
+     "units": "UG/L",
+     "date": "2023-08-17",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.2,
+     "units": "UG/L",
+     "date": "2026-08-31",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-31",
+     "end": "2026-08-31"
+    },
+    "n_results": 4,
+    "n_detections": 4,
+    "first_sample_date": "2023-08-17",
+    "historic_max": {
+     "value": 2.2,
+     "units": "UG/L",
+     "date": "2025-08-18",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -41838,6 +42990,54 @@
      "value": 1500.0,
      "units": "UG/L",
      "date": "2026-11-23",
+     "sample_source": "Distribution System"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 16.7,
+     "units": "UG/L",
+     "date": "2026-07-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-29",
+     "end": "2026-07-29"
+    },
+    "n_results": 5,
+    "n_detections": 5,
+    "first_sample_date": "2020-07-29",
+    "historic_max": {
+     "value": 16.7,
+     "units": "UG/L",
+     "date": "2026-07-29",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 0.4,
+     "units": "UG/L",
+     "date": "2026-07-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-29",
+     "end": "2026-07-29"
+    },
+    "n_results": 5,
+    "n_detections": 5,
+    "first_sample_date": "2020-07-29",
+    "historic_max": {
+     "value": 2.88,
+     "units": "UG/L",
+     "date": "2021-07-22",
      "sample_source": "Distribution System"
     }
    }
@@ -54171,6 +55371,54 @@
      "date": "2026-05-19",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 21.6,
+     "units": "UG/L",
+     "date": "2026-08-06",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-06",
+     "end": "2026-08-06"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-11",
+    "historic_max": {
+     "value": 47.2,
+     "units": "UG/L",
+     "date": "2020-08-11",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 19.5,
+     "units": "UG/L",
+     "date": "2026-08-06",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-06",
+     "end": "2026-08-06"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-11",
+    "historic_max": {
+     "value": 70.0,
+     "units": "UG/L",
+     "date": "2020-08-11",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -54618,6 +55866,54 @@
      "units": "UG/L",
      "date": "2026-09-22",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 0.27,
+     "units": "UG/L",
+     "date": "2026-09-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-14",
+     "end": "2026-09-14"
+    },
+    "n_results": 7,
+    "n_detections": 6,
+    "first_sample_date": "2020-08-03",
+    "historic_max": {
+     "value": 3.0,
+     "units": "UG/L",
+     "date": "2021-09-13",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": null,
+     "units": "UG/L",
+     "date": "2026-09-14",
+     "qualifier": "Non-detect",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 0,
+     "start": "2026-09-14",
+     "end": "2026-09-14"
+    },
+    "n_results": 7,
+    "n_detections": 5,
+    "first_sample_date": "2020-08-03",
+    "historic_max": {
+     "value": 1.88,
+     "units": "UG/L",
+     "date": "2021-09-13",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -56050,6 +57346,54 @@
      "date": "2021-06-16",
      "sample_source": "Distribution System"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 2.83,
+     "units": "UG/L",
+     "date": "2021-09-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2021-09-22",
+     "end": "2021-09-22"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2020-08-19",
+    "historic_max": {
+     "value": 51.3,
+     "units": "UG/L",
+     "date": "2020-08-19",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 4.3,
+     "units": "UG/L",
+     "date": "2021-09-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2021-09-22",
+     "end": "2021-09-22"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2020-08-19",
+    "historic_max": {
+     "value": 22.6,
+     "units": "UG/L",
+     "date": "2020-08-19",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -56534,6 +57878,54 @@
     "n_results": 1,
     "n_detections": 0,
     "first_sample_date": "2021-03-08"
+   },
+   "tthm": {
+    "latest": {
+     "value": 2.97,
+     "units": "UG/L",
+     "date": "2026-09-08",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-08",
+     "end": "2026-09-08"
+    },
+    "n_results": 10,
+    "n_detections": 10,
+    "first_sample_date": "2020-03-23",
+    "historic_max": {
+     "value": 12.8,
+     "units": "UG/L",
+     "date": "2025-09-24",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.34,
+     "units": "UG/L",
+     "date": "2026-09-08",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-08",
+     "end": "2026-09-08"
+    },
+    "n_results": 6,
+    "n_detections": 5,
+    "first_sample_date": "2020-09-25",
+    "historic_max": {
+     "value": 5.6,
+     "units": "UG/L",
+     "date": "2025-09-24",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -77134,6 +78526,54 @@
      "date": "2026-07-07",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 25.4,
+     "units": "UG/L",
+     "date": "2026-08-04",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-04",
+     "end": "2026-08-04"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-11",
+    "historic_max": {
+     "value": 44.6,
+     "units": "UG/L",
+     "date": "2025-08-04",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 5.3,
+     "units": "UG/L",
+     "date": "2026-08-04",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-04",
+     "end": "2026-08-04"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-11",
+    "historic_max": {
+     "value": 8.3,
+     "units": "UG/L",
+     "date": "2023-08-08",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -77515,6 +78955,54 @@
      "date": "2026-08-04",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 9.96,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-11",
+    "historic_max": {
+     "value": 14.74,
+     "units": "UG/L",
+     "date": "2023-08-15",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 3.99,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-08-11",
+    "historic_max": {
+     "value": 5.04,
+     "units": "UG/L",
+     "date": "2023-08-15",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -77879,6 +79367,54 @@
      "units": "UG/L",
      "date": "2020-07-08",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 10.0,
+     "units": "UG/L",
+     "date": "2026-08-04",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-04",
+     "end": "2026-08-04"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-05",
+    "historic_max": {
+     "value": 11.6,
+     "units": "UG/L",
+     "date": "2022-08-09",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.13,
+     "units": "UG/L",
+     "date": "2026-08-04",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-04",
+     "end": "2026-08-04"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-05",
+    "historic_max": {
+     "value": 3.14,
+     "units": "UG/L",
+     "date": "2022-08-09",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -78317,6 +79853,54 @@
      "date": "2026-09-29",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 6.97,
+     "units": "UG/L",
+     "date": "2026-09-08",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-08",
+     "end": "2026-09-08"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 9.8,
+     "units": "UG/L",
+     "date": "2024-07-02",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.15,
+     "units": "UG/L",
+     "date": "2026-09-08",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-09-08",
+     "end": "2026-09-08"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 9.74,
+     "units": "UG/L",
+     "date": "2024-07-02",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -78712,6 +80296,54 @@
      "value": 1760.429,
      "units": "UG/L",
      "date": "2025-09-01",
+     "sample_source": "Distribution System"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 16.6,
+     "units": "UG/L",
+     "date": "2026-08-13",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-13",
+     "end": "2026-08-13"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2025-11-19",
+    "historic_max": {
+     "value": 16.6,
+     "units": "UG/L",
+     "date": "2026-08-13",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.12,
+     "units": "UG/L",
+     "date": "2026-08-13",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-13",
+     "end": "2026-08-13"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2025-11-19",
+    "historic_max": {
+     "value": 2.12,
+     "units": "UG/L",
+     "date": "2026-08-13",
      "sample_source": "Distribution System"
     }
    }
@@ -79328,6 +80960,54 @@
      "units": "UG/L",
      "date": "2026-04-14",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 34.69,
+     "units": "UG/L",
+     "date": "2025-08-05",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-05",
+     "end": "2025-08-05"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2022-08-16",
+    "historic_max": {
+     "value": 34.69,
+     "units": "UG/L",
+     "date": "2025-08-05",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 9.77,
+     "units": "UG/L",
+     "date": "2025-08-05",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-05",
+     "end": "2025-08-05"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2022-08-16",
+    "historic_max": {
+     "value": 11.45,
+     "units": "UG/L",
+     "date": "2022-09-06",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -90457,6 +92137,54 @@
      "date": "2026-04-07",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 9.54,
+     "units": "UG/L",
+     "date": "2026-07-09",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-09",
+     "end": "2026-07-09"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 13.68,
+     "units": "UG/L",
+     "date": "2025-09-08",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.21,
+     "units": "UG/L",
+     "date": "2026-07-09",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-09",
+     "end": "2026-07-09"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 3.37,
+     "units": "UG/L",
+     "date": "2025-09-08",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -90842,6 +92570,54 @@
      "date": "2026-08-26",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 3.13,
+     "units": "UG/L",
+     "date": "2026-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-12",
+     "end": "2026-08-12"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-24",
+    "historic_max": {
+     "value": 9.14,
+     "units": "UG/L",
+     "date": "2024-08-20",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 0.24,
+     "units": "UG/L",
+     "date": "2026-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-12",
+     "end": "2026-08-12"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-24",
+    "historic_max": {
+     "value": 0.94,
+     "units": "UG/L",
+     "date": "2022-09-13",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -91222,6 +92998,54 @@
      "date": "2026-06-16",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 9.2,
+     "units": "UG/L",
+     "date": "2026-07-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-22",
+     "end": "2026-07-22"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 15.53,
+     "units": "UG/L",
+     "date": "2024-08-06",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 5.34,
+     "units": "UG/L",
+     "date": "2026-07-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-22",
+     "end": "2026-07-22"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 5.34,
+     "units": "UG/L",
+     "date": "2026-07-22",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -91601,6 +93425,54 @@
      "units": "UG/L",
      "date": "2026-05-19",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 28.97,
+     "units": "UG/L",
+     "date": "2026-07-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-22",
+     "end": "2026-07-22"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-28",
+    "historic_max": {
+     "value": 45.35,
+     "units": "UG/L",
+     "date": "2024-07-31",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 19.58,
+     "units": "UG/L",
+     "date": "2026-07-22",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-22",
+     "end": "2026-07-22"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-28",
+    "historic_max": {
+     "value": 22.64,
+     "units": "UG/L",
+     "date": "2023-08-09",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -91986,6 +93858,54 @@
      "units": "UG/L",
      "date": "2020-09-23",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 39.97,
+     "units": "UG/L",
+     "date": "2026-09-24",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-09-24",
+     "end": "2026-09-24"
+    },
+    "n_results": 14,
+    "n_detections": 14,
+    "first_sample_date": "2020-09-21",
+    "historic_max": {
+     "value": 41.3,
+     "units": "UG/L",
+     "date": "2022-09-26",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 25.0,
+     "units": "UG/L",
+     "date": "2026-09-24",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-09-24",
+     "end": "2026-09-24"
+    },
+    "n_results": 14,
+    "n_detections": 12,
+    "first_sample_date": "2020-09-21",
+    "historic_max": {
+     "value": 25.0,
+     "units": "UG/L",
+     "date": "2026-09-24",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -92413,6 +94333,54 @@
      "units": "UG/L",
      "date": "2020-09-14",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 39.3,
+     "units": "UG/L",
+     "date": "2026-08-17",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-17",
+     "end": "2026-08-17"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-14",
+    "historic_max": {
+     "value": 58.48,
+     "units": "UG/L",
+     "date": "2023-08-10",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 14.4,
+     "units": "UG/L",
+     "date": "2026-07-28",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-28",
+     "end": "2026-07-28"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-14",
+    "historic_max": {
+     "value": 49.38,
+     "units": "UG/L",
+     "date": "2023-08-10",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -92889,6 +94857,54 @@
      "units": "UG/L",
      "date": "2020-01-22",
      "sample_source": "Well"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 26.4,
+     "units": "UG/L",
+     "date": "2026-07-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-29",
+     "end": "2026-07-29"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-23",
+    "historic_max": {
+     "value": 41.6,
+     "units": "UG/L",
+     "date": "2024-09-04",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 6.85,
+     "units": "UG/L",
+     "date": "2026-07-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-29",
+     "end": "2026-07-29"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-09-23",
+    "historic_max": {
+     "value": 12.95,
+     "units": "UG/L",
+     "date": "2023-09-13",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -93367,6 +95383,54 @@
      "date": "2023-09-29",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 2.44,
+     "units": "UG/L",
+     "date": "2025-08-20",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-20",
+     "end": "2025-08-20"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-08-10",
+    "historic_max": {
+     "value": 5.48,
+     "units": "UG/L",
+     "date": "2022-08-10",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.25,
+     "units": "UG/L",
+     "date": "2025-08-20",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-20",
+     "end": "2025-08-20"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-08-10",
+    "historic_max": {
+     "value": 1.25,
+     "units": "UG/L",
+     "date": "2025-08-20",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -93768,6 +95832,54 @@
      "units": "UG/L",
      "date": "2020-06-15",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 32.85,
+     "units": "UG/L",
+     "date": "2025-08-11",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-11",
+     "end": "2025-08-11"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-09-14",
+    "historic_max": {
+     "value": 38.75,
+     "units": "UG/L",
+     "date": "2022-09-14",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 14.28,
+     "units": "UG/L",
+     "date": "2025-08-11",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-11",
+     "end": "2025-08-11"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-09-14",
+    "historic_max": {
+     "value": 14.28,
+     "units": "UG/L",
+     "date": "2025-08-11",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -99815,6 +101927,54 @@
      "value": 1370.0,
      "units": "UG/L",
      "date": "2022-11-10",
+     "sample_source": "Distribution System"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 8.51,
+     "units": "UG/L",
+     "date": "2025-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-12",
+     "end": "2025-08-12"
+    },
+    "n_results": 4,
+    "n_detections": 4,
+    "first_sample_date": "2021-09-14",
+    "historic_max": {
+     "value": 18.0,
+     "units": "UG/L",
+     "date": "2021-09-14",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.0,
+     "units": "UG/L",
+     "date": "2025-08-12",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-12",
+     "end": "2025-08-12"
+    },
+    "n_results": 4,
+    "n_detections": 4,
+    "first_sample_date": "2021-09-14",
+    "historic_max": {
+     "value": 11.7,
+     "units": "UG/L",
+     "date": "2022-09-30",
      "sample_source": "Distribution System"
     }
    }
@@ -106070,6 +108230,54 @@
      "date": "2020-05-11",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 2.21,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 3.42,
+     "units": "UG/L",
+     "date": "2025-07-14",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.45,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-10",
+    "historic_max": {
+     "value": 2.38,
+     "units": "UG/L",
+     "date": "2025-07-14",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -106522,6 +108730,48 @@
      "units": "UG/L",
      "date": "2020-06-18",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": null,
+     "units": "UG/L",
+     "date": "2026-08-05",
+     "qualifier": "Non-detect",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 0,
+     "start": "2026-08-05",
+     "end": "2026-08-05"
+    },
+    "n_results": 7,
+    "n_detections": 0,
+    "first_sample_date": "2020-09-24"
+   },
+   "haa5": {
+    "latest": {
+     "value": null,
+     "units": "UG/L",
+     "date": "2026-08-05",
+     "qualifier": "Non-detect",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 0,
+     "start": "2026-08-05",
+     "end": "2026-08-05"
+    },
+    "n_results": 7,
+    "n_detections": 3,
+    "first_sample_date": "2020-09-24",
+    "historic_max": {
+     "value": 0.39,
+     "units": "UG/L",
+     "date": "2020-09-24",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -107165,6 +109415,54 @@
      "units": "UG/L",
      "date": "2026-05-12",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 43.3,
+     "units": "UG/L",
+     "date": "2026-08-19",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-19",
+     "end": "2026-08-19"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 51.92,
+     "units": "UG/L",
+     "date": "2023-08-22",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 44.0,
+     "units": "UG/L",
+     "date": "2026-08-19",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-19",
+     "end": "2026-08-19"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-04",
+    "historic_max": {
+     "value": 44.0,
+     "units": "UG/L",
+     "date": "2026-08-19",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -107882,6 +110180,54 @@
      "units": "UG/L",
      "date": "2026-09-02",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 10.17,
+     "units": "UG/L",
+     "date": "2025-09-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-09-29",
+     "end": "2025-09-29"
+    },
+    "n_results": 2,
+    "n_detections": 1,
+    "first_sample_date": "2022-07-25",
+    "historic_max": {
+     "value": 10.17,
+     "units": "UG/L",
+     "date": "2025-09-29",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 0.62,
+     "units": "UG/L",
+     "date": "2025-09-29",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-09-29",
+     "end": "2025-09-29"
+    },
+    "n_results": 2,
+    "n_detections": 1,
+    "first_sample_date": "2022-07-25",
+    "historic_max": {
+     "value": 0.62,
+     "units": "UG/L",
+     "date": "2025-09-29",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -109475,6 +111821,54 @@
      "units": "UG/L",
      "date": "2026-04-28",
      "sample_source": "Well"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 41.21,
+     "units": "UG/L",
+     "date": "2026-08-30",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-30",
+     "end": "2026-08-30"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2022-09-29",
+    "historic_max": {
+     "value": 50.86,
+     "units": "UG/L",
+     "date": "2025-10-23",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 43.7,
+     "units": "UG/L",
+     "date": "2026-08-30",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-30",
+     "end": "2026-08-30"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2022-09-29",
+    "historic_max": {
+     "value": 43.7,
+     "units": "UG/L",
+     "date": "2026-08-30",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -114334,6 +116728,54 @@
      "date": "2026-02-25",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 55.09,
+     "units": "UG/L",
+     "date": "2026-11-09",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 4,
+     "detected": 4,
+     "start": "2026-11-09",
+     "end": "2026-11-09"
+    },
+    "n_results": 112,
+    "n_detections": 112,
+    "first_sample_date": "2020-02-12",
+    "historic_max": {
+     "value": 120.23,
+     "units": "UG/L",
+     "date": "2022-08-09",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 36.27,
+     "units": "UG/L",
+     "date": "2026-11-09",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 4,
+     "detected": 4,
+     "start": "2026-11-09",
+     "end": "2026-11-09"
+    },
+    "n_results": 112,
+    "n_detections": 112,
+    "first_sample_date": "2020-02-12",
+    "historic_max": {
+     "value": 43.0,
+     "units": "UG/L",
+     "date": "2022-11-09",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -114788,6 +117230,54 @@
      "date": "2020-04-06",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 28.81,
+     "units": "UG/L",
+     "date": "2026-07-06",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-07-06",
+     "end": "2026-07-06"
+    },
+    "n_results": 24,
+    "n_detections": 24,
+    "first_sample_date": "2020-02-11",
+    "historic_max": {
+     "value": 58.29,
+     "units": "UG/L",
+     "date": "2022-07-27",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 8.0,
+     "units": "UG/L",
+     "date": "2026-07-06",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 2,
+     "detected": 2,
+     "start": "2026-07-06",
+     "end": "2026-07-06"
+    },
+    "n_results": 24,
+    "n_detections": 24,
+    "first_sample_date": "2020-02-11",
+    "historic_max": {
+     "value": 14.69,
+     "units": "UG/L",
+     "date": "2025-07-01",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -115171,6 +117661,54 @@
      "units": "UG/L",
      "date": "2026-07-27",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 16.49,
+     "units": "UG/L",
+     "date": "2026-07-27",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-27",
+     "end": "2026-07-27"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-19",
+    "historic_max": {
+     "value": 43.07,
+     "units": "UG/L",
+     "date": "2024-08-26",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 1.68,
+     "units": "UG/L",
+     "date": "2026-07-27",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-27",
+     "end": "2026-07-27"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-19",
+    "historic_max": {
+     "value": 20.41,
+     "units": "UG/L",
+     "date": "2023-09-21",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -115631,6 +118169,54 @@
      "date": "2026-02-10",
      "sample_source": "Entry Point"
     }
+   },
+   "tthm": {
+    "latest": {
+     "value": 12.1,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-21",
+    "historic_max": {
+     "value": 17.34,
+     "units": "UG/L",
+     "date": "2024-07-30",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.9,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-18",
+     "end": "2026-08-18"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-07-21",
+    "historic_max": {
+     "value": 2.9,
+     "units": "UG/L",
+     "date": "2026-08-18",
+     "sample_source": "Distribution System"
+    }
    }
   },
   "echo": {
@@ -115995,6 +118581,54 @@
      "units": "UG/L",
      "date": "2026-07-14",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 8.16,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-05",
+    "historic_max": {
+     "value": 9.76,
+     "units": "UG/L",
+     "date": "2025-07-07",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 3.2,
+     "units": "UG/L",
+     "date": "2026-07-14",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-07-14",
+     "end": "2026-07-14"
+    },
+    "n_results": 7,
+    "n_detections": 7,
+    "first_sample_date": "2020-08-05",
+    "historic_max": {
+     "value": 5.5,
+     "units": "UG/L",
+     "date": "2021-09-08",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -116443,6 +119077,54 @@
      "units": "UG/L",
      "date": "2026-01-28",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 28.01,
+     "units": "UG/L",
+     "date": "2026-10-13",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-10-13",
+     "end": "2026-10-13"
+    },
+    "n_results": 9,
+    "n_detections": 9,
+    "first_sample_date": "2020-07-22",
+    "historic_max": {
+     "value": 36.2,
+     "units": "UG/L",
+     "date": "2024-07-16",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 18.89,
+     "units": "UG/L",
+     "date": "2026-10-13",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-10-13",
+     "end": "2026-10-13"
+    },
+    "n_results": 9,
+    "n_detections": 8,
+    "first_sample_date": "2020-07-22",
+    "historic_max": {
+     "value": 200.72,
+     "units": "UG/L",
+     "date": "2025-08-05",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -117050,6 +119732,54 @@
      "units": "UG/L",
      "date": "2026-05-27",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 55.2,
+     "units": "UG/L",
+     "date": "2026-10-28",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-10-28",
+     "end": "2026-10-28"
+    },
+    "n_results": 19,
+    "n_detections": 19,
+    "first_sample_date": "2020-07-30",
+    "historic_max": {
+     "value": 86.8,
+     "units": "UG/L",
+     "date": "2021-07-26",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 3.9,
+     "units": "UG/L",
+     "date": "2026-10-28",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-10-28",
+     "end": "2026-10-28"
+    },
+    "n_results": 19,
+    "n_detections": 19,
+    "first_sample_date": "2020-07-30",
+    "historic_max": {
+     "value": 45.04,
+     "units": "UG/L",
+     "date": "2023-07-19",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -118805,6 +121535,54 @@
      "units": "UG/L",
      "date": "2026-07-13",
      "sample_source": "Entry Point"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 36.2,
+     "units": "UG/L",
+     "date": "2025-08-11",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-11",
+     "end": "2025-08-11"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-08-14",
+    "historic_max": {
+     "value": 36.2,
+     "units": "UG/L",
+     "date": "2025-08-11",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 11.46,
+     "units": "UG/L",
+     "date": "2025-08-11",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2025-08-11",
+     "end": "2025-08-11"
+    },
+    "n_results": 2,
+    "n_detections": 2,
+    "first_sample_date": "2022-08-14",
+    "historic_max": {
+     "value": 11.46,
+     "units": "UG/L",
+     "date": "2025-08-11",
+     "sample_source": "Distribution System"
     }
    }
   },
@@ -120758,6 +123536,54 @@
      "value": 1916.14,
      "units": "UG/L",
      "date": "2022-08-21",
+     "sample_source": "Distribution System"
+    }
+   },
+   "tthm": {
+    "latest": {
+     "value": 2.82,
+     "units": "UG/L",
+     "date": "2026-08-20",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-20",
+     "end": "2026-08-20"
+    },
+    "n_results": 4,
+    "n_detections": 4,
+    "first_sample_date": "2020-07-30",
+    "historic_max": {
+     "value": 3.37,
+     "units": "UG/L",
+     "date": "2025-01-30",
+     "sample_source": "Distribution System"
+    }
+   },
+   "haa5": {
+    "latest": {
+     "value": 2.1,
+     "units": "UG/L",
+     "date": "2026-08-20",
+     "qualifier": "No problem",
+     "sample_source": "Distribution System"
+    },
+    "latest_round": {
+     "samples": 1,
+     "detected": 1,
+     "start": "2026-08-20",
+     "end": "2026-08-20"
+    },
+    "n_results": 3,
+    "n_detections": 3,
+    "first_sample_date": "2020-07-30",
+    "historic_max": {
+     "value": 2.17,
+     "units": "UG/L",
+     "date": "2023-07-31",
      "sample_source": "Distribution System"
     }
    }

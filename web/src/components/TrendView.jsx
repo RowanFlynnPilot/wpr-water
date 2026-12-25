@@ -268,6 +268,7 @@ export default function TrendView({ systems, summary, systemId, onSelect, embed 
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board" style={{ marginTop: 10 }}>
+              <caption className="sr-only">Sample results</caption>
               <thead>
                 <tr>
                   <th scope="col">Date</th>

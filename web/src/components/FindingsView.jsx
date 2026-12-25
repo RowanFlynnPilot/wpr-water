@@ -9,6 +9,7 @@ import {
   fmtTrendValue,
   CHEM_LABELS,
   RADIONUCLIDE_KEYS,
+  BYPRODUCT_KEYS,
   sourcePlace,
   unitLabel,
   titleCase,
@@ -101,6 +102,7 @@ const INDEX = [
     ['f-hazard', 'Hazard Index'],
     ['f-sites', 'Contamination sites'],
     ['f-epa-sites', 'EPA records'],
+    ['f-surface', 'Rivers and lakes'],
     ['f-untested', 'Never tested'],
   ]],
   ['Lead', [
@@ -111,6 +113,7 @@ const INDEX = [
   ['Other contaminants', [
     ['f-nitrate', 'Nitrate'],
     ['f-rad', 'Radioactivity'],
+    ['f-dbp', 'Disinfection byproducts'],
     ['f-ecoli', 'E. coli'],
   ]],
   ['This week', [['f-changes', 'What changed']]],
@@ -215,18 +218,22 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       .sort((a, b) => (b.population ?? 0) - (a.population ?? 0))
     const leadSampled = systems.filter((s) => s.active && s.type_code !== 'TNCWS' && s.chem?.lead).length
 
-    // Radionuclides: any result since 2020 above the federal limit.
-    const radOver = systems
-      .flatMap((s) =>
-        RADIONUCLIDE_KEYS.filter(
-          (k) => (s.chem?.[k]?.historic_max?.value ?? 0) > summary.chem_references[k].value
-        ).map((k) => ({ s, k, e: s.chem[k] }))
-      )
-      .sort(
-        (a, b) =>
-          b.e.historic_max.value / summary.chem_references[b.k].value -
-          a.e.historic_max.value / summary.chem_references[a.k].value
-      )
+    // Any result since 2020 above the contaminant's federal limit, worst first.
+    const overLimit = (keys) =>
+      systems
+        .flatMap((s) =>
+          keys
+            .filter((k) => (s.chem?.[k]?.historic_max?.value ?? 0) > summary.chem_references[k].value)
+            .map((k) => ({ s, k, e: s.chem[k] }))
+        )
+        .sort(
+          (a, b) =>
+            b.e.historic_max.value / summary.chem_references[b.k].value -
+            a.e.historic_max.value / summary.chem_references[a.k].value
+        )
+    const radOver = overLimit(RADIONUCLIDE_KEYS)
+    const dbpOver = overLimit(BYPRODUCT_KEYS)
+    const dbpTested = systems.filter((s) => BYPRODUCT_KEYS.some((k) => s.chem?.[k])).length
     const radTested = systems.filter((s) => RADIONUCLIDE_KEYS.some((k) => s.chem?.[k])).length
 
     const ecoli = systems
@@ -246,6 +253,8 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       leadSampled,
       radOver,
       radTested,
+      dbpOver,
+      dbpTested,
       ecoli,
       coliformSystems: systems.filter((s) => s.coliform).length,
       rising,
@@ -327,6 +336,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Newest results</caption>
               <thead>
                 <tr>
                   <th scope="col">Sampled</th>
@@ -388,6 +398,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         </p>
         <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
           <table className="board">
+            <caption className="sr-only">Latest PFAS sample above the federal limit</caption>
             <thead>
               <tr>
                 <th scope="col">System</th>
@@ -458,6 +469,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Getting worse, getting better</caption>
               <thead>
                 <tr>
                   <th scope="col">System</th>
@@ -515,6 +527,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Above the standard EPA has proposed to rescind</caption>
               <thead>
                 <tr>
                   <th scope="col">System</th>
@@ -572,6 +585,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Latest nitrate sample above the {NITRATE_MCL} mg/L limit</caption>
               <thead>
                 <tr>
                   <th scope="col">System</th>
@@ -622,6 +636,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Lead or copper action level exceeded</caption>
               <thead>
                 <tr>
                   <th scope="col">System</th>
@@ -686,49 +701,20 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
             single result — especially one from untreated well water — is not by itself a
             violation.
           </p>
-          <p className="scroll-hint" aria-hidden="true">
-            swipe sideways to see the full table →
+          <OverLimitTable rows={f.radOver} summary={summary} onOpenSystem={onOpenSystem} />
+        </div>
+      )}
+
+      {f.dbpOver.length > 0 && (
+        <div className="panel" id="f-dbp">
+          <h3>Disinfection byproducts above a federal limit since 2020</h3>
+          <p className="subhead">
+            Trihalomethanes and haloacetic acids form when chlorine used to disinfect water reacts
+            with natural matter in it. {f.dbpTested} systems have results on record; these had at
+            least one above the federal limit. Compliance is judged on a running annual average
+            at each sampling location, so a single result is not by itself a violation.
           </p>
-          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
-            <table className="board">
-              <thead>
-                <tr>
-                  <th scope="col">System</th>
-                  <th scope="col">Measure</th>
-                  <th scope="col" className="num">Limit</th>
-                  <th scope="col" className="num">Highest since 2020</th>
-                  <th scope="col">Where and when</th>
-                  <th scope="col" className="num">Latest round</th>
-                </tr>
-              </thead>
-              <tbody>
-                {f.radOver.map(({ s, k, e }) => {
-                  const ref = summary.chem_references[k]
-                  return (
-                    <tr key={s.pwsid + k}>
-                      <td>
-                        <SystemLink s={s} onOpenSystem={onOpenSystem} />
-                        <div className="result-meta">{s.county} County · serves {fmtNum(s.population)}</div>
-                      </td>
-                      <td>{CHEM_LABELS[k]}</td>
-                      <td className="num mono">{ref.value} {unitLabel(ref.units)}</td>
-                      <td className="num mono" style={{ color: '#cf2e2e', fontWeight: 700 }}>{e.historic_max.value}</td>
-                      <td>
-                        {sourcePlace(e.historic_max.sample_source)}
-                        <div className="result-meta">{fmtDate(e.historic_max.date)}</div>
-                      </td>
-                      <td className="num mono">
-                        {e.latest.value ?? 'not detected'}
-                        <div className="result-meta">
-                          {fmtMonthYear(e.latest.date)} · {sourcePlace(e.latest.sample_source)}
-                        </div>
-                      </td>
-                    </tr>
-                  )
-                })}
-              </tbody>
-            </table>
-          </div>
+          <OverLimitTable rows={f.dbpOver} summary={summary} onOpenSystem={onOpenSystem} />
         </div>
       )}
 
@@ -751,6 +737,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">E. coli found in distribution-system samples since 2020</caption>
               <thead>
                 <tr>
                   <th scope="col">System</th>
@@ -801,6 +788,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Lead pipes still in the ground</caption>
               <thead>
                 <tr>
                   <th scope="col">System</th>
@@ -865,6 +853,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">PFAS contamination sites under DNR investigation</caption>
               <thead>
                 <tr>
                   <th scope="col">Site</th>
@@ -953,6 +942,10 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         </div>
       )}
 
+      {summary.surface_water_pfas.length > 0 && (
+        <SurfaceWaterPanel sites={summary.surface_water_pfas} />
+      )}
+
       <div className="panel" id="f-untested">
         <h3>Never tested for PFAS</h3>
         <p className="subhead">
@@ -966,6 +959,7 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         </p>
         <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
           <table className="board">
+            <caption className="sr-only">Never tested for PFAS</caption>
             <thead>
               <tr>
                 <th scope="col">System</th>
@@ -989,6 +983,131 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
           </table>
         </div>
       </div>
+    </div>
+  )
+}
+
+function OverLimitTable({ rows, summary, onOpenSystem }) {
+  return (
+    <>
+          <p className="scroll-hint" aria-hidden="true">
+            swipe sideways to see the full table →
+          </p>
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
+            <table className="board">
+              <caption className="sr-only">Results above a federal limit since 2020</caption>
+              <thead>
+                <tr>
+                  <th scope="col">System</th>
+                  <th scope="col">Measure</th>
+                  <th scope="col" className="num">Limit</th>
+                  <th scope="col" className="num">Highest since 2020</th>
+                  <th scope="col">Where and when</th>
+                  <th scope="col" className="num">Latest round</th>
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map(({ s, k, e }) => {
+                  const ref = summary.chem_references[k]
+                  return (
+                    <tr key={s.pwsid + k}>
+                      <td>
+                        <SystemLink s={s} onOpenSystem={onOpenSystem} />
+                        <div className="result-meta">{s.county} County · serves {fmtNum(s.population)}</div>
+                      </td>
+                      <td>{CHEM_LABELS[k]}</td>
+                      <td className="num mono">{ref.value} {unitLabel(ref.units)}</td>
+                      <td className="num mono" style={{ color: '#cf2e2e', fontWeight: 700 }}>{e.historic_max.value}</td>
+                      <td>
+                        {sourcePlace(e.historic_max.sample_source)}
+                        <div className="result-meta">{fmtDate(e.historic_max.date)}</div>
+                      </td>
+                      <td className="num mono">
+                        {e.latest.value ?? 'not detected'}
+                        <div className="result-meta">
+                          {fmtMonthYear(e.latest.date)} · {sourcePlace(e.latest.sample_source)}
+                        </div>
+                      </td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+    </>
+  )
+}
+
+const SURFACE_SHOWN = 15
+
+function SurfaceWaterPanel({ sites }) {
+  const [all, setAll] = useState(false)
+  const years = sites.map((x) => x.year)
+  const counties = [...new Set(sites.map((x) => x.county))].sort()
+  return (
+    <div className="panel" id="f-surface">
+      <h3>PFAS in rivers, lakes and streams</h3>
+      <p className="subhead">
+        DNR has published PFOS and PFOA results for {sites.length} site-and-year samplings of
+        surface water in {counties.join(', ')} counties, {Math.min(...years)} to{' '}
+        {Math.max(...years)}, most of them around the Town of Stella contamination in Oneida
+        County. This is water in the environment, not drinking water: drinking-water limits do
+        not apply to it, and Wisconsin sets{' '}
+        <a href="https://dnr.wisconsin.gov/topic/PFAS/WaterQuality.html" target="_blank" rel="noreferrer">
+          separate surface-water criteria
+        </a>
+        . Results are in ng/L and shown exactly as DNR typed them, including its date shorthand
+        (month and day within the sample year) and its asterisks, which the DNR note column
+        explains. Highest readings first.
+      </p>
+      <p className="scroll-hint" aria-hidden="true">
+        swipe sideways to see the full table →
+      </p>
+      <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
+        <table className="board">
+          <caption className="sr-only">PFAS in rivers, lakes and streams</caption>
+          <thead>
+            <tr>
+              <th scope="col">Site</th>
+              <th scope="col">PFOS, as recorded</th>
+              <th scope="col">PFOA, as recorded</th>
+              <th scope="col">DNR note</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(all ? sites : sites.slice(0, SURFACE_SHOWN)).map((x) => (
+              <tr key={x.site + x.year}>
+                <td>
+                  {x.report_url ? (
+                    <a href={x.report_url} target="_blank" rel="noreferrer">
+                      {x.site}
+                    </a>
+                  ) : (
+                    x.site
+                  )}
+                  <div className="result-meta">
+                    {x.county} County · {x.year} · {x.monitoring}
+                  </div>
+                </td>
+                <td className="mono">{x.pfos}</td>
+                <td className="mono">{x.pfoa}</td>
+                <td>{x.dnr_note ?? ''}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {sites.length > SURFACE_SHOWN && (
+        <p className="note">
+          <button type="button" className="linklike" onClick={() => setAll(!all)}>
+            {all ? `Show only the ${SURFACE_SHOWN} highest` : `Show all ${sites.length}`}
+          </button>
+        </p>
+      )}
+      <p className="note">
+        Source: DNR PFAS Interactive Data Viewer, surface water and fish tissue sampling layer.
+        A site name that is a link opens DNR&rsquo;s own report for that sampling.
+      </p>
     </div>
   )
 }

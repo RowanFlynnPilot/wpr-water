@@ -14,6 +14,7 @@ from transforms.build_water import (
     parse_result,
     summarize_chem,
     summarize_positives,
+    surface_water_high,
     trend_direction,
 )
 
@@ -164,3 +165,25 @@ def test_new_entry_point_does_not_fabricate_a_rise():
 def test_all_non_detect_is_steady_and_nd_to_detected_is_rising():
     assert trend_direction([row("2026-01-01", None), row("2026-04-01", None)])["direction"] == "steady"
     assert trend_direction([row("2026-01-01", None), row("2026-04-01", 2.0)])["direction"] == "rising"
+
+
+def test_surface_water_string_gives_its_highest_number_for_sorting_only():
+    assert surface_water_high("Jun-12: 1600** / Jul-27: 1770") == 1770.0
+    assert surface_water_high("May-21: 0.48*") == 0.48
+    assert surface_water_high("11-20: 0.335*") == 0.335
+    assert surface_water_high("Sep-9: Non Detect") is None
+    assert surface_water_high("Aug-6: Non detect / Sep-16: 0.542*") == 0.542
+    assert surface_water_high("Nov-5: <0.440") is None
+
+
+def test_surface_water_string_in_a_new_format_fails_loudly():
+    import pytest
+    for bad in ("69.5", "Jul-27: pending", "Jul-27: 69.5 ng/L"):
+        with pytest.raises(ValueError):
+            surface_water_high(bad)
+
+
+def test_byproducts_have_reference_values_and_round_rules():
+    from transforms.build_water import CHEM_KEYS, CHEM_REFERENCES, CHEM_ROUND_GAP_DAYS
+    assert set(CHEM_KEYS.values()) == set(CHEM_REFERENCES) == set(CHEM_ROUND_GAP_DAYS)
+    assert CHEM_REFERENCES["tthm"]["value"] == 80 and CHEM_REFERENCES["haa5"]["value"] == 60

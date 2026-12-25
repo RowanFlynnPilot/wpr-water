@@ -443,7 +443,7 @@ button.linklike:hover { color: var(--black); }
 }
 .county-cell:hover { border-color: var(--teal); }
 .county-cell.selected { border-color: var(--teal); outline: 2px solid var(--teal); outline-offset: -1px; }
-.county-cell h4 {
+.county-cell h3 {
   font-family: var(--head);
   font-weight: 600;
   font-size: 16px;
@@ -665,4 +665,14 @@ summary {
   .sys-select .dropdown button { padding: 12px 14px; }
   /* two county cards per row instead of a long single-column stack */
   .county-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* read by screen readers, not shown */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

@@ -172,9 +172,12 @@ export const CHEM_LABELS = {
   radium: 'Radium (226 + 228)',
   gross_alpha: 'Gross alpha',
   uranium: 'Uranium',
+  tthm: 'Total trihalomethanes',
+  haa5: 'Haloacetic acids (HAA5)',
 }
 
 export const RADIONUCLIDE_KEYS = ['radium', 'gross_alpha', 'uranium']
+export const BYPRODUCT_KEYS = ['tthm', 'haa5']
 
 // Where DNR says a sample was taken. A well sample is untreated source water.
 export const SOURCE_PLACE = {

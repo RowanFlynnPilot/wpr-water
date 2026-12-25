@@ -43,6 +43,12 @@ export function checklistRows(f, summary, baseUrl) {
       `${CHEM_LABELS[k]} ${e.historic_max.value} ${unitLabel(e.historic_max.units)} on ${e.historic_max.date} (${sourcePlace(e.historic_max.sample_source)}); limit ${ref.value} ${unitLabel(ref.units)}; latest round ${val(e.latest.value)} on ${e.latest.date} (${sourcePlace(e.latest.sample_source)})`,
       DNR)
   }
+  for (const { s, k, e } of f.dbpOver) {
+    const ref = summary.chem_references[k]
+    add('Disinfection byproducts above a federal limit', s,
+      `${CHEM_LABELS[k]} ${e.historic_max.value} ${unitLabel(e.historic_max.units)} on ${e.historic_max.date}; limit ${ref.value} ${unitLabel(ref.units)} as a running annual average; latest round ${val(e.latest.value)} on ${e.latest.date}`,
+      DNR)
+  }
   for (const s of f.ecoli) {
     const d = s.ecoli.distribution
     add('E. coli in distribution samples', s,
@@ -57,6 +63,18 @@ export function checklistRows(f, summary, baseUrl) {
   }
   for (const s of f.untested)
     add('Never tested for PFAS', s, 'No PFAS sample on record in the DNR portal', DNR)
+
+  // Claims about places that are not water systems: system columns stay blank.
+  const place = (section, name, county, claim, source) =>
+    rows.push([section, name, county, '', '', '', claim, source, `${baseUrl}#/findings`, '', ''])
+  for (const x of summary.epa_pfas.superfund_pfas_sites)
+    place('EPA Superfund site with PFAS detections', titleCase(x.name), x.county,
+      `EPA lists PFAS detections at this site (EPA ID ${x.epa_id}, ${titleCase(x.city)}); National Priorities List status ${x.npl_status}`,
+      x.url)
+  for (const x of summary.surface_water_pfas.slice(0, 15))
+    place('PFAS in rivers, lakes and streams', x.site, x.county,
+      `${x.year} surface water sampling, as DNR recorded it: PFOS ${x.pfos}; PFOA ${x.pfoa} (ng/L)`,
+      x.report_url ?? 'DNR PFAS Interactive Data Viewer, surface water layer')
 
   return [HEADER, ...rows]
 }

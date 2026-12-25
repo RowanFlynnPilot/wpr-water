@@ -7,6 +7,7 @@ import {
   fmtMonthYear,
   fmtTrendValue,
   RADIONUCLIDE_KEYS,
+  BYPRODUCT_KEYS,
   RESCISSION_ANALYTES,
   SOURCE_LABELS,
   VIOLATION_CATEGORY_LABELS,
@@ -311,7 +312,7 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
 
       {s.chem && Object.keys(s.chem).length > 0 && (
         <div className="panel">
-          <h3>Nitrate, arsenic, lead, copper &amp; radioactivity</h3>
+          <h3>Nitrate, metals, radioactivity &amp; disinfection byproducts</h3>
           <p className="subhead">
             The highest result in each contaminant&rsquo;s most recent DNR-recorded sampling round
             since 2020. Reference values are shown for context, not as compliance findings.
@@ -334,6 +335,14 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
               Compliance is assessed by DNR/EPA on a running annual average at the point where
               water enters the system — a single result above the limit, or a result from
               untreated well water, is not by itself a violation.
+            </p>
+          )}
+          {BYPRODUCT_KEYS.some((k) => s.chem[k]) && (
+            <p className="note">
+              Trihalomethanes and haloacetic acids form when chlorine used to disinfect water
+              reacts with natural matter in it. Compliance is assessed by DNR/EPA on a running
+              annual average at each sampling location — a single result above the limit is
+              not by itself a violation.
             </p>
           )}
         </div>
@@ -397,6 +406,7 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Lead service lines</caption>
               <thead>
                 <tr>
                   <th scope="col">Side of the line</th>
@@ -429,6 +439,7 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
               <h4 className="bact-head">Reported by year</h4>
               <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
                 <table className="board">
+                  <caption className="sr-only">Lead service lines reported by year</caption>
                   <thead>
                     <tr>
                       <th scope="col">Report year</th>
@@ -544,6 +555,7 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
             {v.detail && v.detail.length > 0 && (
               <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
                 <table className="board">
+                  <caption className="sr-only">Safe Drinking Water Act violations</caption>
                   <thead>
                     <tr>
                       <th scope="col">Date</th>

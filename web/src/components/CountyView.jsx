@@ -93,7 +93,7 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
                 tabIndex={0}
                 onKeyDown={(e) => e.key === 'Enter' && setCounty(county === c ? null : c)}
               >
-                <h4>{c}</h4>
+                <h3>{c}</h3>
                 <div className="c-line">
                   <span>systems</span> <span className="mono">{d.systems}</span>
                 </div>
@@ -146,6 +146,7 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
         </p>
         <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
           <table className="board">
+            <caption className="sr-only">Systems with unresolved violations</caption>
             <thead>
               <tr>
                 <th scope="col">System</th>
@@ -217,6 +218,7 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">Private wells: the other half of the picture</caption>
               <thead>
                 <tr>
                   <th scope="col">County</th>
@@ -272,6 +274,7 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
           </p>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
             <table className="board">
+              <caption className="sr-only">PFAS fish consumption advisories on area waters</caption>
               <thead>
                 <tr>
                   <th scope="col">Waters</th>

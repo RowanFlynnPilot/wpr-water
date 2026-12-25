@@ -59,13 +59,19 @@ test('dates, units and sample places read plainly', () => {
 test('checklist has one row per claim and survives commas and quotes', () => {
   const s = { name: 'ACME "WELL", INC', county: 'Marathon', pwsid: 'WI1', pws_id_dnr: '1', population: 40 }
   const empty = { overMcl: [], rising: [], falling: [], hazardOver: [], nitrateOver: [], leadCopper: [],
-    staleLead: [], radOver: [], ecoli: [], leadLines: [], untested: [] }
+    staleLead: [], radOver: [], dbpOver: [], ecoli: [], leadLines: [], untested: [] }
   const f = { ...empty, overMcl: [{ s, w: { analyte: 'PFOA', value: 4.9, date: '2026-11-18' } }], untested: [s] }
-  const rows = checklistRows(f, {}, 'https://example.test/app/')
-  assert.equal(rows.length, 3)
+  const summary = {
+    epa_pfas: { superfund_pfas_sites: [{ name: 'OLD LANDFILL', county: 'Marathon', city: 'SPENCER', epa_id: 'WID1', npl_status: 'Final', url: 'https://example.test/site' }] },
+    surface_water_pfas: [{ site: 'Snowden Lake', county: 'Oneida', year: 2023, pfos: 'Jul-27: 69.5', pfoa: 'Jul-27: 1620**', report_url: null }],
+  }
+  const rows = checklistRows(f, summary, 'https://example.test/app/')
+  assert.equal(rows.length, 5)
+  assert.equal(rows[3][1], 'Old Landfill')
+  assert.ok(rows[4][6].includes('PFOA Jul-27: 1620**'), 'surface water result is passed through as typed')
   assert.equal(rows[1][6], 'Latest PFOA result 4.9 ng/L, sampled 2026-11-18')
   assert.equal(rows[1][8], 'https://example.test/app/#/search/WI1')
   const csv = toCsv(rows)
-  assert.equal(csv.split('\r\n').length, 3)
+  assert.equal(csv.split('\r\n').length, 5)
   assert.ok(csv.includes('"Acme ""well"", Inc"') || csv.includes('""'), 'quotes are doubled')
 })

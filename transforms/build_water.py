@@ -23,6 +23,7 @@ Editorial policy (binding):
 """
 
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -45,6 +46,7 @@ KEY_ANALYTES = ["PFOA", "PFOS", HAZARD_INDEX, "PFHXS", "PFNA", "HFPO-DA", "PFBS"
 CHEM_KEYS = {
     "1040": "nitrate", "1005": "arsenic", "1030": "lead", "1022": "copper",
     "4010": "radium", "4000": "gross_alpha", "4006": "uranium",
+    "2950": "tthm", "2456": "haa5",
 }
 
 # Labeled reference values for the chem panel. Lead and copper are action
@@ -69,6 +71,13 @@ CHEM_REFERENCES = {
     "gross_alpha": {"value": 15, "units": "PCI/L",
                     "label": "Federal MCL, gross alpha excluding radon and uranium"},
     "uranium": {"value": 30, "units": "UG/L", "label": "Federal MCL, uranium"},
+    # Disinfection byproducts (Stage 2 DBP Rule). Compliance is a running
+    # annual average at each sampling location — a single result is not a
+    # violation. DNR's own rows carry the same 80 and 60 in MclText.
+    "tthm": {"value": 80, "units": "UG/L",
+             "label": "Federal MCL, total trihalomethanes (running annual average)"},
+    "haa5": {"value": 60, "units": "UG/L",
+             "label": "Federal MCL, five haloacetic acids (running annual average)"},
 }
 
 # DWS bacteria pull: portal contaminant code -> per-system block name
@@ -298,7 +307,28 @@ def summarize_pfas(results: list[dict]) -> dict:
 CHEM_ROUND_GAP_DAYS = {
     "lead": 45, "copper": 45, "nitrate": ROUND_DAYS, "arsenic": ROUND_DAYS,
     "radium": ROUND_DAYS, "gross_alpha": ROUND_DAYS, "uranium": ROUND_DAYS,
+    "tthm": ROUND_DAYS, "haa5": ROUND_DAYS,
 }
+
+
+def surface_water_high(recorded: str) -> float | None:
+    """Highest number in one of DNR's typed surface-water result strings,
+    used only to order the table — the widget shows the string itself.
+
+    "Jun-12: 1600** / Jul-27: 1770" -> 1770.0; "Sep-9: Non Detect" -> None.
+    Each reading is "<date as typed>: <result>"; a result that is neither
+    a number nor a non-detect means the format changed, so it raises.
+    """
+    values = []
+    for reading in recorded.split(" / "):
+        result = reading.rsplit(": ", 1)[-1].strip()
+        if re.fullmatch(r"non ?detect|<\s*\d+(\.\d+)?", result, re.IGNORECASE):
+            continue
+        m = re.fullmatch(r"(\d+(?:\.\d+)?)\*{0,2}", result)
+        if not m or ": " not in reading:
+            raise ValueError(f"unreadable surface water result: {recorded!r}")
+        values.append(float(m.group(1)))
+    return max(values) if values else None
 
 
 def summarize_positives(rows: list[dict]) -> dict:
@@ -494,6 +524,23 @@ def main() -> None:
     raw_brrts = json.loads((RAW / "dnr_brrts_sites.json").read_text())
     raw_pfas_sites = json.loads((RAW / "dnr_pfas_sites.json").read_text())
     epa_pfas = json.loads((RAW / "epa_pfas_tools.json").read_text())
+    # Rivers, lakes and streams: one record per site per sample year, DNR's
+    # typed result strings passed through as recorded.
+    surface_water = sorted(
+        (
+            {
+                "site": r["PRIMARY_STATION_NAME"].strip(), "county": r["county"],
+                "year": r["DATE_YEAR"], "monitoring": r["TYPE_SPECIFIC_CODE"],
+                "pfos": r["PFOS_MEASURE"].strip(), "pfoa": r["PFOA_MEASURE"].strip(),
+                "pfos_high": surface_water_high(r["PFOS_MEASURE"]),
+                "pfoa_high": surface_water_high(r["PFOA_MEASURE"]),
+                "dnr_note": r["COMMENTS"], "report_url": r["PDF_PRIMARY_LINK"],
+                "lat": r["lat"], "lon": r["lon"],
+            }
+            for r in json.loads((RAW / "dnr_surface_water_pfas.json").read_text())
+        ),
+        key=lambda x: -max(x["pfos_high"] or 0, x["pfoa_high"] or 0),
+    )
     raw_bacteria = json.loads((RAW / "dws_bacteria_positives.json").read_text())
     unknown_sources = {r["SampleSourceCode"] for r in raw_bacteria} - {"Distribution System", "Well"}
     if unknown_sources:
@@ -730,6 +777,7 @@ def main() -> None:
         # eight counties, and counts of industrial-source records in or near
         # the coverage area (a rectangle, so "near" is literal).
         "epa_pfas": epa_pfas,
+        "surface_water_pfas": surface_water,
         "service_lines_source": {
             "source_year": psc["source_year"], "finalized": psc["finalized"], "url": psc["url"],
         },
