@@ -443,7 +443,39 @@
     "lead": 11,
     "unknown": null,
     "galvanized": 543
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 3884,
+      "lead": 283,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2473,
+      "lead": 27,
+      "unknown": null,
+      "galvanized": 652
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 3888,
+      "lead": 254,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2474,
+      "lead": 27,
+      "unknown": null,
+      "galvanized": 592
+     }
+    }
+   ]
   }
  },
  {
@@ -1339,7 +1371,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 209,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 209,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 212,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 211,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -1790,7 +1854,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 223,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 175,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 224,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 177,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -13633,7 +13729,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 284
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 3864,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 85
+     },
+     "customer": {
+      "total": 3646,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 78
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 3939,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 41
+     },
+     "customer": {
+      "total": 3673,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 78
+     }
+    }
+   ]
   }
  },
  {
@@ -14048,7 +14176,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 354
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 1851,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 557
+     },
+     "customer": {
+      "total": 1859,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 361
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 1854,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 557
+     },
+     "customer": {
+      "total": 1860,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 361
+     }
+    }
+   ]
   }
  },
  {
@@ -24802,7 +24962,39 @@
     "lead": 5601,
     "unknown": 31,
     "galvanized": 145
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 15785,
+      "lead": 5625,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 4872,
+      "lead": 920,
+      "unknown": 2,
+      "galvanized": 143
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 15185,
+      "lead": 4438,
+      "unknown": 600,
+      "galvanized": 3
+     },
+     "customer": {
+      "total": 14003,
+      "lead": 8048,
+      "unknown": 30,
+      "galvanized": 137
+     }
+    }
+   ]
   },
   "editorial": {
    "headline": "All six wells contaminated in 2022; permanent treatment online",
@@ -25259,7 +25451,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 5562,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 5100,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 5669,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 5205,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   },
   "editorial": {
    "headline": "Two wells offline in 2022; permanent GAC installed 2025",
@@ -25642,7 +25866,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 2549,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2262,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 2550,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2262,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -26030,7 +26286,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 2732,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2755,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 2739,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2761,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   },
   "editorial": {
    "headline": "PFAS in two of four wells; permanent plant targeted spring 2026",
@@ -26448,7 +26736,39 @@
     "lead": 44,
     "unknown": null,
     "galvanized": 22
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 2050,
+      "lead": 40,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 421,
+      "lead": 45,
+      "unknown": null,
+      "galvanized": 22
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 2025,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 421,
+      "lead": 45,
+      "unknown": null,
+      "galvanized": 22
+     }
+    }
+   ]
   },
   "editorial": {
    "headline": "PFAS above 2022 federal health advisories; pumping adjustments",
@@ -26831,7 +27151,39 @@
     "lead": 65,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 1265,
+      "lead": 107,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1359,
+      "lead": 69,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 1265,
+      "lead": 81,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1359,
+      "lead": 65,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   },
   "editorial": {
    "headline": "Well shut down in 2022; new treatment facility",
@@ -27330,7 +27682,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 943,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 870,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 945,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 875,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -27807,7 +28191,39 @@
     "lead": 298,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 930,
+      "lead": 458,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 846,
+      "lead": 299,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 930,
+      "lead": 458,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 846,
+      "lead": 299,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -28217,7 +28633,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 839,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 838,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 865,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 840,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -28572,7 +29020,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 743,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 661,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 649,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 610,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -29017,7 +29497,39 @@
     "lead": 2,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 709,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 619,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 711,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 624,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -29457,7 +29969,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 5
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 689,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 3
+     },
+     "customer": {
+      "total": 592,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 2
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 691,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 3
+     },
+     "customer": {
+      "total": 598,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 5
+     }
+    }
+   ]
   }
  },
  {
@@ -29891,7 +30435,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 2
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 557,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 2
+     },
+     "customer": {
+      "total": 430,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 2
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 572,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 2
+     },
+     "customer": {
+      "total": 529,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 2
+     }
+    }
+   ]
   }
  },
  {
@@ -30681,7 +31257,39 @@
     "lead": 126,
     "unknown": null,
     "galvanized": 25
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 417,
+      "lead": 124,
+      "unknown": null,
+      "galvanized": 273
+     },
+     "customer": {
+      "total": 284,
+      "lead": 126,
+      "unknown": null,
+      "galvanized": 25
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 461,
+      "lead": 105,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 284,
+      "lead": 126,
+      "unknown": null,
+      "galvanized": 25
+     }
+    }
+   ]
   }
  },
  {
@@ -31080,7 +31688,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 298,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 669,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 298,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 293,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -32444,7 +33084,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 96,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 96,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 96,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 96,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -53541,7 +54213,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 1268
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 3987,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 651
+     },
+     "customer": {
+      "total": 3954,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 1283
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 4035,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 621
+     },
+     "customer": {
+      "total": 3954,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 1274
+     }
+    }
+   ]
   }
  },
  {
@@ -53945,7 +54649,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 1036,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1036,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 1036,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1036,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -54713,7 +55449,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 279,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 287,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 279,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 290,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -76394,7 +77162,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 845
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 6192,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 306
+     },
+     "customer": {
+      "total": 1662,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 513
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 6298,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 243
+     },
+     "customer": {
+      "total": 2854,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 814
+     }
+    }
+   ]
   }
  },
  {
@@ -76761,7 +77561,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 4953,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 4955,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 5123,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 5125,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -77086,7 +77918,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 742,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 680,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 744,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 697,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -77502,7 +78366,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 587,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 455,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 589,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 461,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -78497,7 +79393,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 228,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 228,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 228,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 228,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -89585,7 +90513,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 3450,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 3442,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 3482,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 3442,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -89912,7 +90872,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 2359,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2359,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 2372,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2372,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -90258,7 +91250,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 900,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 334,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 907,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 603,
+      "lead": 1,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -90606,7 +91630,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 83
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 495,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 66
+     },
+     "customer": {
+      "total": 495,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 83
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 496,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 66
+     },
+     "customer": {
+      "total": 496,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 83
+     }
+    }
+   ]
   }
  },
  {
@@ -90977,7 +92033,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 108
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 315,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 315,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 108
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 315,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 315,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 108
+     }
+    }
+   ]
   }
  },
  {
@@ -91364,7 +92452,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 309,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 330,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 312,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 333,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -91835,7 +92955,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 361,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 316,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 361,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 316,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -92264,7 +93416,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 179,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 180,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 2,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -92613,7 +93797,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 134,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 134,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 133,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 133,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -104919,7 +106135,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 1730,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1702,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 1747,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1709,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -105323,7 +106571,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 376,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 345,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 376,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 345,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -105917,7 +107197,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 267,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 251,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 267,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 251,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -106609,7 +107921,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 200,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 200,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 200,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 400,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -108170,7 +109514,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 99,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 99,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 88,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 88,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -113005,7 +114381,39 @@
     "lead": 126,
     "unknown": 1016,
     "galvanized": 152
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 8816,
+      "lead": 73,
+      "unknown": 967,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 8819,
+      "lead": 81,
+      "unknown": 6906,
+      "galvanized": 110
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 7490,
+      "lead": 74,
+      "unknown": 140,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 7674,
+      "lead": 188,
+      "unknown": 1186,
+      "galvanized": 155
+     }
+    }
+   ]
   }
  },
  {
@@ -113418,7 +114826,39 @@
     "lead": 53,
     "unknown": null,
     "galvanized": 39
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 7691,
+      "lead": 892,
+      "unknown": 912,
+      "galvanized": 5
+     },
+     "customer": {
+      "total": 7670,
+      "lead": 112,
+      "unknown": null,
+      "galvanized": 39
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 7784,
+      "lead": 594,
+      "unknown": 910,
+      "galvanized": 5
+     },
+     "customer": {
+      "total": 7670,
+      "lead": 92,
+      "unknown": null,
+      "galvanized": 39
+     }
+    }
+   ]
   }
  },
  {
@@ -113770,7 +115210,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": 143
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 1021,
+      "lead": null,
+      "unknown": 261,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1021,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 278
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 1022,
+      "lead": null,
+      "unknown": 261,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 1021,
+      "lead": null,
+      "unknown": null,
+      "galvanized": 278
+     }
+    }
+   ]
   }
  },
  {
@@ -114207,7 +115679,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 740,
+      "lead": null,
+      "unknown": 579,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 740,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 742,
+      "lead": null,
+      "unknown": 119,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 740,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -114520,7 +116024,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 544,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 352,
+      "lead": 1,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 548,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 354,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -114948,7 +116484,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 446,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 340,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 446,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 340,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -115549,7 +117117,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 267,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 274,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 267,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 275,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {
@@ -117254,7 +118854,39 @@
     "lead": null,
     "unknown": null,
     "galvanized": null
-   }
+   },
+   "earlier": [
+    {
+     "report_year": 2022,
+     "utility": {
+      "total": 121,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 121,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    },
+    {
+     "report_year": 2024,
+     "utility": {
+      "total": 121,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     },
+     "customer": {
+      "total": 123,
+      "lead": null,
+      "unknown": null,
+      "galvanized": null
+     }
+    }
+   ]
   }
  },
  {

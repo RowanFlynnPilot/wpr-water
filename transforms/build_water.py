@@ -503,6 +503,9 @@ def main() -> None:
         bacteria_by_system[(epa_pwsid(r["PwsId"]), BACTERIA_KEYS[r["ContamCode"]])].append(r)
     psc = json.loads((RAW / "psc_lead_service_lines.json").read_text())
     psc_by_id = {u["psc_id"]: u for u in psc["utilities"]}
+    psc_earlier = {
+        f["source_year"]: {u["psc_id"]: u for u in f["utilities"]} for f in psc["earlier"]
+    }
     # Hand-reviewed PWSID -> PSC utility id. A mapped utility missing from the
     # PSC file is a broken mapping or a changed file: fail, don't skip.
     psc_map = json.loads(Path("data/psc_utility_map.json").read_text())
@@ -601,10 +604,20 @@ def main() -> None:
             u = psc_by_id[psc_map[pid]["psc_id"]]
             # Utility-owned and customer-owned sides are counted separately by
             # the PSC; one physical line has both, so the two are never summed.
+            def sides(row: dict) -> dict:
+                return {side: {part: row[f"{side}_{part}"] for part in ("total", "lead", "unknown", "galvanized")}
+                        for side in ("utility", "customer")}
+
             record["service_lines"] = {
                 "report_year": u["report_year"],
-                **{side: {part: u[f"{side}_{part}"] for part in ("total", "lead", "unknown", "galvanized")}
-                   for side in ("utility", "customer")},
+                **sides(u),
+                # Earlier PSC files, oldest first. A count can fall because
+                # lines were replaced or because the inventory was corrected,
+                # and can rise as unknown lines are identified — the UI says so.
+                "earlier": [
+                    {"report_year": old["report_year"], **sides(old)}
+                    for old in (psc_earlier[year][psc_map[pid]["psc_id"]] for year in sorted(psc_earlier))
+                ],
             }
         if dnr.get("pws_id_dnr") in editorial:
             record["editorial"] = editorial[dnr["pws_id_dnr"]]

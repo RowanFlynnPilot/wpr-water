@@ -13,6 +13,11 @@ of publishing a wrong lead-pipe count.
 Only PSC-regulated utilities appear (mostly municipal). The mapping from
 our PWSIDs to PSC utility ids is hand-reviewed: data/psc_utility_map.json.
 
+The PSC replaces LSL_Totals.pdf each August and keeps some earlier years
+under other names (EARLIER below; the 2023 file is no longer posted). When
+a new year is published, add the year it replaces to EARLIER if the PSC
+re-posts it — otherwise that year's counts live only in this repo's history.
+
 Output: data/raw/psc_lead_service_lines.json
 """
 
@@ -25,6 +30,11 @@ import pdfplumber
 import requests
 
 URL = "https://psc.wi.gov/Documents/water/LSL_Totals.pdf"
+# Earlier report years still posted, verified 2026-12-25. Same 11-column table.
+EARLIER = {
+    2022: "https://psc.wi.gov/Documents/water/W22_W29_Service_Lines_Material_Type.pdf",
+    2024: "https://psc.wi.gov/Documents/water/2024_LSL_totals_per_utility_Final.pdf",
+}
 USER_AGENT = "wpr-water/0.1 (https://github.com/RowanFlynnPilot/wpr-water)"
 OUTPUT_PATH = Path("data/raw/psc_lead_service_lines.json")
 
@@ -49,8 +59,11 @@ def parse(pdf_bytes: bytes) -> dict:
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
         head = pdf.pages[0].extract_text() or ""
         m = re.search(r"Report Finalized:\s*([\d/]+)", head)
-        finalized = m.group(1) if m else None
-        m = re.search(r"from (\d{4}) PSC Annual Reports", head)
+        finalized = m.group(1) if m else None  # earlier years' files carry no date
+        # The year appears as "from 2025 PSC Annual Reports" (current file) or
+        # only in the "have not filed the 2024 PSC Annual Report" note.
+        m = (re.search(r"from (\d{4}) PSC Annual Reports", head)
+             or re.search(r"not filed the (\d{4}) PSC Annual Report", head))
         source_year = int(m.group(1)) if m else None
         for page in pdf.pages:
             for cells in page.extract_table() or []:
@@ -72,18 +85,32 @@ def parse(pdf_bytes: bytes) -> dict:
                                 "— column layout has probably changed"
                             )
                 rows.append(row)
-    if finalized is None or source_year is None:
-        raise RuntimeError("could not read the report year or finalized date from page 1")
+    if source_year is None:
+        raise RuntimeError("could not read the report year from page 1")
     ids = [r["psc_id"] for r in rows]
     if len(rows) < 500 or len(ids) != len(set(ids)):
         raise RuntimeError(f"expected 500+ unique utilities, parsed {len(rows)}")
-    return {"source_year": source_year, "finalized": finalized, "url": URL, "utilities": rows}
+    return {"source_year": source_year, "finalized": finalized, "utilities": rows}
+
+
+def fetch(url: str) -> dict:
+    response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=(30, 120))
+    response.raise_for_status()
+    return parse(response.content) | {"url": url}
 
 
 def main() -> None:
-    response = requests.get(URL, headers={"User-Agent": USER_AGENT}, timeout=(30, 120))
-    response.raise_for_status()
-    data = parse(response.content)
+    data = fetch(URL)
+    if data["finalized"] is None:
+        raise RuntimeError("current file has no 'Report Finalized' date — layout changed")
+    data["earlier"] = []
+    for year, url in sorted(EARLIER.items()):
+        if year >= data["source_year"]:
+            raise RuntimeError(f"EARLIER lists {year}, not before the current {data['source_year']} file")
+        old = fetch(url)
+        if old["source_year"] != year:
+            raise RuntimeError(f"{url} reads as {old['source_year']}, expected {year}")
+        data["earlier"].append(old)
     OUTPUT_PATH.write_text(json.dumps(data, indent=1))
     lead = sum((r["utility_lead"] or 0) + (r["customer_lead"] or 0) for r in data["utilities"])
     print(f"Wrote {len(data['utilities'])} utilities ({data['source_year']} reports, "

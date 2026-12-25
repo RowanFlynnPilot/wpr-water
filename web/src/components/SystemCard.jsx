@@ -424,6 +424,39 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
               </tbody>
             </table>
           </div>
+          {s.service_lines.earlier.length > 0 && (
+            <>
+              <h4 className="bact-head">Reported by year</h4>
+              <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
+                <table className="board">
+                  <thead>
+                    <tr>
+                      <th scope="col">Report year</th>
+                      <th scope="col" className="num">Lead, utility side</th>
+                      <th scope="col" className="num">Lead, customer side</th>
+                      <th scope="col" className="num">Unknown, utility side</th>
+                      <th scope="col" className="num">Unknown, customer side</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[...s.service_lines.earlier, s.service_lines].map((y, i) => (
+                      <tr key={i}>
+                        <td className="mono">{y.report_year}</td>
+                        {[y.utility.lead, y.customer.lead, y.utility.unknown, y.customer.unknown].map((n, j) => (
+                          <td key={j} className="num mono">{n == null ? '—' : fmtNum(n)}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="note">
+                A count falls when lines are replaced, but also when the utility corrects its
+                records; it can rise as lines of unknown material are identified. The PSC&rsquo;s
+                2023 file is no longer posted.
+              </p>
+            </>
+          )}
           <p className="note">
             One physical line appears on both rows, so the two sides are not added together.
             Lead in the pipe does not by itself mean lead in the water; that depends on corrosion

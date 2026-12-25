@@ -790,7 +790,10 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
             in its {summary.service_lines_source.source_year} annual report to the Public Service
             Commission. Each line has a utility-owned side and a customer-owned side, counted
             separately; the same pipe can appear in both columns, so they are not added together.
-            A lead line does not by itself mean lead in the water.
+            A lead line does not by itself mean lead in the water. The smaller figures under each
+            count are what the same utility reported in earlier years. A count falls when lines
+            are replaced, but also when records are corrected, and it can rise as lines of unknown
+            material are identified — so a change is not a replacement tally.
           </p>
           <p className="scroll-hint" aria-hidden="true">
             swipe sideways to see the full table →
@@ -811,6 +814,15 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
                 {f.leadLines.map((s) => {
                   const { utility: u, customer: c } = s.service_lines
                   const cell = (n) => (n ? fmtNum(n) : '—')
+                  // the same count in the PSC's earlier yearly files
+                  const was = (side, part) => {
+                    const past = s.service_lines.earlier.filter((y) => y[side][part] || s.service_lines[side][part])
+                    return past.length > 0 ? (
+                      <div className="result-meta">
+                        {past.map((y) => `${y.report_year}: ${cell(y[side][part])}`).join(' · ')}
+                      </div>
+                    ) : null
+                  }
                   return (
                     <tr key={s.pwsid}>
                       <td>
@@ -818,10 +830,10 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
                         <div className="result-meta">{s.county} County</div>
                       </td>
                       <td className="num mono">{fmtNum(u.total)}</td>
-                      <td className="num mono" style={u.lead ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>{cell(u.lead)}</td>
-                      <td className="num mono" style={c.lead ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>{cell(c.lead)}</td>
-                      <td className="num mono">{cell(u.unknown)}</td>
-                      <td className="num mono">{cell(c.unknown)}</td>
+                      <td className="num mono" style={u.lead ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>{cell(u.lead)}{was('utility', 'lead')}</td>
+                      <td className="num mono" style={c.lead ? { color: '#cf2e2e', fontWeight: 700 } : undefined}>{cell(c.lead)}{was('customer', 'lead')}</td>
+                      <td className="num mono">{cell(u.unknown)}{was('utility', 'unknown')}</td>
+                      <td className="num mono">{cell(c.unknown)}{was('customer', 'unknown')}</td>
                     </tr>
                   )
                 })}
