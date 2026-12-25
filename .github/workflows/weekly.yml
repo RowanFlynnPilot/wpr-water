@@ -8,6 +8,10 @@ on:
     - cron: "0 18 * * 0"
     - cron: "0 21 * * 0"
   workflow_dispatch:
+    inputs:
+      drill_blocked_attempts:
+        description: "Drill only: pretend this many pull attempts hit a blocked runner (0 = normal run, 6 = every attempt fails)"
+        default: "0"
 
 permissions:
   contents: write
@@ -76,6 +80,10 @@ jobs:
         # attempt takes over. The refresh job fails loud if none succeeded.
         continue-on-error: true
         run: |
+          if [ "${{ matrix.attempt }}" -le "${{ inputs.drill_blocked_attempts || 0 }}" ]; then
+            echo "Drill: treating attempt ${{ matrix.attempt }} as a blocked runner."
+            exit 1
+          fi
           pip install -q -r requirements.txt
           python -m scrapers.dws_pfas_results
           python -m scrapers.dws_chem_results

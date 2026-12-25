@@ -78,6 +78,7 @@ export default function CountyView({ systems, summary, onOpenSystem }) {
           measure={measure}
           values={mapValues}
           sites={(summary.pfas_sites || []).filter((s) => s.lon != null)}
+          waters={summary.surface_water_pfas}
           selected={county}
           onSelect={setCounty}
         />

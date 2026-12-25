@@ -1038,34 +1038,17 @@ function OverLimitTable({ rows, summary, onOpenSystem }) {
   )
 }
 
-const SURFACE_SHOWN = 15
+const SURFACE_SHOWN = 10
 
-function SurfaceWaterPanel({ sites }) {
-  const [all, setAll] = useState(false)
-  const years = sites.map((x) => x.year)
-  const counties = [...new Set(sites.map((x) => x.county))].sort()
+function SurfaceWaterTable({ caption, sites }) {
   return (
-    <div className="panel" id="f-surface">
-      <h3>PFAS in rivers, lakes and streams</h3>
-      <p className="subhead">
-        DNR has published PFOS and PFOA results for {sites.length} site-and-year samplings of
-        surface water in {counties.join(', ')} counties, {Math.min(...years)} to{' '}
-        {Math.max(...years)}, most of them around the Town of Stella contamination in Oneida
-        County. This is water in the environment, not drinking water: drinking-water limits do
-        not apply to it, and Wisconsin sets{' '}
-        <a href="https://dnr.wisconsin.gov/topic/PFAS/WaterQuality.html" target="_blank" rel="noreferrer">
-          separate surface-water criteria
-        </a>
-        . Results are in ng/L and shown exactly as DNR typed them, including its date shorthand
-        (month and day within the sample year) and its asterisks, which the DNR note column
-        explains. Highest readings first.
-      </p>
+    <>
       <p className="scroll-hint" aria-hidden="true">
         swipe sideways to see the full table →
       </p>
       <div className="table-scroll" tabIndex={0} role="region" aria-label="Table; scrolls sideways">
         <table className="board">
-          <caption className="sr-only">PFAS in rivers, lakes and streams</caption>
+          <caption className="sr-only">{caption}</caption>
           <thead>
             <tr>
               <th scope="col">Site</th>
@@ -1075,7 +1058,7 @@ function SurfaceWaterPanel({ sites }) {
             </tr>
           </thead>
           <tbody>
-            {(all ? sites : sites.slice(0, SURFACE_SHOWN)).map((x) => (
+            {sites.map((x) => (
               <tr key={x.site + x.year}>
                 <td>
                   {x.report_url ? (
@@ -1086,7 +1069,7 @@ function SurfaceWaterPanel({ sites }) {
                     x.site
                   )}
                   <div className="result-meta">
-                    {x.county} County · {x.year} · {x.monitoring}
+                    {x.county} County · {x.year}
                   </div>
                 </td>
                 <td className="mono">{x.pfos}</td>
@@ -1097,10 +1080,52 @@ function SurfaceWaterPanel({ sites }) {
           </tbody>
         </table>
       </div>
-      {sites.length > SURFACE_SHOWN && (
+    </>
+  )
+}
+
+// DNR's own split: routine "background" sampling of major rivers and lakes,
+// and "targeted" sampling around known contamination. Kept apart so a few
+// heavily sampled lakes near Stella do not bury the Wisconsin River.
+function SurfaceWaterPanel({ sites }) {
+  const [all, setAll] = useState(false)
+  const years = sites.map((x) => x.year)
+  const counties = [...new Set(sites.map((x) => x.county))].sort()
+  const targeted = sites.filter((x) => x.monitoring === 'Targeted Monitoring')
+  const background = sites.filter((x) => x.monitoring !== 'Targeted Monitoring')
+  return (
+    <div className="panel" id="f-surface">
+      <h3>PFAS in rivers, lakes and streams</h3>
+      <p className="subhead">
+        DNR has published PFOS and PFOA results for {sites.length} site-and-year samplings of
+        surface water in {counties.join(', ')} counties, {Math.min(...years)} to{' '}
+        {Math.max(...years)}. This is water in the environment, not drinking water:
+        drinking-water limits do not apply to it, and Wisconsin sets{' '}
+        <a href="https://dnr.wisconsin.gov/topic/PFAS/WaterQuality.html" target="_blank" rel="noreferrer">
+          separate surface-water criteria
+        </a>
+        . Results are in ng/L and shown exactly as DNR typed them, including its date shorthand
+        (month and day within the sample year) and its asterisks, which the DNR note column
+        explains. Highest readings first. The sites are also on the map on the Counties tab.
+      </p>
+
+      <h4 className="bact-head">Major rivers and lakes ({background.length})</h4>
+      <p className="subhead">What DNR calls background monitoring: routine sampling, not tied to a known source.</p>
+      <SurfaceWaterTable caption="PFAS in major rivers and lakes, DNR background monitoring" sites={background} />
+
+      <h4 className="bact-head">Near known contamination ({targeted.length})</h4>
+      <p className="subhead">
+        What DNR calls targeted monitoring: sampling aimed at a known or suspected source. Most
+        of these sites are around the Town of Stella in Oneida County.
+      </p>
+      <SurfaceWaterTable
+        caption="PFAS in surface water near known contamination, DNR targeted monitoring"
+        sites={all ? targeted : targeted.slice(0, SURFACE_SHOWN)}
+      />
+      {targeted.length > SURFACE_SHOWN && (
         <p className="note">
           <button type="button" className="linklike" onClick={() => setAll(!all)}>
-            {all ? `Show only the ${SURFACE_SHOWN} highest` : `Show all ${sites.length}`}
+            {all ? `Show only the ${SURFACE_SHOWN} highest` : `Show all ${targeted.length}`}
           </button>
         </p>
       )}

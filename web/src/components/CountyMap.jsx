@@ -67,8 +67,9 @@ function centroid(points) {
 /**
  * values: { [county]: number | null } for the active measure
  * sites:  [{ name, lon, lat, sources, drinking_water_affected }]
+ * waters: [{ site, year, lon, lat, pfos, pfoa }] — DNR surface water samplings
  */
-export default function CountyMap({ measure, values, sites = [], selected, onSelect }) {
+export default function CountyMap({ measure, values, sites = [], waters = [], selected, onSelect }) {
   const project = useProjection()
   const [hover, setHover] = useState(null)
   const m = MEASURES[measure]
@@ -120,6 +121,23 @@ export default function CountyMap({ measure, values, sites = [], selected, onSel
             </g>
           )
         })}
+        {/* Surface water samplings: small hollow dots, drawn under the PFAS
+            sites. Mouse-only on purpose: the same rows are a table on the
+            Findings tab, and 98 extra tab stops would bury the counties. */}
+        {waters.map((w) => {
+          const [x, y] = project([w.lon, w.lat])
+          return (
+            <g
+              key={w.site + w.year}
+              aria-hidden="true"
+              onMouseEnter={() => setHover({ water: w, x, y })}
+              onMouseLeave={() => setHover(null)}
+            >
+              <circle cx={x} cy={y} r={7} fill="transparent" />
+              <circle cx={x} cy={y} r={3} fill="#fff" stroke="#111" strokeWidth="1.2" />
+            </g>
+          )
+        })}
         {sites.map((site) => {
           const [x, y] = project([site.lon, site.lat])
           const dwa = site.drinking_water_affected === 'YES'
@@ -150,12 +168,25 @@ export default function CountyMap({ measure, values, sites = [], selected, onSel
             transform: `translate(${hover.x > W * 0.7 ? 'calc(-100% - 10px)' : '10px'}, -50%)`,
           }}
         >
-          <div className="t-head">DNR PFAS site</div>
-          <div style={{ fontWeight: 700 }}>{hover.site.name}</div>
-          <div className="t-rows">
-            <div>Source: {hover.site.sources || 'unknown'}</div>
-            <div>Affects: {hover.site.media || '—'}</div>
-          </div>
+          {hover.water ? (
+            <>
+              <div className="t-head">Surface water, {hover.water.year}</div>
+              <div style={{ fontWeight: 700 }}>{hover.water.site}</div>
+              <div className="t-rows">
+                <div>PFOS: {hover.water.pfos} ng/L</div>
+                <div>PFOA: {hover.water.pfoa} ng/L</div>
+              </div>
+            </>
+          ) : (
+            <>
+              <div className="t-head">DNR PFAS site</div>
+              <div style={{ fontWeight: 700 }}>{hover.site.name}</div>
+              <div className="t-rows">
+                <div>Source: {hover.site.sources || 'unknown'}</div>
+                <div>Affects: {hover.site.media || '—'}</div>
+              </div>
+            </>
+          )}
         </div>
       )}
 
@@ -172,6 +203,12 @@ export default function CountyMap({ measure, values, sites = [], selected, onSel
           <span className="cm-dots">
             <i style={{ background: '#111' }} /> PFAS site under DNR investigation
             <i style={{ background: '#cf2e2e', marginLeft: 12 }} /> drinking water affected
+          </span>
+        )}
+        {waters.length > 0 && (
+          <span className="cm-dots">
+            <i style={{ background: '#fff', boxShadow: 'inset 0 0 0 1.5px #111' }} /> river or lake DNR sampled
+            for PFAS (results on the Findings tab)
           </span>
         )}
       </div>
