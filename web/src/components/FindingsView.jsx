@@ -6,6 +6,10 @@ import {
   fmtMonthYear,
   fmtNum,
   fmtTrendValue,
+  CHEM_LABELS,
+  RADIONUCLIDE_KEYS,
+  sourcePlace,
+  unitLabel,
   titleCase,
   typeLabel,
 } from '../format.js'
@@ -147,6 +151,32 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
         return top(b) - top(a) || unk(b) - unk(a)
       })
 
+    // Community and school/workplace systems whose newest lead tap round in
+    // DNR's portal is more than three years before the data pull.
+    const leadCutoff = `${Number(summary.pulled_at.slice(0, 4)) - 3}${summary.pulled_at.slice(4, 10)}`
+    const staleLead = systems
+      .filter((s) => s.active && s.type_code !== 'TNCWS' && s.chem?.lead && s.chem.lead.latest_round.end < leadCutoff)
+      .sort((a, b) => (b.population ?? 0) - (a.population ?? 0))
+    const leadSampled = systems.filter((s) => s.active && s.type_code !== 'TNCWS' && s.chem?.lead).length
+
+    // Radionuclides: any result since 2020 above the federal limit.
+    const radOver = systems
+      .flatMap((s) =>
+        RADIONUCLIDE_KEYS.filter(
+          (k) => (s.chem?.[k]?.historic_max?.value ?? 0) > summary.chem_references[k].value
+        ).map((k) => ({ s, k, e: s.chem[k] }))
+      )
+      .sort(
+        (a, b) =>
+          b.e.historic_max.value / summary.chem_references[b.k].value -
+          a.e.historic_max.value / summary.chem_references[a.k].value
+      )
+    const radTested = systems.filter((s) => RADIONUCLIDE_KEYS.some((k) => s.chem?.[k])).length
+
+    const ecoli = systems
+      .filter((s) => s.ecoli?.distribution)
+      .sort((a, b) => b.ecoli.distribution.latest_date.localeCompare(a.ecoli.distribution.latest_date))
+
     const untested = systems
       .filter((s) => s.active && !s.pfas?.sampled && (s.population ?? 0) >= 500)
       .sort((a, b) => (b.population ?? 0) - (a.population ?? 0))
@@ -156,6 +186,11 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
       hazardOver,
       leadCopper,
       leadLines,
+      staleLead,
+      leadSampled,
+      radOver,
+      radTested,
+      ecoli,
       rising,
       falling,
       overMcl,
@@ -535,6 +570,134 @@ export default function FindingsView({ systems, summary, digest, onOpenSystem, o
                       {s.echo.cu_ale && <span className="chip rust">Copper</span>}
                     </td>
                     <td>{s.echo.last_sanitary_survey ? fmtDate(s.echo.last_sanitary_survey) : '—'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
+      {f.staleLead.length > 0 && (
+        <div className="panel">
+          <h3>No recent lead sampling on record</h3>
+          <p className="subhead">
+            Of {f.leadSampled} community, school and workplace systems with lead tap samples in
+            DNR&rsquo;s public database since 2020, {f.staleLead.length === 1 ? 'this one has' : 'these have'}{' '}
+            no lead sample dated within the past three years. This describes what DNR&rsquo;s
+            database holds; it does not establish that sampling was missed.
+          </p>
+          <ul className="plain-list">
+            {f.staleLead.map((s) => (
+              <li key={s.pwsid}>
+                <SystemLink s={s} onOpenSystem={onOpenSystem} /> — serves {fmtNum(s.population)};
+                newest lead samples {fmtMonthYear(s.chem.lead.latest_round.end)}
+                {s.service_lines?.utility.lead
+                  ? `; reports ${fmtNum(s.service_lines.utility.lead)} utility-side lead service lines`
+                  : ''}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {f.radOver.length > 0 && (
+        <div className="panel">
+          <h3>Radioactivity above a federal limit since 2020</h3>
+          <p className="subhead">
+            Radium, gross alpha and uranium come from the region&rsquo;s bedrock. {f.radTested}{' '}
+            systems have results on record; these had at least one above the federal limit.
+            Compliance is judged on a running annual average where water enters the system, so a
+            single result — especially one from untreated well water — is not by itself a
+            violation.
+          </p>
+          <p className="scroll-hint" aria-hidden="true">
+            swipe sideways to see the full table →
+          </p>
+          <div className="table-scroll">
+            <table className="board">
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th>Measure</th>
+                  <th className="num">Limit</th>
+                  <th className="num">Highest since 2020</th>
+                  <th>Where and when</th>
+                  <th className="num">Latest round</th>
+                </tr>
+              </thead>
+              <tbody>
+                {f.radOver.map(({ s, k, e }) => {
+                  const ref = summary.chem_references[k]
+                  return (
+                    <tr key={s.pwsid + k}>
+                      <td>
+                        <SystemLink s={s} onOpenSystem={onOpenSystem} />
+                        <div className="result-meta">{s.county} County · serves {fmtNum(s.population)}</div>
+                      </td>
+                      <td>{CHEM_LABELS[k]}</td>
+                      <td className="num mono">{ref.value} {unitLabel(ref.units)}</td>
+                      <td className="num mono" style={{ color: '#cf2e2e', fontWeight: 700 }}>{e.historic_max.value}</td>
+                      <td>
+                        {sourcePlace(e.historic_max.sample_source)}
+                        <div className="result-meta">{fmtDate(e.historic_max.date)}</div>
+                      </td>
+                      <td className="num mono">
+                        {e.latest.value ?? 'not detected'}
+                        <div className="result-meta">
+                          {fmtMonthYear(e.latest.date)} · {sourcePlace(e.latest.sample_source)}
+                        </div>
+                      </td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
+      {f.ecoli.length > 0 && (
+        <div className="panel">
+          <h3>E. coli found in distribution-system samples since 2020</h3>
+          <p className="subhead">
+            Systems with at least one sample that DNR logs as taken from the distribution system
+            (the pipes after the well) and its laboratory records show as E. coli-positive.
+            Positives in untreated well water are counted separately. The sample type matters:
+            &ldquo;Distribution&rdquo;, &ldquo;Repeat&rdquo; and &ldquo;Check&rdquo; are monitoring
+            samples, while types such as &ldquo;New&rdquo; and &ldquo;Investigation&rdquo; are
+            special-purpose samples whose reason the public record does not give. A positive
+            sample is not by itself a violation.
+          </p>
+          <p className="scroll-hint" aria-hidden="true">
+            swipe sideways to see the full table →
+          </p>
+          <div className="table-scroll">
+            <table className="board">
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th className="num">Distribution positives</th>
+                  <th>Most recent</th>
+                  <th>DNR sample type</th>
+                  <th className="num">Well positives</th>
+                </tr>
+              </thead>
+              <tbody>
+                {f.ecoli.map((s) => (
+                  <tr key={s.pwsid}>
+                    <td>
+                      <SystemLink s={s} onOpenSystem={onOpenSystem} />
+                      <div className="result-meta">{typeLabel(s)} · {s.county} County</div>
+                    </td>
+                    <td className="num mono">{s.ecoli.distribution.positives}</td>
+                    <td>{fmtDate(s.ecoli.distribution.latest_date)}</td>
+                    <td>
+                      {Object.entries(s.ecoli.distribution.types)
+                        .map(([t, n]) => `${t} (${n})`)
+                        .join(', ')}
+                    </td>
+                    <td className="num mono">{s.ecoli.well?.positives ?? '—'}</td>
                   </tr>
                 ))}
               </tbody>

@@ -6,6 +6,7 @@ import {
   HAZARD_INDEX,
   fmtMonthYear,
   fmtTrendValue,
+  RADIONUCLIDE_KEYS,
   RESCISSION_ANALYTES,
   SOURCE_LABELS,
   VIOLATION_CATEGORY_LABELS,
@@ -16,6 +17,7 @@ import {
   fmtResult,
   otherAnalyteLabel,
   ruleName,
+  sourcePlace,
   titleCase,
   typeLabel,
   unitLabel,
@@ -124,17 +126,17 @@ function ChemCell({ chemKey, entry, reference }) {
         {entry.latest_round?.samples > 1
           ? `highest of ${entry.latest_round.samples} ${
               entry.latest.sample_source === 'Distribution System' ? 'tap samples' : 'samples'
-            }, ${
+            }${entry.latest.sample_source === 'Well' ? ' (untreated well water)' : ''}, ${
               entry.latest_round.start.slice(0, 7) === entry.latest_round.end.slice(0, 7)
                 ? fmtMonthYear(entry.latest_round.end)
                 : `${fmtMonthYear(entry.latest_round.start)} – ${fmtMonthYear(entry.latest_round.end)}`
             }`
-          : `${fmtDate(entry.latest.date)} · ${
-              entry.latest.sample_source === 'Distribution System' ? 'tap sample' : 'entry point'
-            }`}
+          : `${fmtDate(entry.latest.date)} · ${sourcePlace(entry.latest.sample_source)}`}
         <br />
         {entry.historic_max
-          ? `max since 2020: ${entry.historic_max.value} ${unitLabel(entry.historic_max.units)}`
+          ? `max since 2020: ${entry.historic_max.value} ${unitLabel(entry.historic_max.units)}${
+              entry.historic_max.sample_source === 'Well' ? ' (untreated well water)' : ''
+            }`
           : 'never detected since 2020'}
         {reference && (
           <>
@@ -309,7 +311,7 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
 
       {s.chem && Object.keys(s.chem).length > 0 && (
         <div className="panel">
-          <h3>Nitrate, arsenic, lead &amp; copper</h3>
+          <h3>Nitrate, arsenic, lead, copper &amp; radioactivity</h3>
           <p className="subhead">
             The highest result in each contaminant&rsquo;s most recent DNR-recorded sampling round
             since 2020. Reference values are shown for context, not as compliance findings.
@@ -326,6 +328,50 @@ export default function SystemCard({ system: s, thresholds, chemReferences, clea
               action level is not by itself a violation.
             </p>
           )}
+          {RADIONUCLIDE_KEYS.some((k) => s.chem[k]) && (
+            <p className="note">
+              Radium, gross alpha and uranium occur naturally in this region&rsquo;s bedrock.
+              Compliance is assessed by DNR/EPA on a running annual average at the point where
+              water enters the system — a single result above the limit, or a result from
+              untreated well water, is not by itself a violation.
+            </p>
+          )}
+        </div>
+      )}
+
+      {s.ecoli && (
+        <div className="panel">
+          <h3>E. coli-positive samples</h3>
+          <p className="subhead">
+            Samples DNR&rsquo;s laboratory records show as positive for E. coli since 2020. A
+            positive sample is not by itself a violation; that depends on follow-up sampling. DNR&rsquo;s
+            sample type is shown as recorded: the public record does not say why a
+            special-purpose sample such as &ldquo;New&rdquo; or &ldquo;Investigation&rdquo; was taken.
+          </p>
+          <ul className="plain-list">
+            {[
+              ['distribution', 'logged as from the distribution system (the pipes after the well)'],
+              ['well', 'from a well (untreated source water)'],
+            ]
+              .filter(([k]) => s.ecoli[k])
+              .map(([k, where]) => {
+                const e = s.ecoli[k]
+                return (
+                  <li key={k}>
+                    <strong className="mono">{e.positives}</strong> {where},{' '}
+                    {e.positives === 1
+                      ? fmtDate(e.latest_date)
+                      : `${fmtMonthYear(e.first_date)} to ${fmtMonthYear(e.latest_date)}`}
+                    <div className="result-meta">
+                      DNR sample type:{' '}
+                      {Object.entries(e.types)
+                        .map(([t, n]) => `${t} (${n})`)
+                        .join(', ')}
+                    </div>
+                  </li>
+                )
+              })}
+          </ul>
         </div>
       )}
 

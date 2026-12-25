@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-24T23:42:41.685968+00:00",
+ "built_at": "2026-12-25T00:08:50.851223+00:00",
  "pulled_at": "2026-12-24T23:19:00.259166+00:00",
  "thresholds": {
   "wi_combined_pfoa_pfos": {
@@ -39,12 +39,27 @@
    "value": 1300,
    "units": "UG/L",
    "label": "Federal action level at the 90th percentile of tap samples \u2014 not a single-sample standard"
+  },
+  "radium": {
+   "value": 5,
+   "units": "PCI/L",
+   "label": "Federal MCL, combined radium-226 and radium-228"
+  },
+  "gross_alpha": {
+   "value": 15,
+   "units": "PCI/L",
+   "label": "Federal MCL, gross alpha excluding radon and uranium"
+  },
+  "uranium": {
+   "value": 30,
+   "units": "UG/L",
+   "label": "Federal MCL, uranium"
   }
  },
  "counts": {
   "systems": 1236,
   "pfas_results": 16252,
-  "chem_results": 14891,
+  "chem_results": 16153,
   "violations": 2960
  },
  "counties": {

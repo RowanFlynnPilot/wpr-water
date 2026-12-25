@@ -57,7 +57,7 @@ OUTPUT_PATH = Path("data/raw/dws_pfas_results.json")
 
 
 def _datatables_params(
-    county_code: str, contam_codes, sample_date_start: str
+    county_code: str, contam_codes, sample_date_start: str, detects_only: bool = False
 ) -> list[tuple[str, str]]:
     """Build the DataTables server-side POST body the endpoint requires."""
     cols = ["ContamDesc", "ResultAmt"]  # server returns full row model regardless
@@ -82,7 +82,7 @@ def _datatables_params(
     params += [("Contam[]", code) for code in contam_codes]
     params += [
         ("County[]", county_code),
-        ("DetectsOnly", "false"),
+        ("DetectsOnly", "true" if detects_only else "false"),
         ("MCLExceedancesOnly", "false"),
         ("SampleDateStart", sample_date_start),
         ("SampleDateEnd", ""),
@@ -99,7 +99,7 @@ def _datatables_params(
 TIMEOUT = (30, 300)
 
 
-def fetch_county(county_code: str, contam_codes, sample_date_start: str) -> list[dict]:
+def fetch_county(county_code: str, contam_codes, sample_date_start: str, detects_only: bool = False) -> list[dict]:
     # One quick retry covers a momentary blip. It cannot cure a blocked runner
     # IP (the retry reuses it), which is why weekly.yml schedules further
     # attempts on fresh runners instead.
@@ -110,7 +110,7 @@ def fetch_county(county_code: str, contam_codes, sample_date_start: str) -> list
         try:
             response = requests.post(
                 API_URL,
-                data=_datatables_params(county_code, contam_codes, sample_date_start),
+                data=_datatables_params(county_code, contam_codes, sample_date_start, detects_only),
                 headers={"User-Agent": USER_AGENT, "X-Requested-With": "XMLHttpRequest"},
                 timeout=TIMEOUT,
             )

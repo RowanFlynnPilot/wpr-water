@@ -23,7 +23,7 @@ Editorial policy (binding):
 """
 
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -42,7 +42,10 @@ HAZARD_INDEX = "EPA PFAS HAZARD INDEX"  # unitless computed index, not a concent
 KEY_ANALYTES = ["PFOA", "PFOS", HAZARD_INDEX, "PFHXS", "PFNA", "HFPO-DA", "PFBS"]
 
 # DWS chem pull: portal contaminant code -> canonical key (order = display order)
-CHEM_KEYS = {"1040": "nitrate", "1005": "arsenic", "1030": "lead", "1022": "copper"}
+CHEM_KEYS = {
+    "1040": "nitrate", "1005": "arsenic", "1030": "lead", "1022": "copper",
+    "4010": "radium", "4000": "gross_alpha", "4006": "uranium",
+}
 
 # Labeled reference values for the chem panel. Lead and copper are action
 # levels assessed at the 90th percentile of tap samples — never present a
@@ -59,6 +62,13 @@ CHEM_REFERENCES = {
     "copper": {"value": 1300, "units": "UG/L",
                "label": "Federal action level at the 90th percentile of tap samples "
                         "— not a single-sample standard"},
+    # Radionuclide MCLs (2000 Radionuclides Rule). Compliance is a running
+    # annual average at the entry point — a single result is not a violation.
+    "radium": {"value": 5, "units": "PCI/L",
+               "label": "Federal MCL, combined radium-226 and radium-228"},
+    "gross_alpha": {"value": 15, "units": "PCI/L",
+                    "label": "Federal MCL, gross alpha excluding radon and uranium"},
+    "uranium": {"value": 30, "units": "UG/L", "label": "Federal MCL, uranium"},
 }
 
 # Regulatory reference values (ng/L). Displayed as labeled reference lines,
@@ -282,7 +292,33 @@ def summarize_pfas(results: list[dict]) -> dict:
 
 # Lead and copper are tap samples: one monitoring round is many homes over
 # several weeks. Entry-point contaminants are sampled within days.
-CHEM_ROUND_GAP_DAYS = {"lead": 45, "copper": 45, "nitrate": ROUND_DAYS, "arsenic": ROUND_DAYS}
+CHEM_ROUND_GAP_DAYS = {
+    "lead": 45, "copper": 45, "nitrate": ROUND_DAYS, "arsenic": ROUND_DAYS,
+    "radium": ROUND_DAYS, "gross_alpha": ROUND_DAYS, "uranium": ROUND_DAYS,
+}
+
+
+def summarize_ecoli(rows: list[dict]) -> dict:
+    """E. coli-positive samples since 2020, split by where the sample was taken.
+
+    A well sample is untreated source water; a distribution-system sample is
+    water on its way to taps. The two are never merged. A positive sample is
+    DNR's lab record, not a violation finding — that takes repeat sampling.
+    """
+    block = {}
+    for label, source in (("distribution", "Distribution System"), ("well", "Well")):
+        hits = [r for r in rows if r["SampleSourceCode"] == source]
+        dates = sorted(r["SampleDate"][:10] for r in hits)
+        if dates:
+            # DNR's own sample-type label (Distribution, Repeat, New, ...),
+            # passed through as recorded: routine and special-purpose samples
+            # are different things and the reader should see which these were.
+            types = Counter(r["SampleTypeDesc"] for r in hits)
+            block[label] = {
+                "positives": len(dates), "first_date": dates[0], "latest_date": dates[-1],
+                "types": dict(types.most_common()),
+            }
+    return block
 
 
 def latest_round(rows: list[dict], max_gap_days: int) -> list[dict]:
@@ -340,6 +376,7 @@ def summarize_chem(rows: list[dict]) -> dict:
             top = max(detected, key=lambda r: r["value"])
             entry["historic_max"] = {
                 "value": top["value"], "units": top["units"], "date": top["date"],
+                "sample_source": top["source_code"],
             }
         if key == "nitrate":
             t = trend_direction(krows)
@@ -452,6 +489,13 @@ def main() -> None:
     raw_private_wells = json.loads((RAW / "uwsp_private_wells.json").read_text())
     raw_brrts = json.loads((RAW / "dnr_brrts_sites.json").read_text())
     raw_pfas_sites = json.loads((RAW / "dnr_pfas_sites.json").read_text())
+    raw_ecoli = json.loads((RAW / "dws_ecoli_positives.json").read_text())
+    unknown_sources = {r["SampleSourceCode"] for r in raw_ecoli} - {"Distribution System", "Well"}
+    if unknown_sources:
+        raise RuntimeError(f"E. coli rows with an unhandled sample source: {unknown_sources}")
+    ecoli_by_pwsid: dict[str, list[dict]] = defaultdict(list)
+    for r in raw_ecoli:
+        ecoli_by_pwsid[epa_pwsid(r["PwsId"])].append(r)
     psc = json.loads((RAW / "psc_lead_service_lines.json").read_text())
     psc_by_id = {u["psc_id"]: u for u in psc["utilities"]}
     # Hand-reviewed PWSID -> PSC utility id. A mapped utility missing from the
@@ -545,6 +589,8 @@ def main() -> None:
         enf = summarize_enforcement(enforcement_by_pwsid.get(pid, []))
         if enf:
             record["violations"]["enforcement"] = enf
+        if pid in ecoli_by_pwsid:
+            record["ecoli"] = summarize_ecoli(ecoli_by_pwsid[pid])
         if pid in psc_map:
             u = psc_by_id[psc_map[pid]["psc_id"]]
             # Utility-owned and customer-owned sides are counted separately by

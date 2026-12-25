@@ -79,6 +79,7 @@ jobs:
           pip install -q -r requirements.txt
           python -m scrapers.dws_pfas_results
           python -m scrapers.dws_chem_results
+          python -m scrapers.dws_ecoli_positives
       - uses: actions/upload-artifact@v4
         if: steps.have.outputs.done == 'false' && steps.dnr.outcome == 'success'
         with:
@@ -86,6 +87,7 @@ jobs:
           path: |
             data/raw/dws_pfas_results.json
             data/raw/dws_chem_results.json
+            data/raw/dws_ecoli_positives.json
             data/raw/pulled_at.json
           if-no-files-found: error
 

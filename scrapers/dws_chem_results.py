@@ -25,6 +25,11 @@ CHEM_ANALYTES = {
     "1005": "arsenic",
     "1030": "lead",
     "1022": "copper",
+    # Radionuclides, verified against portal rows 2026-12-24. North-central
+    # Wisconsin's granite bedrock makes these a local issue.
+    "4010": "radium",       # RADIUM, (226 + 228), pCi/L
+    "4000": "gross_alpha",  # GROSS ALPHA, EXCL. R & U, pCi/L
+    "4006": "uranium",      # COMBINED URANIUM, ug/L
 }
 
 # Recent-history window: enough for a trend, bounded for volume.

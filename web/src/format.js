@@ -169,7 +169,20 @@ export const CHEM_LABELS = {
   arsenic: 'Arsenic',
   lead: 'Lead',
   copper: 'Copper',
+  radium: 'Radium (226 + 228)',
+  gross_alpha: 'Gross alpha',
+  uranium: 'Uranium',
 }
 
-export const UNIT_LABELS = { 'MG/L': 'mg/L', 'UG/L': 'µg/L', 'NG/L': 'ng/L' }
+export const RADIONUCLIDE_KEYS = ['radium', 'gross_alpha', 'uranium']
+
+// Where DNR says a sample was taken. A well sample is untreated source water.
+export const SOURCE_PLACE = {
+  'Distribution System': 'tap sample',
+  'Entry Point': 'entry point',
+  Well: 'untreated well water',
+}
+export const sourcePlace = (code) => SOURCE_PLACE[code] || (code ? code.toLowerCase() : 'source not recorded')
+
+export const UNIT_LABELS = { 'MG/L': 'mg/L', 'UG/L': 'µg/L', 'NG/L': 'ng/L', 'PCI/L': 'pCi/L' }
 export const unitLabel = (u) => UNIT_LABELS[u] || (u ? u.toLowerCase() : '')
